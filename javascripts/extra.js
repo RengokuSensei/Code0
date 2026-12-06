@@ -64,7 +64,8 @@ function initCardTilt() {
   const isTouchDevice = ('ontouchstart' in window) || window.matchMedia('(hover: none)').matches;
   if (isTouchDevice) return;
 
-  const cards = document.querySelectorAll('.aa-card, .pillar-subcard, .upsc-dossier-card, .cosmic-hero');
+  // Keep tilt strictly on compact cards (never on WebGL/canvas lab wrappers or hero)
+  const cards = document.querySelectorAll('.aa-card, .pillar-subcard');
   
   cards.forEach(card => {
     if (card.dataset.tiltInitialized === 'true') return;
@@ -78,10 +79,10 @@ function initCardTilt() {
       const centerX = rect.width / 2;
       const centerY = rect.height / 2;
       
-      const rotateX = ((y - centerY) / centerY) * -5;
-      const rotateY = ((x - centerX) / centerX) * 5;
+      const rotateX = ((y - centerY) / centerY) * -4;
+      const rotateY = ((x - centerX) / centerX) * 4;
       
-      card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.015, 1.015, 1.015)`;
+      card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.01, 1.01, 1.01)`;
       card.style.setProperty('--glow-x', `${x}px`);
       card.style.setProperty('--glow-y', `${y}px`);
       card.style.setProperty('--card-light-x', `${x}px`);

@@ -9,23 +9,23 @@
         <meta name="description" content="From the Big Bang and Recombination to the Stellar Lifecycle, the 1st Sun Ignition, Helioseismology, and Earth's Magnetospheric Shield. Complete scientific codex with interactive FrameForge SaaS Cinema Studio and 3D simulation engines.">
       
       
-        <meta name="author" content="aditya">
+        <meta name="author" content="Aditya">
       
       
         <link rel="canonical" href="https://rengokusensei.github.io/Code0/cosmic-dawn/">
       
       
-        <link rel="prev" href="..">
+        <link rel="prev" href="../about/author/">
       
       
-        <link rel="next" href="../voice-studio/">
+        <link rel="next" href="../project-notes/">
       
       
         
       
       
       <link rel="icon" href="../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -65,14 +65,14 @@
 
     
     
-  <!-- Author & site meta -->
   <meta name="author" content="Aditya">
   <meta name="site-url" content="https://rengokusensei.github.io/Code0/">
+  <meta name="referrer" content="no-referrer">
 
-  <!-- Fonts: Oswald & Space Grotesk (GetLayers Standard) -->
+  <!-- Fonts: Inter, Space Grotesk, JetBrains Mono, Playfair Display, Oswald -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Oswald:wght@500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet">
 
   <!-- ES Module Import Map for Three.js and Lenis -->
   <script type="importmap">
@@ -87,8 +87,8 @@
 
   <!-- KaTeX for High-Performance Mathematical Formulas -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
-  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="if(window.renderMathEverywhere) window.renderMathEverywhere();"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="if(window.renderMathEverywhere) window.renderMathEverywhere();"></script>
   <script>
     function renderMathEverywhere() {
       if (typeof renderMathInElement === 'function') {
@@ -102,16 +102,11 @@
           ignoredClasses: ["mermaid", "no-katex"],
           throwOnError: false
         });
-      } else {
-        setTimeout(renderMathEverywhere, 150);
       }
     }
+    window.renderMathEverywhere = renderMathEverywhere;
     document.addEventListener("DOMContentLoaded", renderMathEverywhere);
     window.addEventListener("load", renderMathEverywhere);
-    if (typeof document$ !== 'undefined') {
-      document$.subscribe(renderMathEverywhere);
-    }
-    window.renderMathEverywhere = renderMathEverywhere;
   </script>
 
   
@@ -126,7 +121,7 @@
     
     
     
-    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="purple">
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom">
   
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
@@ -147,75 +142,93 @@
     
       
 
-  
 
-<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
-  <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href=".." title="ADVANCED ANALYSIS" class="md-header__button md-logo" aria-label="ADVANCED ANALYSIS" data-md-component="logo">
-      
-  
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m16 11.78 4.24-7.33 1.73 1-5.23 9.05-6.51-3.75L5.46 19H22v2H2V3h2v14.54L9.5 8z"/></svg>
-
-    </a>
-    <label class="md-header__button md-icon" for="__drawer">
-      
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
-    </label>
-    <div class="md-header__title" data-md-component="header-title">
-      <div class="md-header__ellipsis">
-        <div class="md-header__topic">
-          <span class="md-ellipsis">
-            ADVANCED ANALYSIS
-          </span>
-        </div>
-        <div class="md-header__topic" data-md-component="header-topic">
-          <span class="md-ellipsis">
-            
-              The Cosmic Dawn: The Empirical Universe — Architects of the Cosmos (Page 01)
-            
-          </span>
-        </div>
-      </div>
+<header class="md-header md-header--shadow ohg-header" data-md-component="header">
+  <nav class="md-header__inner ohg-header-inner" aria-label="Header">
+    <!-- Left: Clean Encyclopedia Brand Mark -->
+    <div class="ohg-header-left">
+      <a href=".." title="ADVANCED ANALYSIS" class="ohg-brand" data-md-component="logo">
+        <span class="ohg-brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+            <polyline points="2 17 12 22 22 17"/>
+            <polyline points="2 12 12 17 22 12"/>
+          </svg>
+        </span>
+        <span class="ohg-brand-text">
+          <span class="ohg-brand-title">ADVANCED ANALYSIS</span>
+          <span class="ohg-brand-sub">UPSC CIVIL SERVICES &amp; SCIENTIFIC ATLAS</span>
+        </span>
+      </a>
     </div>
-    
+
+    <!-- Right: Compact Search, Theme Toggle & ≡ Menu Popover Trigger (Zero Left Sidebar Clutter) -->
+    <div class="ohg-header-right">
       
-        <form class="md-header__option" data-md-component="palette">
+        
+        
+          <label class="ohg-search-trigger" for="__search" title="Search Encyclopedia (Ctrl+K or /)">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+            </svg>
+            <span class="ohg-search-placeholder">Search Atlas</span>
+            <kbd class="ohg-kbd">/</kbd>
+          </label>
+          <label class="md-header__button md-icon ohg-search-mobile-btn" for="__search" aria-label="Search">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+          </label>
+        
+      
+
+      
+        
+          <div class="ohg-palette-wrap">
+            <form class="md-header__option" data-md-component="palette">
   
     
     
     
-    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="purple"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
     
       <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
       </label>
     
   
     
     
     
-    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="deep-purple"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
     
       <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_0" hidden>
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
       </label>
     
   
 </form>
-      
-    
-    
-      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
-    
-    
-    
+          </div>
+        
       
       
-        <label class="md-header__button md-icon" for="__search">
-          
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
-        </label>
-        <div class="md-search" data-md-component="search" role="dialog">
+        <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+      
+
+      <button type="button" class="ohg-menu-btn" id="ohg-menu-toggle" aria-expanded="false" aria-controls="ohg-menu-backdrop">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+        <span>Menu</span>
+      </button>
+    </div>
+  </nav>
+
+  
+    
+    
+      <div class="md-search" data-md-component="search" role="dialog">
   <label class="md-search__overlay" for="__search"></label>
   <div class="md-search__inner" role="search">
     <form class="md-search__form" name="search">
@@ -254,136 +267,84 @@
     </div>
   </div>
 </div>
-      
     
-    
-      <div class="md-header__source">
-        <a href="https://github.com/RengokuSensei/Code0" title="Go to repository" class="md-source" data-md-component="source">
-  <div class="md-source__icon md-icon">
-    
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
-  </div>
-  <div class="md-source__repository">
-    RengokuSensei/Code0
-  </div>
-</a>
+  
+
+  <!-- Origin HeartGold-Style Grid Navigation Menu Sheet -->
+  <div class="ohg-menu-backdrop" id="ohg-menu-backdrop" hidden>
+    <div class="ohg-menu-panel" role="dialog" aria-modal="true" aria-labelledby="ohg-menu-heading">
+      <div class="ohg-menu-head">
+        <span class="ohg-menu-brand" id="ohg-menu-heading">ADVANCED ANALYSIS</span>
+        <button type="button" class="ohg-menu-close" id="ohg-menu-close" aria-label="Close navigation menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
       </div>
-    
-  </nav>
-  
-    
-      
-<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
-  <div class="md-grid">
-    <ul class="md-tabs__list">
-      
-        
-  
-  
-  
-  
-    <li class="md-tabs__item">
-      <a href=".." class="md-tabs__link">
-        
-  
-  
-    
-  
-  Home
 
+      <a href="./" class="ohg-menu-cta">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+        </svg>
+        <span>Read Episode 01: The Cosmic Dawn</span>
       </a>
-    </li>
-  
 
-      
-        
-  
-  
-  
-    
-  
-  
-    <li class="md-tabs__item md-tabs__item--active">
-      <a href="./" class="md-tabs__link">
-        
-  
-  
-    
-  
-  Cosmic Dawn (Page 01)
+      <div class="ohg-menu-grid">
+        <a href=".." class="ohg-menu-tile">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          <span>Atlas Home</span>
+        </a>
+        <a href="../about/author/" class="ohg-menu-tile">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <span>About Aditya</span>
+        </a>
+        <a href="./" class="ohg-menu-tile is-current">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+          <span>Cosmic Dawn</span>
+        </a>
+        <a href="..#convergence-lab" class="ohg-menu-tile">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+          <span>Subject Labs</span>
+        </a>
+        <a href="..#atlas" class="ohg-menu-tile">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+          <span>UPSC Syllabus</span>
+        </a>
+        <a href="../project-notes/" class="ohg-menu-tile">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          <span>Codex Notes</span>
+        </a>
+      </div>
 
-      </a>
-    </li>
-  
+      <details class="ohg-menu-accordion">
+        <summary>
+          <span>Channels &amp; Background Utilities</span>
+          <span aria-hidden="true">▾</span>
+        </summary>
+        <div class="ohg-menu-sublinks">
+          <a href="..#marquee">Chronological Empirical Archive</a>
+          <a href="https://github.com/RengokuSensei/Code0" target="_blank" rel="noopener noreferrer">GitHub Foundry (RengokuSensei/Code0)</a>
+          <a href="https://t.me/oOlIOo_b0t" target="_blank" rel="noopener noreferrer">Telegram Dispatch (@oOlIOo_b0t)</a>
+          <a href="https://www.youtube.com/@ADVANCED_ANALYSIS" target="_blank" rel="noopener noreferrer">YouTube (@ADVANCED_ANALYSIS)</a>
+          <a href="../voice-studio/">Voice Synthesis Utility</a>
+          <a href="../type-garden/">Botanical Type Garden</a>
+        </div>
+      </details>
 
-      
-        
-  
-  
-  
-  
-    <li class="md-tabs__item">
-      <a href="../voice-studio/" class="md-tabs__link">
-        
-  
-  
-    
-  
-  Voice & Neural Studio
-
-      </a>
-    </li>
-  
-
-      
-        
-  
-  
-  
-  
-    <li class="md-tabs__item">
-      <a href="../about/author/" class="md-tabs__link">
-        
-  
-  
-    
-  
-  About Aditya
-
-      </a>
-    </li>
-  
-
-      
-        
-  
-  
-  
-  
-    <li class="md-tabs__item">
-      <a href="../project-notes/" class="md-tabs__link">
-        
-  
-  
-    
-  
-  Project Codex & Notes
-
-      </a>
-    </li>
-  
-
-      
-    </ul>
+      <div class="ohg-menu-theme-bar" role="group" aria-label="Color theme">
+        <button type="button" class="ohg-theme-choice" data-ohg-scheme="default">Light</button>
+        <button type="button" class="ohg-theme-choice" data-ohg-scheme="slate">Dark</button>
+      </div>
+    </div>
   </div>
-</nav>
-    
-  
 </header>
     
     <div class="md-container" data-md-component="container">
       
       
+        
+          
         
       
       <main class="md-main" data-md-component="main">
@@ -397,31 +358,17 @@
                     
 
 
-  
 
-
-<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
     <a href=".." title="ADVANCED ANALYSIS" class="md-nav__button md-logo" aria-label="ADVANCED ANALYSIS" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m16 11.78 4.24-7.33 1.73 1-5.23 9.05-6.51-3.75L5.46 19H22v2H2V3h2v14.54L9.5 8z"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 0 3 7l1.63 1.27L12 14l7.36-5.73L21 7zm7.37 10.73L12 16.47l-7.38-5.73L3 12l9 7 9-7zm0 5L12 21.47l-7.38-5.73L3 17l9 7 9-7z"/></svg>
 
     </a>
     ADVANCED ANALYSIS
   </label>
-  
-    <div class="md-nav__source">
-      <a href="https://github.com/RengokuSensei/Code0" title="Go to repository" class="md-source" data-md-component="source">
-  <div class="md-source__icon md-icon">
-    
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
-  </div>
-  <div class="md-source__repository">
-    RengokuSensei/Code0
-  </div>
-</a>
-    </div>
   
   <ul class="md-nav__list" data-md-scrollfix>
     
@@ -429,17 +376,92 @@
       
   
   
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href=".." class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Encyclopedia
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_1" id="__nav_1_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Encyclopedia
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
   
   
     <li class="md-nav__item">
-      <a href=".." class="md-nav__link">
+      <a href="../about/author/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Home
+    About Aditya
   
 
     
@@ -451,9 +473,10 @@
     </li>
   
 
-    
-      
-      
+              
+            
+              
+                
   
   
     
@@ -473,7 +496,7 @@
   <span class="md-ellipsis">
     
   
-    Cosmic Dawn (Page 01)
+    01. The Cosmic Dawn
   
 
     
@@ -491,7 +514,7 @@
   <span class="md-ellipsis">
     
   
-    Cosmic Dawn (Page 01)
+    01. The Cosmic Dawn
   
 
     
@@ -523,23 +546,6 @@
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Act I: The Looking Glass of Time — Waves, Energy &amp; The Cosmic Horizon">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#the-cosmic-twist-cosmological-redshift" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        The Cosmic Twist: Cosmological Redshift
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
 </li>
       
         <li class="md-nav__item">
@@ -550,56 +556,6 @@
       
     </span>
   </a>
-  
-    <nav class="md-nav" aria-label="Act II: The Theoretical Horizon — Singularity, Inflation &amp; The Primordial Atom">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#the-planck-epoch-quantum-gravity-frontier-1043-s" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        The Planck Epoch: Quantum Gravity Frontier (10⁻⁴³ s)
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#cosmic-inflation-exponential-metric-expansion-1036-s" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Cosmic Inflation: Exponential Metric Expansion (10⁻³⁶ s)
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#the-higgs-field-hadron-formation-1011-to-105-s" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        The Higgs Field &amp; Hadron Formation (10⁻¹¹ to 10⁻⁵ s)
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#big-bang-nucleosynthesis-primordial-thermonuclear-reactor-3-to-20-minutes" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Big Bang Nucleosynthesis: Primordial Thermonuclear Reactor (3 to 20 Minutes)
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
       
@@ -668,23 +624,6 @@
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="The Stellar Lifecycle: The Cosmic Family Tree &amp; The Periodic Table">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#the-divergence-of-stellar-destiny" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        The Divergence of Stellar Destiny
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
 </li>
       
         <li class="md-nav__item">
@@ -695,56 +634,6 @@
       
     </span>
   </a>
-  
-    <nav class="md-nav" aria-label="Act V: The Forge of the Elements — Fred Hoyle, Chandrasekhar &amp; The Stardust Engine">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#fred-hoyle-the-765-mev-carbon-resonance" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Fred Hoyle &amp; The 7.65 MeV Carbon Resonance
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#the-chandrasekhar-limit-supernova-nucleosynthesis-144-solar-masses" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        The Chandrasekhar Limit &amp; Supernova Nucleosynthesis (1.44 Solar Masses)
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#the-grand-cosmic-loop-star-generations" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        The Grand Cosmic Loop &amp; Star Generations
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#the-thermodynamic-paradox" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        The Thermodynamic Paradox
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
       
@@ -827,63 +716,10 @@
     </li>
   
 
-    
-      
-      
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../voice-studio/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Voice & Neural Studio
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../about/author/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    About Aditya
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-    
-      
-      
+              
+            
+              
+                
   
   
   
@@ -896,7 +732,7 @@
   <span class="md-ellipsis">
     
   
-    Project Codex & Notes
+    Architecture & Codex Notes
   
 
     
@@ -905,6 +741,14 @@
   
 
       </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
     </li>
   
 
@@ -942,23 +786,6 @@
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Act I: The Looking Glass of Time — Waves, Energy &amp; The Cosmic Horizon">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#the-cosmic-twist-cosmological-redshift" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        The Cosmic Twist: Cosmological Redshift
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
 </li>
       
         <li class="md-nav__item">
@@ -969,56 +796,6 @@
       
     </span>
   </a>
-  
-    <nav class="md-nav" aria-label="Act II: The Theoretical Horizon — Singularity, Inflation &amp; The Primordial Atom">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#the-planck-epoch-quantum-gravity-frontier-1043-s" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        The Planck Epoch: Quantum Gravity Frontier (10⁻⁴³ s)
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#cosmic-inflation-exponential-metric-expansion-1036-s" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Cosmic Inflation: Exponential Metric Expansion (10⁻³⁶ s)
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#the-higgs-field-hadron-formation-1011-to-105-s" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        The Higgs Field &amp; Hadron Formation (10⁻¹¹ to 10⁻⁵ s)
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#big-bang-nucleosynthesis-primordial-thermonuclear-reactor-3-to-20-minutes" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Big Bang Nucleosynthesis: Primordial Thermonuclear Reactor (3 to 20 Minutes)
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
       
@@ -1087,23 +864,6 @@
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="The Stellar Lifecycle: The Cosmic Family Tree &amp; The Periodic Table">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#the-divergence-of-stellar-destiny" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        The Divergence of Stellar Destiny
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
 </li>
       
         <li class="md-nav__item">
@@ -1114,56 +874,6 @@
       
     </span>
   </a>
-  
-    <nav class="md-nav" aria-label="Act V: The Forge of the Elements — Fred Hoyle, Chandrasekhar &amp; The Stardust Engine">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#fred-hoyle-the-765-mev-carbon-resonance" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Fred Hoyle &amp; The 7.65 MeV Carbon Resonance
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#the-chandrasekhar-limit-supernova-nucleosynthesis-144-solar-masses" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        The Chandrasekhar Limit &amp; Supernova Nucleosynthesis (1.44 Solar Masses)
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#the-grand-cosmic-loop-star-generations" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        The Grand Cosmic Loop &amp; Star Generations
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#the-thermodynamic-paradox" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        The Thermodynamic Paradox
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
       
@@ -1254,17 +964,12 @@
 
 
 
-  
-
 
               
               <article class="md-content__inner md-typeset">
                 
                   
 
-
-  
-  
 
 
 <!-- ==========================================================================
@@ -1281,12 +986,12 @@
     When you look into the night sky, you are looking backward in time. From the primordial quantum singularity and cosmic inflation to the first liberation of light, the nucleosynthetic forge of dying supergiants, and the ignition of our living Sun—explore the empirical evidence that decodes how our universe was forged.
   </p>
 
-  <div class="author-telemetry-tags">
-    <span class="telemetry-chip highlight-mint">🔭 Observational Boundary: 380,000 Years (z ≈ 1100)</span>
-    <span class="telemetry-chip highlight-cyan">🛰️ JWST Deep Frontier: 290 Million Years (z = 14.32)</span>
-    <span class="telemetry-chip highlight-amber">⚛️ Hoyle Resonance: 7.65 MeV</span>
-    <span class="telemetry-chip highlight-violet">☀️ Solar Ignition: 4.6 Billion Years Ago</span>
-    <span class="telemetry-chip">🛡️ Earth Geodynamo Active</span>
+  <div class="cosmic-telemetry-row">
+    <span class="ohg-pill">z ≈ 1100 • CMB Horizon (380k yr)</span>
+    <span class="ohg-pill">z = 14.32 • JWST Frontier (290 Myr)</span>
+    <span class="ohg-pill">7.65 MeV • Hoyle ¹²C Resonance</span>
+    <span class="ohg-pill">4.6 Gya • Solar Ignition</span>
+    <span class="ohg-pill">8.0×10²² A·m² • Geodynamo Shield</span>
   </div>
 </div>
 
@@ -1403,38 +1108,35 @@
   <button type="button" class="cinema-jump-btn" onclick="window.seekCosmicAct(1)">▶ Play Act I</button>
 </div>
 
-<p>When you gaze into the night sky, you are never witnessing the cosmos as it currently exists. Because light propagates at a finite speed, every celestial observation is fundamentally an archaeology of the past.</p>
-<p>This introduces a foundational question in modern observational astrophysics:<br />
-<strong>How far back in cosmic history can humanity peer based on hard observational evidence, and where does observational evidence terminate—forcing us to rely on theoretical physics confirmed by particle colliders?</strong></p>
-<p>To establish this boundary, we must examine the physical vehicle carrying every cosmic message: <strong>The Physics of Waves</strong>.</p>
-<p>Every wave—whether sound, water, or light—is governed by three fundamental properties:</p>
+<div class="ohg-step">
+<p>When you gaze into the night sky, you are never witnessing the cosmos as it currently exists. Because light propagates at a finite speed (<span class="arithmatex">\(c \approx 299,792\text{ km/s}\)</span>), every celestial observation is fundamentally an archaeology of the past.</p>
+<div class="ohg-callout">
+<div class="ohg-callout-title">Core Question &amp; Cosmological Redshift <span class="ohg-pill ohg-pill--accent">z ≈ 1100 Horizon</span></div>
+<p>How far back in cosmic history can humanity peer based on hard observational evidence, and where does light hit an opaque wall—forcing us to rely on collider physics? As spacetime stretches, traveling light elongates and cools by <span class="arithmatex">\((1+z)\)</span>: the <strong>3,000 K</strong> white-hot flash unleashed 380,000 years after the Big Bang stretched 1,100× into today's <strong>2.725 K Cosmic Microwave Background Radiation (CMBR)</strong>.</p>
+</div>
+<details class="ohg-details">
+<summary>Physics Primer &amp; Equations — Wave Speed, Photon Energy &amp; Redshift</summary>
 <ol>
-<li><strong>Speed (<span class="arithmatex">\(c\)</span>):</strong> The speed of a wave is determined by the medium it travels through. Across the vacuum of space, light travels at the universe's absolute speed limit: <span class="arithmatex">\(c \approx 299,792\text{ km/s}\)</span>.</li>
-<li><strong>Wavelength (<span class="arithmatex">\(\lambda\)</span>) &amp; Frequency (<span class="arithmatex">\(f\)</span>):</strong> Wavelength is the spatial distance between two successive wave peaks, while frequency is the number of wave cycles passing a fixed point per second:</li>
+<li><strong>Speed (<span class="arithmatex">\(c\)</span>):</strong> Across vacuum, light travels at the universe's absolute speed limit: <span class="arithmatex">\(c \approx 299,792\text{ km/s}\)</span>.</li>
+<li><strong>Wavelength (<span class="arithmatex">\(\lambda\)</span>) &amp; Frequency (<span class="arithmatex">\(f\)</span>):</strong> Wavelength is the spatial distance between wave crests; frequency is the cycles per second:</li>
 </ol>
 <div class="arithmatex">\[
 c = \lambda \cdot f
 \]</div>
 <ol>
-<li><strong>Energy (<span class="arithmatex">\(E\)</span>):</strong> As quantum mechanics proved, a photon's energy is directly locked to its frequency:</li>
+<li><strong>Photon Energy (<span class="arithmatex">\(E\)</span>):</strong> High-frequency waves (Gamma, X-ray, UV) pack lethal energy, whereas stretched Infrared and Microwave photons carry gentle low energy:</li>
 </ol>
 <div class="arithmatex">\[
 E = h \cdot f = \frac{h \cdot c}{\lambda}
 \]</div>
-<p>High-frequency waves pack intense, lethal energy—like Gamma rays, X-rays, and Ultraviolet light. Low-frequency waves carry gentle, low energy—like Infrared, Microwaves, and Radio waves.</p>
-<h3 id="the-cosmic-twist-cosmological-redshift">The Cosmic Twist: Cosmological Redshift<a class="headerlink" href="#the-cosmic-twist-cosmological-redshift" title="Permanent link">&para;</a></h3>
-<p>As starlight traverses billions of light-years, it does not journey through static, Newtonian space. The fabric of spacetime itself is continually expanding. And as spacetime stretches, it physically stretches the traveling wave of light!</p>
-<p>Its wavelength elongates, its frequency steadily drops, and the wave <strong>loses energy</strong>:</p>
+<ol>
+<li><strong>Cosmological Redshift (<span class="arithmatex">\(z\)</span>) &amp; Scale Factor <span class="arithmatex">\(a(t)\)</span>:</strong> Expanding space lengthens wavelengths emitted at scale factor <span class="arithmatex">\(a(t_{\text{emitted}})\)</span> and cools blackbody radiation linearly:</li>
+</ol>
 <div class="arithmatex">\[
-1 + z = \frac{\lambda_{\text{observed}}}{\lambda_{\text{emitted}}} = \frac{a(t_{\text{observed}})}{a(t_{\text{emitted}})}
+1 + z = \frac{\lambda_{\text{observed}}}{\lambda_{\text{emitted}}} = \frac{a(t_{\text{observed}})}{a(t_{\text{emitted}})}, \qquad T(z) = T_0 \cdot (1 + z) \;\Longrightarrow\; 3,000\text{ K} \to 2.725\text{ K}
 \]</div>
-<p>Where <span class="arithmatex">\(z\)</span> is the <strong>Cosmological Redshift</strong> and <span class="arithmatex">\(a(t)\)</span> is the cosmic scale factor of the universe.</p>
-<p>This explains a foundational mystery of astronomy:<br />
-When the universe first became transparent, 380,000 years after the Big Bang, it unleashed a blinding, white-hot flash of optical light at <strong>3,000 Kelvin</strong>. Yet over 13.8 billion years of expanding space, that ancient light was stretched by a factor of <strong>1,100 times</strong> (<span class="arithmatex">\(z \approx 1100\)</span>). Its frequency collapsed, cooling down to a frigid, uniform blackbody temperature:</p>
-<div class="arithmatex">\[
-T(z) = T_0 \cdot (1 + z) \qquad \Longrightarrow \qquad 3,000\text{ K} \;\longrightarrow\; 2.725\text{ K}
-\]</div>
-<p><strong>That is why the oldest evidence of creation—the Cosmic Microwave Background Radiation (CMBR)—is detected today not as blazing visible light, but as cold, faint microwaves at 2.725 Kelvin!</strong></p>
+</details>
+</div>
 <hr />
 <!-- SIMULATION 1: COSMOLOGICAL REDSHIFT WAVE ENGINE -->
 <div class="interactive-lab-container" id="sim-redshift">
@@ -1494,40 +1196,46 @@ T(z) = T_0 \cdot (1 + z) \qquad \Longrightarrow \qquad 3,000\text{ K} \;\longrig
   <button type="button" class="cinema-jump-btn" onclick="window.seekCosmicAct(2)">▶ Play Act II</button>
 </div>
 
+<div class="ohg-step ohg-step--muted">
 <p>Rewind the cosmic clock 13.8 billion years. There were no stars, no galaxies, no matter, and no empty space. There was neither a "before" nor an "outside." All of existence was locked inside a single geometric point of infinite density, infinite temperature, and zero volume: <strong>The Point of Singularity</strong>.</p>
-<h3 id="the-planck-epoch-quantum-gravity-frontier-1043-s">The Planck Epoch: Quantum Gravity Frontier (10⁻⁴³ s)<a class="headerlink" href="#the-planck-epoch-quantum-gravity-frontier-1043-s" title="Permanent link">&para;</a></h3>
-<p>Here, General Relativity collides with Quantum Mechanics, and all known equations of physics cease to operate. The fundamental Planck timescale represents the boundary of known quantum gravity:</p>
+<ul>
+<li><strong>Planck Epoch (<span class="arithmatex">\(10^{-43}\text{ s}\)</span>):</strong> General Relativity collides with Quantum Mechanics at <span class="arithmatex">\(T \approx 10^{32}\text{ K}\)</span> while all four fundamental forces are fused into one <strong>Superforce</strong>.</li>
+<li><strong>Cosmic Inflation (<span class="arithmatex">\(10^{-36}\text{ s}\)</span>):</strong> Symmetry breaking ruptures the Superforce; spacetime expands exponentially by <span class="arithmatex">\(&gt; 10^{78}\)</span>, solving the Horizon and Flatness Problems.</li>
+<li><strong>Higgs Field &amp; Hadron Formation (<span class="arithmatex">\(10^{-11}\text{--}10^{-5}\text{ s}\)</span>):</strong> Quarks and leptons acquire mass via the Higgs mechanism and bind below <span class="arithmatex">\(10^{12}\text{ K}\)</span> into protons (<span class="arithmatex">\(uud\)</span>) and neutrons (<span class="arithmatex">\(udd\)</span>).</li>
+<li><strong>Big Bang Nucleosynthesis (<span class="arithmatex">\(3\text{--}20\text{ min}\)</span>):</strong> The primordial fusion reactor locks in the cosmic budget: <strong>75% Hydrogen, 25% Helium-4, and trace Lithium-7</strong>.</li>
+</ul>
+<div class="ohg-callout ohg-callout--warn">
+<div class="ohg-callout-title">Observational Wall: Why Optical Imaging Fails Before 380,000 Years <span class="ohg-pill ohg-pill--warn">τ ≫ 1 Plasma Fog</span></div>
+<p>Even after protons and Helium nuclei formed, reality remained pitch-black for 380,000 years because free electrons continuously scattered all photons through Thomson scattering (<span class="arithmatex">\(\sigma_{\text{T}} \approx 6.65 \times 10^{-29}\text{ m}^2\)</span>). Direct electromagnetic observation begins only when electrons bound into atoms at Recombination.</p>
+</div>
+<details class="ohg-details">
+<summary>Theoretical Equations — Planck Scale, Inflation, Hadron Synthesis &amp; BBN</summary>
+<ol>
+<li><strong>Planck Time &amp; Energy Boundary (<span class="arithmatex">\(10^{-43}\text{ s}\)</span>, <span class="arithmatex">\(10^{32}\text{ K}\)</span>):</strong></li>
+</ol>
 <div class="arithmatex">\[
-t_{\text{Planck}} = \sqrt{\frac{\hbar G}{c^5}} \approx 5.39 \times 10^{-44}\text{ seconds}
+t_{\text{Planck}} = \sqrt{\frac{\hbar G}{c^5}} \approx 5.39 \times 10^{-44}\text{ seconds}, \qquad T \approx 10^{32}\text{ Kelvin}
 \]</div>
-<p>During the Planck Epoch, temperatures stood at an unimaginable:</p>
-<div class="arithmatex">\[
-T \approx 10^{32}\text{ Kelvin}
-\]</div>
-<p>The four fundamental forces of nature—Gravity, the Strong Nuclear Force, the Weak Nuclear Force, and Electromagnetism—were fused into a single, unified <strong>Superforce</strong>.</p>
-<h3 id="cosmic-inflation-exponential-metric-expansion-1036-s">Cosmic Inflation: Exponential Metric Expansion (10⁻³⁶ s)<a class="headerlink" href="#cosmic-inflation-exponential-metric-expansion-1036-s" title="Permanent link">&para;</a></h3>
-<p>As the primordial cosmos cooled, spontaneous symmetry breaking ruptured the Superforce. First, Gravity tore away. Then, at <span class="arithmatex">\(10^{-36}\)</span> seconds, the Strong Nuclear Force decoupled, triggering the cataclysmic epoch of <strong>Cosmic Inflation</strong>.</p>
-<p>As theoretical physicist <strong>Alan Guth</strong> demonstrated, in less than a trillionth of a trillionth of a second, spacetime expanded exponentially driven by the scalar inflaton field:</p>
+<ol>
+<li><strong>Exponential Inflation Metric (Alan Guth, <span class="arithmatex">\(10^{-36}\text{ s}\)</span>):</strong></li>
+</ol>
 <div class="arithmatex">\[
 a(t) = a_i \cdot e^{H t} \qquad \Longrightarrow \qquad \text{Expansion Factor} &gt; 10^{78}
 \]</div>
-<p>This hyper-luminal expansion flattened the spatial curvature of spacetime, permanently solving the <strong>Horizon and Flatness Problems</strong> and explaining why the cosmic sky is so astonishingly uniform in every direction.</p>
-<h3 id="the-higgs-field-hadron-formation-1011-to-105-s">The Higgs Field &amp; Hadron Formation (10⁻¹¹ to 10⁻⁵ s)<a class="headerlink" href="#the-higgs-field-hadron-formation-1011-to-105-s" title="Permanent link">&para;</a></h3>
-<p>In the wake of Inflation, the universe was an ultra-dense, turbulent <strong>Quark-Gluon Plasma</strong>. Yet fundamental particles could not roam freely: they collided with the omnipresent <strong>Higgs Field</strong>. Through the Higgs mechanism, quarks and leptons acquired mass, dragging their velocities below the speed of light.</p>
-<p>As the temperature dropped past <span class="arithmatex">\(10^{12}\text{ Kelvin}\)</span>, gluons bound the quarks into the first stable hadrons:</p>
+<ol>
+<li><strong>Quark-Gluon Confinement into Hadrons (<span class="arithmatex">\(10^{-11}\text{--}10^{-5}\text{ s}\)</span>):</strong></li>
+</ol>
 <div class="arithmatex">\[
 u + u + d \;\longrightarrow\; p^+ \quad (938.3\text{ MeV}), \qquad u + d + d \;\longrightarrow\; n^0 \quad (939.6\text{ MeV})
 \]</div>
-<h3 id="big-bang-nucleosynthesis-primordial-thermonuclear-reactor-3-to-20-minutes">Big Bang Nucleosynthesis: Primordial Thermonuclear Reactor (3 to 20 Minutes)<a class="headerlink" href="#big-bang-nucleosynthesis-primordial-thermonuclear-reactor-3-to-20-minutes" title="Permanent link">&para;</a></h3>
-<p>Between the third and twentieth minutes, the universe acted as a single, cosmic thermonuclear reactor. Protons and neutrons fused into Deuterium, and then into Helium-4 nuclei:</p>
+<ol>
+<li><strong>Big Bang Nucleosynthesis &amp; Thomson Scattering Cross-Section:</strong></li>
+</ol>
 <div class="arithmatex">\[
-p + n \;\longrightarrow\; \text{D} + \gamma \qquad \Longrightarrow \qquad {}^4\text{He} \quad (75\%\ \text{H},\; 25\%\ \text{He})
+p + n \;\longrightarrow\; \text{D} + \gamma \;\Longrightarrow\; {}^4\text{He} \quad (75\%\ \text{H},\; 25\%\ \text{He}), \qquad \sigma_{\text{T}} = \frac{8\pi}{3} \left(\frac{e^2}{4\pi\varepsilon_0 m_e c^2}\right)^2 \approx 6.65 \times 10^{-29}\text{ m}^2
 \]</div>
-<p>The primordial elemental composition of the universe was carved in stone: <strong>75% Hydrogen, 25% Helium-4, and trace Lithium-7</strong>.</p>
-<p>Yet, reality remained pitch-black for 380,000 years because free electrons continuously scattered all photons through Thomson scattering:</p>
-<div class="arithmatex">\[
-\sigma_{\text{T}} = \frac{8\pi}{3} \left(\frac{e^2}{4\pi\varepsilon_0 m_e c^2}\right)^2 \approx 6.65 \times 10^{-29}\text{ m}^2
-\]</div>
+</details>
+</div>
 <hr />
 <h2 id="act-iii-the-first-evidence-recombination-sahas-equation-the-cmbr-ladder">Act III: The First Evidence — Recombination, Saha's Equation &amp; The CMBR Ladder<a class="headerlink" href="#act-iii-the-first-evidence-recombination-sahas-equation-the-cmbr-ladder" title="Permanent link">&para;</a></h2>
 <div class="cinema-jump-bar">
@@ -1535,30 +1243,31 @@ p + n \;\longrightarrow\; \text{D} + \gamma \qquad \Longrightarrow \qquad {}^4\t
   <button type="button" class="cinema-jump-btn" onclick="window.seekCosmicAct(3)">▶ Play Act III</button>
 </div>
 
-<p>As spacetime relentlessly expanded over 380,000 years, the cosmic temperature steadily decayed. And when the universe reached precisely <strong>380,000 years of age</strong>, a foundational law of physical chemistry formulated in 1920 by legendary Indian astrophysicist <strong>Meghnad Saha</strong> took command:</p>
+<div class="ohg-step">
+<p>When the universe reached precisely <strong>380,000 years of age</strong>, thermal energy dropped below Hydrogen's <span class="arithmatex">\(\chi_i = 13.6\text{ eV}\)</span> ionization potential at <strong>3,000 Kelvin</strong>. Formulated in 1920 by Indian astrophysicist <strong>Meghnad Saha</strong>, thermal ionization balance abruptly shifted: protons captured free electrons into <strong>Neutral Hydrogen</strong> (<strong>The Epoch of Recombination</strong>), optical depth plunged (<span class="arithmatex">\(\tau \to 0\)</span>), and photons decoupled to cross the cosmos freely.</p>
+<h3 id="the-cosmic-evidence-ladder">The Cosmic Evidence Ladder<a class="headerlink" href="#the-cosmic-evidence-ladder" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>1964 &bull; Arno Penzias &amp; Robert Wilson (Bell Labs):</strong> Aimed the Holmdel horn antenna at the sky and detected an isotropic 4 GHz microwave hiss—the liberated afterglow of creation (Nobel Prize).</li>
+<li><strong>1992 &bull; NASA COBE Satellite:</strong> Measured the FIRAS spectrum and proved it is nature's most perfect blackbody curve at <span class="arithmatex">\(T_{\text{CMBR}} = 2.7255 \pm 0.0006\text{ K}\)</span>.</li>
+<li><strong>2003 &bull; NASA WMAP:</strong> Mapped CMB temperature ripples across the full sky, constraining cosmic age to <span class="arithmatex">\(13.77\text{ Billion Years}\)</span>.</li>
+<li><strong>2013 &bull; ESA Planck Observatory:</strong> Resolved <strong>Baryon Acoustic Oscillations</strong>—primordial sound-wave variations of just <span class="arithmatex">\(18\ \mu\text{K}\)</span> (<span class="arithmatex">\(1\)</span> part in <span class="arithmatex">\(100,000\)</span>) that seeded dark-matter filaments and cosmic structure.</li>
+</ul>
+<details class="ohg-details">
+<summary>Mathematical Formulation — Saha Ionization, Optical Depth &amp; Planck Blackbody</summary>
+<p><strong>Saha Thermal Ionization Equation (Meghnad Saha, 1920):</strong></p>
 <div class="arithmatex">\[
 \frac{n_{i+1} n_e}{n_i} = \frac{2 g_{i+1}}{g_i} \left(\frac{2\pi m_e k_B T}{h^2}\right)^{3/2} \exp\left(-\frac{\chi_i}{k_B T}\right)
 \]</div>
-<p>Where <span class="arithmatex">\(\chi_i = 13.6\text{ eV}\)</span> is the ionization potential of Hydrogen. The cosmic temperature fell to exactly <strong>3,000 Kelvin</strong> (<span class="arithmatex">\(2,700\ ^\circ\text{C}\)</span>). Thermal kinetic energy plummeted below the 13.6 electron-volt threshold. In an instant, protons captured free electrons into stable quantum shells, creating the universe's first neutral atoms: <strong>Neutral Hydrogen</strong>.</p>
-<p>This historic watershed is known as <strong>The Epoch of Recombination</strong>. And the moment free electrons were locked away, the fog cleared. Optical depth dropped to zero:</p>
+<p><strong>Optical Depth Collapse &amp; Photon Decoupling:</strong></p>
 <div class="arithmatex">\[
 \tau = \int n_e \sigma_{\text{T}} c \, dt \;\longrightarrow\; 0 \qquad \Longrightarrow \qquad \text{Cosmic Transparency}
 \]</div>
-<p>Trapped photons were liberated to travel freely across the cosmos in straight lines: <strong>Photon Decoupling</strong>. In a single cosmological heartbeat, the universe became crystal-clear and transparent!</p>
-<h3 id="the-cosmic-evidence-ladder">The Cosmic Evidence Ladder<a class="headerlink" href="#the-cosmic-evidence-ladder" title="Permanent link">&para;</a></h3>
-<p>Trace the empirical steps along humanity's evidence ladder:</p>
-<ul>
-<li><strong>1964 &bull; Arno Penzias &amp; Robert Wilson (Bell Labs):</strong> Aimed the Holmdel horn antenna at the sky and detected an unyielding, isotropic 4 GHz microwave hiss. It was the liberated afterglow of creation—earning them the Nobel Prize.</li>
-<li><strong>1992 &bull; NASA COBE Satellite:</strong> Measured this radiation with the FIRAS instrument and proved it was the most perfect blackbody spectrum ever observed in nature, confirming the Big Bang beyond all scientific doubt:</li>
-</ul>
+<p><strong>COBE / FIRAS Planck Blackbody Spectrum:</strong></p>
 <div class="arithmatex">\[
 I(\nu, T) = \frac{2h\nu^3}{c^2} \frac{1}{e^{\frac{h\nu}{k_B T}} - 1}, \qquad T_{\text{CMBR}} = 2.7255 \pm 0.0006\text{ Kelvin}
 \]</div>
-<ul>
-<li><strong>2003 &bull; NASA WMAP:</strong> Mapped subtle temperature ripples across the cosmic sphere with unprecedented clarity, constraining the age of the universe to <span class="arithmatex">\(13.77\text{ Billion Years}\)</span>.</li>
-<li><strong>2013 &bull; ESA Planck Observatory:</strong> Delivered the ultimate, gold-standard portrait of our infant universe: <strong>The Cosmic Microwave Background Radiation (CMBR)</strong>.</li>
-</ul>
-<p>The mottled red and blue patches on Planck's map represent temperature variations of <strong>only one part in 100,000</strong>—a mere <span class="arithmatex">\(18\ \mu\text{K}\)</span>! These are the primordial <strong>Baryon Acoustic Oscillations</strong>—sound waves vibrating through the embryonic plasma that gathered dark matter and hydrogen gas, igniting the Cosmic Dawn!</p>
+</details>
+</div>
 <hr />
 <h2 id="act-iv-the-deepest-gaze-expanding-spacetime-hubble-the-jwst-revolution">Act IV: The Deepest Gaze — Expanding Spacetime, Hubble &amp; The JWST Revolution<a class="headerlink" href="#act-iv-the-deepest-gaze-expanding-spacetime-hubble-the-jwst-revolution" title="Permanent link">&para;</a></h2>
 <div class="cinema-jump-bar">
@@ -1566,52 +1275,42 @@ I(\nu, T) = \frac{2h\nu^3}{c^2} \frac{1}{e^{\frac{h\nu}{k_B T}} - 1}, \qquad T_{
   <button type="button" class="cinema-jump-btn" onclick="window.seekCosmicAct(4)">▶ Play Act IV</button>
 </div>
 
-<p>In 1929, American astronomer Edwin Hubble analyzed the spectral absorption lines of distant nebulae, making an astounding discovery: Every distant galaxy exhibited a systematic shift toward longer, redder wavelengths. He formulated <strong>Hubble's Law</strong>:</p>
-<div class="arithmatex">\[
-v = H_0 \cdot d, \qquad H_0 \approx 70\text{ km/s/Mpc}
-\]</div>
-<p>The velocity of recession is directly proportional to distance: the farther a galaxy lies, the faster it recedes from Earth! Expanding spacetime stretches the traveling waves of light passing through it.</p>
-<p>In 1998, astronomers measuring <strong>Type Ia Supernovae</strong>—exploding white dwarf standard candles—uncovered a second revolutionary shock: Approximately 5 billion years ago, cosmic expansion began speeding up (<strong>Accelerating Expansion</strong>), driven by <strong>Dark Energy (<span class="arithmatex">\(\Lambda\)</span>)</strong>, which constitutes over <span class="arithmatex">\(68.3\%\)</span> of the total cosmic energy density:</p>
-<div class="arithmatex">\[
-\Omega_\Lambda \approx 68.3\%, \qquad \Omega_m \approx 26.8\%, \qquad \Omega_b \approx 4.9\%
-\]</div>
+<div class="ohg-step">
+<p>In 1929, Edwin Hubble proved distant galaxies recede proportionally to their distance (<span class="arithmatex">\(v = H_0 d\)</span>, <span class="arithmatex">\(H_0 \approx 70\text{ km/s/Mpc}\)</span>). Seven decades later, <strong>Type Ia Supernovae</strong> measurements revealed that ~5 billion years ago expansion shifted into <strong>Accelerating Expansion</strong> driven by <strong>Dark Energy (<span class="arithmatex">\(\Lambda\)</span>)</strong>—accounting for <span class="arithmatex">\(\approx 68.3\%\)</span> of cosmic energy density.</p>
 <h3 id="telescopic-lookback-hubble-vs-jwst">Telescopic Lookback: Hubble vs. JWST<a class="headerlink" href="#telescopic-lookback-hubble-vs-jwst" title="Permanent link">&para;</a></h3>
 <ul>
-<li><strong>Hubble Space Telescope:</strong> Captured the <strong>Hubble Ultra Deep Field</strong> in the constellation Fornax, reaching galaxy <strong>GN-z11</strong> (<span class="arithmatex">\(z = 10.60\)</span>), viewing light from when the universe was only <strong>400 million years old</strong>. Yet Hubble hit an optical dust wall.</li>
-<li><strong>James Webb Space Telescope (JWST):</strong> Stationed <span class="arithmatex">\(1.5\text{ million km}\)</span> away at Sun-Earth Lagrange Point 2 (L2), equipped with gold-coated beryllium mirrors and NIRCam. In May 2024, JWST shattered all astronomical records by confirming galaxy <strong>JADES-GS-z14-0</strong>:</li>
+<li><strong>Hubble Space Telescope:</strong> Reached galaxy <strong>GN-z11</strong> (<span class="arithmatex">\(z = 10.60\)</span>, ~400 Myr after the Big Bang) in the Fornax Ultra Deep Field before hitting an optical dust wall.</li>
+<li><strong>James Webb Space Telescope (JWST):</strong> Positioned at Sun-Earth L2 (<span class="arithmatex">\(1.5\text{ million km}\)</span> out) with NIRCam infrared optics, JWST confirmed galaxy <strong>JADES-GS-z14-0</strong> at <strong><span class="arithmatex">\(z = 14.32\)</span></strong>—just <strong>290 million years</strong> after the Big Bang (<span class="arithmatex">\(13.51\text{ Billion Years}\)</span> lookback).</li>
 </ul>
+<details class="ohg-details">
+<summary>Cosmological Density Budget &amp; Lookback Equations</summary>
+<div class="arithmatex">\[
+v = H_0 \cdot d \quad (H_0 \approx 70\text{ km/s/Mpc}), \qquad \Omega_\Lambda \approx 68.3\%, \quad \Omega_m \approx 26.8\%, \quad \Omega_b \approx 4.9\%
+\]</div>
 <div class="arithmatex">\[
 z = 14.32 \qquad \Longrightarrow \qquad t_{\text{lookback}} = 13.51\text{ Billion Years} \quad (\mathbf{290\text{ Myr after Big Bang}})
 \]</div>
-<p>This discovery proved that massive stars formed far earlier than anticipated, initiating the reionization epoch.</p>
+</details>
+</div>
 <hr />
 <h2 id="the-stellar-lifecycle-the-cosmic-family-tree-the-periodic-table">The Stellar Lifecycle: The Cosmic Family Tree &amp; The Periodic Table<a class="headerlink" href="#the-stellar-lifecycle-the-cosmic-family-tree-the-periodic-table" title="Permanent link">&para;</a></h2>
-<p>Now that the first stars were blazing across the cosmos... how did they live, evolve, and die? To understand how the elements of the Periodic Table were created, we must trace the cosmic family tree of all stars: <strong>The Stellar Lifecycle</strong>.</p>
-<p>Every star begins inside a vast, cold <strong>Nebula</strong>—a nursery of interstellar gas and dust. Under gravity, dense pockets collapse into dark, compact <strong>Bok Globules</strong>, governed by the <strong>Jeans Instability Criterion</strong>:</p>
+<div class="ohg-step">
+<p>Inside cold molecular nebulae, gas clumps exceed the <strong>Jeans Instability Criterion</strong> (<span class="arithmatex">\(M &gt; M_J\)</span>) and collapse into Bok Globules and rotating Protostars. Mass alone decides stellar fate:</p>
+<ul>
+<li><strong>Below <span class="arithmatex">\(0.08\,M_\odot\)</span>:</strong> Fails hydrogen ignition (<span class="arithmatex">\(&lt; 10^7\text{ K}\)</span>) <span class="arithmatex">\(\to\)</span> <strong>Brown Dwarf</strong>.</li>
+<li><strong>Low-to-Intermediate Mass (<span class="arithmatex">\(0.08\text{--}8\,M_\odot\)</span>, like our Sun):</strong> Burns steadily on the Main Sequence, swells into a <strong>Red Giant</strong>, sheds a <strong>Planetary Nebula</strong>, and leaves a degenerate <strong>White Dwarf</strong>.</li>
+<li><strong>Massive Stars (<span class="arithmatex">\(&gt; 8\,M_\odot\)</span>):</strong> Ignite concentric fusion shells inside <strong>Red Supergiants</strong> all the way to an end-of-the-line iron-nickel core (<span class="arithmatex">\(\text{H} \to \text{He} \to \text{C/O} \to \text{Si/S} \to {}^{62}\text{Ni}/{}^{56}\text{Fe}\)</span>).</li>
+</ul>
+<details class="ohg-details">
+<summary>Jeans Mass Criterion &amp; Massive Star Fusion Cascade</summary>
 <div class="arithmatex">\[
 M &gt; M_J \approx \left(\frac{5 k_B T}{G \mu m_H}\right)^{3/2} \left(\frac{3}{4\pi \rho}\right)^{1/2}
 \]</div>
-<p>Condensing further into a glowing, rotating <strong>Protostar</strong>.</p>
-<p>Here, mass dictates cosmic destiny!</p>
-<ul>
-<li>If an embryo gathers less than eight percent of the Sun's mass (<span class="arithmatex">\(M &lt; 0.08\ M_\odot\)</span>), its core never reaches the 10 million Kelvin needed for hydrogen fusion. It becomes a <strong>Brown Dwarf</strong>—a failed star drifting in the dark.</li>
-<li>But if it crosses that critical <span class="arithmatex">\(0.08\ M_\odot\)</span> mass threshold, thermonuclear fusion ignites! The star enters the <strong>Main Sequence</strong>, spending millions or billions of years in stable hydrostatic equilibrium.</li>
-</ul>
-<h3 id="the-divergence-of-stellar-destiny">The Divergence of Stellar Destiny<a class="headerlink" href="#the-divergence-of-stellar-destiny" title="Permanent link">&para;</a></h3>
-<p>When hydrogen in the core is finally exhausted, stellar destiny splits into two radically divergent paths:</p>
-<ol>
-<li>
-<p><strong>For Low-to-Intermediate Mass Stars (like our Sun, <span class="arithmatex">\(M &lt; 8\ M_\odot\)</span>):</strong><br />
-   The star expands into a swollen <strong>Red Giant</strong>. Its core begins fusing helium, and eventually it gently puffs off its outer layers into a glowing, iridescent <strong>Planetary Nebula</strong>. At its center remains a dense, Earth-sized degenerate stellar ember: a <strong>White Dwarf</strong>, which over trillions of years will cool into a silent <strong>Black Dwarf</strong>.</p>
-</li>
-<li>
-<p><strong>For Massive Stars (exceeding eight solar masses, <span class="arithmatex">\(M &gt; 8\ M_\odot\)</span>):</strong><br />
-   They swell into colossal <strong>Red Supergiants</strong>! Inside these cosmic giants, gravity crushes the core to extreme temperatures, fusing fuels in concentric onion-like shells:</p>
-</li>
-</ol>
 <div class="arithmatex">\[
 \text{Hydrogen} \;\longrightarrow\; \text{Helium} \;\longrightarrow\; \text{Carbon \&amp; Oxygen} \;\longrightarrow\; \text{Silicon \&amp; Sulfur} \;\longrightarrow\; \mathbf{Nickel\text{-}62\ \&amp;\ Iron\text{-}56}
 \]</div>
+</details>
+</div>
 <hr />
 <h2 id="act-v-the-forge-of-the-elements-fred-hoyle-chandrasekhar-the-stardust-engine">Act V: The Forge of the Elements — Fred Hoyle, Chandrasekhar &amp; The Stardust Engine<a class="headerlink" href="#act-v-the-forge-of-the-elements-fred-hoyle-chandrasekhar-the-stardust-engine" title="Permanent link">&para;</a></h2>
 <div class="cinema-jump-bar">
@@ -1619,51 +1318,38 @@ M &gt; M_J \approx \left(\frac{5 k_B T}{G \mu m_H}\right)^{3/2} \left(\frac{3}{4
   <button type="button" class="cinema-jump-btn" onclick="window.seekCosmicAct(5)">▶ Play Act V</button>
 </div>
 
-<p>For decades, early cosmologists believed all elements were forged during the Big Bang. Yet nuclear physicists hit an insurmountable barrier: <strong>Nature has no stable atomic nuclei with mass numbers 5 or 8!</strong></p>
-<ul>
-<li>Adding a proton to Helium-4 forms Lithium-5, which decays in <span class="arithmatex">\(10^{-22}\text{ s}\)</span>.</li>
-<li>Fusing two Helium-4 nuclei forms Beryllium-8, which decays in <span class="arithmatex">\(10^{-16}\text{ s}\)</span>.</li>
-</ul>
-<h3 id="fred-hoyle-the-765-mev-carbon-resonance">Fred Hoyle &amp; The 7.65 MeV Carbon Resonance<a class="headerlink" href="#fred-hoyle-the-765-mev-carbon-resonance" title="Permanent link">&para;</a></h3>
-<p>In the early 1950s, English astrophysicist <strong>Fred Hoyle</strong> reasoned backward from the existence of life: If Carbon exists in human hands, stars must have found a way to forge Carbon-12 via the <strong>Triple-Alpha Process</strong> (<span class="arithmatex">\(3 \times {}^4\text{He} \to {}^{12}\text{C}\)</span>).</p>
-<p>Hoyle predicted that Carbon-12 <strong>must possess an undiscovered, excited quantum resonance level at precisely 7.65 MeV</strong>! William Fowler tested this at Caltech and confirmed the <strong>Hoyle State</strong> at exactly <span class="arithmatex">\(7.654\text{ MeV}\)</span>, amplifying fusion by millions of times:</p>
+<div class="ohg-step">
+<p>Early Big Bang models hit a wall: <strong>Nature has no stable nuclei with mass numbers 5 or 8</strong> (<span class="arithmatex">\({}^5\text{Li}\)</span> decays in <span class="arithmatex">\(10^{-22}\text{ s}\)</span>; <span class="arithmatex">\({}^8\text{Be}\)</span> decays in <span class="arithmatex">\(10^{-16}\text{ s}\)</span>).</p>
+<div class="ohg-callout">
+<div class="ohg-callout-title">Breakthrough Resonances &amp; Stellar Limits <span class="ohg-pill ohg-pill--accent">7.654 MeV &amp; 1.44 M☉</span></div>
+<p><strong>1. Fred Hoyle's Triple-Alpha State:</strong> Predicting from human carbon chemistry that <span class="arithmatex">\({}^{12}\text{C}\)</span> must have an excited resonance around 7.65 MeV, Hoyle &amp; Fowler confirmed the 7.654 MeV state bridging <span class="arithmatex">\({}^8\text{Be} + {}^4\text{He} \to {}^{12}\text{C}^*\)</span>.<br>
+  <strong>2. Chandrasekhar's <span class="arithmatex">\(1.44\ M_\odot\)</span> Limit (1930):</strong> When an iron core exceeds <span class="arithmatex">\(1.44\ M_\odot\)</span>, electron degeneracy pressure collapses (<span class="arithmatex">\(p + e^- \to n + \nu_e\)</span>) in a <strong>Type II Core-Collapse Supernova</strong>, forging heavy elements (<span class="arithmatex">\({}^{197}\text{Au}, {}^{195}\text{Pt}, {}^{238}\text{U}\)</span>) via rapid neutron capture (<span class="arithmatex">\(r\)</span>-process) and seeding third-generation <strong>Population I</strong> stars like our Sun.</p>
+</div>
+<details class="ohg-details">
+<summary>Nuclear Reactions &amp; Thermodynamic Entropy Equations</summary>
+<ol>
+<li><strong>Hoyle Triple-Alpha Process (<span class="arithmatex">\(7.654\text{ MeV}\)</span> Resonance):</strong></li>
+</ol>
 <div class="arithmatex">\[
 3 {}^4\text{He} \;\longrightarrow\; {}^8\text{Be} + {}^4\text{He} \;\longrightarrow\; {}^{12}\text{C}^* (7.654\text{ MeV}) \;\longrightarrow\; {}^{12}\text{C} + \gamma
 \]</div>
-<p>In the landmark 1957 <strong>B²FH paper</strong> (Burbidge, Burbidge, Fowler, Hoyle), the truth was cemented: Every heavy element in your body was synthesized inside stars. <strong>We are all stardust.</strong></p>
-<h3 id="the-chandrasekhar-limit-supernova-nucleosynthesis-144-solar-masses">The Chandrasekhar Limit &amp; Supernova Nucleosynthesis (1.44 Solar Masses)<a class="headerlink" href="#the-chandrasekhar-limit-supernova-nucleosynthesis-144-solar-masses" title="Permanent link">&para;</a></h3>
-<p>Iron represents the most tightly bound nucleus in the cosmos. Fusing beyond iron consumes energy rather than releasing it. When an iron core forms, radiation pressure vanishes, resisted only by <strong>Electron Degeneracy Pressure</strong>.</p>
-<p>In 1930, 19-year-old Indian student <strong>Subrahmanyan Chandrasekhar</strong> proved that electron degeneracy has an unyielding physical ceiling:</p>
+<ol>
+<li><strong>Chandrasekhar Electron Degeneracy Ceiling &amp; <span class="arithmatex">\(r\)</span>-Process Nucleosynthesis:</strong></li>
+</ol>
 <div class="arithmatex">\[
-M_{\text{Chandrasekhar}} \approx \frac{\omega_3^0}{4\pi}\left(\frac{h c}{G}\right)^{3/2}\left(\frac{Z}{A m_H}\right)^2 \approx 1.44\ M_\odot
+M_{\text{Chandrasekhar}} \approx \frac{\omega_3^0}{4\pi}\left(\frac{h c}{G}\right)^{3/2}\left(\frac{Z}{A m_H}\right)^2 \approx 1.44\ M_\odot, \qquad p + e^- \;\longrightarrow\; n + \nu_e
 \]</div>
-<p>The moment the collapsing iron core exceeds <span class="arithmatex">\(1.44\ M_\odot\)</span>, relativistic gravity crushes electrons into protons:</p>
-<div class="arithmatex">\[
-p + e^- \;\longrightarrow\; n + \nu_e
-\]</div>
-<p>In a fraction of a second, an iron core the size of Earth collapses into a ball of pure neutrons just twenty kilometers wide! The infalling outer star slams into this incompressible neutron ball and detonates: <strong>A Type II Core-Collapse Supernova!</strong></p>
-<p>In this blast, free neutron densities exceed <span class="arithmatex">\(n_n &gt; 10^{20}\text{ neutrons/cm}^3\)</span>. Through the <strong>r-process (Rapid Neutron Capture)</strong>, atomic nuclei gorge on neutrons faster than they decay, forging the heaviest elements in the universe:</p>
 <div class="arithmatex">\[
 \tau_n \ll \tau_\beta \qquad \Longrightarrow \qquad {}^{56}\text{Fe} + n \;\longrightarrow\; \dots \;\longrightarrow\; {}^{197}\text{Au},\; {}^{195}\text{Pt},\; {}^{238}\text{U}
 \]</div>
-<p>What remains behind is an ultra-dense <strong>Neutron Star</strong>, or if the core exceeds three solar masses, it collapses into a <strong>Black Hole</strong>!</p>
-<h3 id="the-grand-cosmic-loop-star-generations">The Grand Cosmic Loop &amp; Star Generations<a class="headerlink" href="#the-grand-cosmic-loop-star-generations" title="Permanent link">&para;</a></h3>
-<p>The supernova shockwave hurls all these forged heavy elements back into interstellar space, seeding a brand new, enriched nebula!</p>
-<ul>
-<li><strong>Population III Stars:</strong> The pristine first generation, born of pure Hydrogen and Helium with zero metals.</li>
-<li><strong>Population II Stars:</strong> Old, metal-poor stars formed from early enriched gas.</li>
-<li><strong>Population I Stars (Our Sun):</strong> Third-generation stars born billions of years later from rich, recycled nebular gas containing iron, silicon, carbon, and oxygen—making rocky planets and life possible!</li>
-</ul>
-<h3 id="the-thermodynamic-paradox">The Thermodynamic Paradox<a class="headerlink" href="#the-thermodynamic-paradox" title="Permanent link">&para;</a></h3>
-<p>The Second Law dictates that total entropy must increase (<span class="arithmatex">\(\Delta S &gt; 0\)</span>). How could cosmic gas assemble into ordered solar systems? Through <strong>Gibbs Free Energy</strong>:</p>
-<div class="arithmatex">\[
-\Delta G = \Delta H - T\Delta S &lt; 0
-\]</div>
-<p>As atoms bind together, they release binding heat (<span class="arithmatex">\(\Delta H\)</span>). Radiating this heat into the freezing <strong>2.725 Kelvin vacuum heat sink</strong> of space causes an astronomical entropy surge in the universe:</p>
+<ol>
+<li><strong>Thermodynamic Paradox &amp; Vacuum Entropy Sink:</strong> Local planetary order forms (<span class="arithmatex">\(\Delta G = \Delta H - T\Delta S &lt; 0\)</span>) by dumping binding heat into the freezing <span class="arithmatex">\(2.725\text{ K}\)</span> space vacuum:</li>
+</ol>
 <div class="arithmatex">\[
 \Delta S_{\text{universe}} = \frac{Q}{T_{\text{sink}}} \qquad (T_{\text{sink}} = 2.725\text{ K})
 \]</div>
-<p>Purchasing local planetary order at the cost of global cosmic entropy!</p>
+</details>
+</div>
 <hr />
 <h2 id="act-vi-the-suns-ignition-helioseismology-the-tachocline-the-planetary-shield">Act VI: The Sun's Ignition — Helioseismology, The Tachocline &amp; The Planetary Shield<a class="headerlink" href="#act-vi-the-suns-ignition-helioseismology-the-tachocline-the-planetary-shield" title="Permanent link">&para;</a></h2>
 <div class="cinema-jump-bar">
@@ -1671,12 +1357,12 @@ p + e^- \;\longrightarrow\; n + \nu_e
   <button type="button" class="cinema-jump-btn" onclick="window.seekCosmicAct(6)">▶ Play Act VI</button>
 </div>
 
-<p>Approximately 4.6 billion years ago, inside the Orion Arm of the Milky Way, a passing supernova shockwave compressed a giant molecular cloud. Conserving angular momentum (<span class="arithmatex">\(L = I\omega\)</span>), the collapsing cloud flattened into the <strong>Protoplanetary Disk</strong>.</p>
-<p>Over 99.8% of the mass collapsed into the center. Core temperatures reached 15 million Kelvin, igniting: <strong>Proton-Proton Chain Thermonuclear Fusion</strong>:</p>
+<div class="ohg-step">
+<p>Approximately 4.6 billion years ago in the Milky Way's Orion Arm, a supernova shockwave compressed a giant molecular cloud. Conserving angular momentum (<span class="arithmatex">\(L = I\omega\)</span>), the cloud flattened into a <strong>Protoplanetary Disk</strong> with 99.8% of mass collapsing into the center. At <strong>15 million Kelvin</strong>, our Sun ignited <strong>Proton-Proton Chain Thermonuclear Fusion</strong>:</p>
 <div class="arithmatex">\[
 4p \;\longrightarrow\; {}^4\text{He} + 2e^+ + 2\nu_e + 26.73\text{ MeV} \qquad (\Delta m \approx 0.71\%)
 \]</div>
-<p>Our star—<strong>The Sun</strong>—awakened!</p>
+</div>
 <hr />
 <!-- SIMULATION 2: 3D SUN ANATOMY & HELIOSEISMIC CUTAWAY -->
 <div class="interactive-lab-container" id="sim-sun-3d">
@@ -1715,23 +1401,21 @@ p + e^- \;\longrightarrow\; n + \nu_e
   </div>
 </div>
 
+<div class="ohg-step">
 <h3 id="helioseismology-listening-to-the-sound-of-the-sun">Helioseismology: Listening to the Sound of the Sun<a class="headerlink" href="#helioseismology-listening-to-the-sound-of-the-sun" title="Permanent link">&para;</a></h3>
-<p>Because solar photons undergo random-walk scattering taking <strong>100,000 to 170,000 years</strong> to escape from the core to the photosphere:</p>
-<div class="arithmatex">\[
-t_{\text{diff}} \approx \frac{R^2}{c \cdot l_{\text{mfp}}} \approx 100,000\text{--}170,000\text{ Years}
-\]</div>
-<p>Astrophysicists cannot see the interior directly. Instead, <strong>we listen to the acoustic resonances of the Sun</strong>!</p>
-<p>Turbulent convective plumes continuously excite acoustic sound waves (<strong><span class="arithmatex">\(p\)</span>-modes</strong>) with a characteristic 5-minute resonance period (<span class="arithmatex">\(3\text{ mHz}\)</span>):</p>
-<div class="arithmatex">\[
-\nabla^2 \psi - \frac{1}{c_s^2} \frac{\partial^2 \psi}{\partial t^2} = 0, \qquad c_s = \sqrt{\frac{\gamma k_B T}{\mu m_H}}
-\]</div>
-<p>Spacecraft like NASA's SOHO, SDO, and India's <strong>ADITYA-L1</strong> (stationed at Sun-Earth L1, <span class="arithmatex">\(r_{\text{L1}} \approx 1.5 \times 10^6\text{ km}\)</span>) decode these Doppler velocity shifts, revealing:</p>
+<p>Because solar photons undergo random-walk scattering taking <strong>100,000 to 170,000 years</strong> to diffuse from the core to the photosphere, astrophysicists listen to interior <strong>5-minute <span class="arithmatex">\(p\)</span>-mode acoustic resonances</strong> (<span class="arithmatex">\(3\text{ mHz}\)</span>). Missions like SOHO, SDO, and India's <strong>ADITYA-L1</strong> (at Sun-Earth L1, <span class="arithmatex">\(1.5 \times 10^6\text{ km}\)</span>) decode these Doppler shifts.</p>
 <h3 id="the-tachocline-radial-shear-magnetic-dynamo">The Tachocline: Radial Shear &amp; Magnetic Dynamo<a class="headerlink" href="#the-tachocline-radial-shear-magnetic-dynamo" title="Permanent link">&para;</a></h3>
-<p>A razor-thin shear boundary (<span class="arithmatex">\(r \approx 0.69\text{--}0.71\,R_\odot\)</span>) separating the rigidly rotating radiative interior from the differentially rotating convective envelope:</p>
+<p>At <span class="arithmatex">\(r \approx 0.69\text{--}0.71\,R_\odot\)</span>, the razor-thin shear boundary separating the rigidly rotating radiative zone from the convective envelope drives the <strong><span class="arithmatex">\(\alpha\Omega\)</span>-Dynamo (Babcock-Leighton Cycle)</strong>—twisting magnetic flux ropes to power the 11-year Schwabe sunspot cycle and solar storms.</p>
+<details class="ohg-details">
+<summary>Radiative Diffusion, Acoustic Wave &amp; Tachocline Equations</summary>
+<div class="arithmatex">\[
+t_{\text{diff}} \approx \frac{R^2}{c \cdot l_{\text{mfp}}} \approx 100,000\text{--}170,000\text{ Years}, \qquad \nabla^2 \psi - \frac{1}{c_s^2} \frac{\partial^2 \psi}{\partial t^2} = 0, \quad c_s = \sqrt{\frac{\gamma k_B T}{\mu m_H}}
+\]</div>
 <div class="arithmatex">\[
 \frac{\partial \Omega}{\partial r} \ne 0 \qquad \Longrightarrow \qquad \alpha\Omega\text{-Dynamo (Babcock-Leighton Cycle)}
 \]</div>
-<p>Through this shear, the tachocline converts poloidal magnetic fields into intense toroidal magnetic ropes (<span class="arithmatex">\(\Omega\)</span>-effect), driving the 11-year Schwabe sunspot cycle and solar storms!</p>
+</details>
+</div>
 <hr />
 <!-- SIMULATION 3: 3D STELLAR GENESIS & FIRST SUN IGNITION STAGE -->
 <h3 id="the-3d-stellar-genesis-first-sun-ignition-stage">The 3D Stellar Genesis &amp; First Sun Ignition Stage<a class="headerlink" href="#the-3d-stellar-genesis-first-sun-ignition-stage" title="Permanent link">&para;</a></h3>
@@ -1779,15 +1463,19 @@ t_{\text{diff}} \approx \frac{R^2}{c \cdot l_{\text{mfp}}} \approx 100,000\text{
 <hr />
 <!-- SIMULATION 4: SUN-EARTH MAGNETOSPHERE SHIELD -->
 <h3 id="earths-planetary-shield-the-geodynamo">Earth's Planetary Shield: The Geodynamo<a class="headerlink" href="#earths-planetary-shield-the-geodynamo" title="Permanent link">&para;</a></h3>
-<p>Our Sun periodically unleashes violent Coronal Mass Ejections (CMEs, <span class="arithmatex">\(1,000\text{ km/s}\)</span>) and solar wind storms. The <strong>Carrington Event of 1859</strong> demonstrated the catastrophic currents space weather can induce on terrestrial power grids.</p>
-<p>Earth survived because its liquid iron outer core operates as a colossal <strong>Geodynamo</strong>, generating an impenetrable magnetic shield governed by the <strong>Lorentz Force</strong>:</p>
+<div class="ohg-step">
+<p>Our Sun periodically unleashes Coronal Mass Ejections (CMEs, <span class="arithmatex">\(&gt; 1,000\text{ km/s}\)</span>), as seen in the historic <strong>Carrington Event of 1859</strong>. Earth retains its oceans and breathable atmosphere because molten iron convection inside the outer core drives a planetary <strong>Geodynamo</strong> that deflects charged plasma via the <strong>Lorentz Force</strong>.</p>
+<div class="ohg-callout ohg-callout--warn">
+<div class="ohg-callout-title">Planetary Contrast: Earth vs. Mars <span class="ohg-pill ohg-pill--warn">Toggle Geodynamo Below</span></div>
+<p>Toggle the <strong>Geodynamo Shield</strong> OFF in Simulation Lab 03 below to see why Mars—after losing its core dynamo—had its early atmosphere stripped away by the unshielded solar wind.</p>
+</div>
+<details class="ohg-details">
+<summary>Lorentz Force &amp; Magnetopause Standoff Distance Equations</summary>
 <div class="arithmatex">\[
-\mathbf{F} = q(\mathbf{E} + \mathbf{v} \times \mathbf{B})
+\mathbf{F} = q(\mathbf{E} + \mathbf{v} \times \mathbf{B}), \qquad r_{\text{mp}} \approx \left(\frac{B_0^2}{2\mu_0 \rho v_{\text{sw}}^2}\right)^{1/6} \approx 10\ R_{\text{Earth}}
 \]</div>
-<p>The day-side standoff distance of Earth's magnetopause is determined by the balance between dynamic solar wind pressure and Earth's geomagnetic field pressure:</p>
-<div class="arithmatex">\[
-r_{\text{mp}} \approx \left(\frac{B_0^2}{2\mu_0 \rho v_{\text{sw}}^2}\right)^{1/6} \approx 10\ R_{\text{Earth}}
-\]</div>
+</details>
+</div>
 <div class="interactive-lab-container" id="sim-magnetosphere">
   <div class="sim-hud-header">
     <div class="sim-hud-title">
@@ -1911,12 +1599,52 @@ if (doc$) {
       
         <footer class="md-footer">
   
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../about/author/" class="md-footer__link md-footer__link--prev" aria-label="Previous: About Aditya">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                About Aditya
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../project-notes/" class="md-footer__link md-footer__link--next" aria-label="Next: Architecture &amp; Codex Notes">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Architecture & Codex Notes
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
   <div class="md-footer-meta md-typeset">
     <div class="md-footer-meta__inner md-grid">
       <div class="md-copyright">
   
     <div class="md-copyright__highlight">
-      Copyright &copy; 2026 Aditya &mdash; ADVANCED ANALYSIS
+      Copyright &copy; 2026 Aditya &mdash; ADVANCED ANALYSIS (Code0)
     </div>
   
   
@@ -1973,17 +1701,15 @@ if (doc$) {
       <div class="md-dialog__inner md-typeset"></div>
     </div>
     
-      <div class="md-progress" data-md-component="progress" role="progressbar"></div>
-    
     
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.instant", "navigation.instant.progress", "navigation.tracking", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.path", "navigation.indexes", "navigation.top", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.code.annotate", "content.tooltips", "header.autohide"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tracking", "navigation.sections", "navigation.expand", "navigation.path", "navigation.indexes", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.code.annotate", "content.tooltips"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
   
-      <script src="../assets/javascripts/bundle.c21346df.min.js"></script>
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="../javascripts/vendor/three.min.js"></script>
       
@@ -2004,13 +1730,82 @@ if (doc$) {
     
   <script type="module" src="../javascripts/getlayers-init.js"></script>
   <script>
-    if (typeof document$ !== 'undefined') {
-      document$.subscribe(function() {
-        if (typeof window.renderMathEverywhere === 'function') {
-          window.renderMathEverywhere();
+    // Search shortcut (Ctrl+K) + Origin HeartGold Grid Menu Overlay controller
+    (function() {
+      document.addEventListener("keydown", function(e) {
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
+          var toggle = document.getElementById("__search");
+          if (toggle) {
+            e.preventDefault();
+            toggle.checked = !toggle.checked;
+            if (toggle.checked) {
+              var input = document.querySelector(".md-search__input");
+              if (input) setTimeout(function() { input.focus(); }, 60);
+            }
+          }
         }
       });
-    }
+
+      function syncThemeButtons() {
+        var current = document.body.getAttribute("data-md-color-scheme") || "slate";
+        document.querySelectorAll(".ohg-theme-choice").forEach(function(btn) {
+          btn.classList.toggle("is-active", btn.getAttribute("data-ohg-scheme") === current);
+        });
+      }
+
+      function initOhgMenu() {
+        var btn = document.getElementById("ohg-menu-toggle");
+        var backdrop = document.getElementById("ohg-menu-backdrop");
+        var closeBtn = document.getElementById("ohg-menu-close");
+        if (!btn || !backdrop) return;
+
+        function setOpen(open) {
+          backdrop.hidden = !open;
+          btn.setAttribute("aria-expanded", open ? "true" : "false");
+          document.body.classList.toggle("ohg-menu-open", open);
+          if (open) syncThemeButtons();
+        }
+
+        btn.addEventListener("click", function() {
+          setOpen(backdrop.hidden);
+        });
+        if (closeBtn) {
+          closeBtn.addEventListener("click", function() { setOpen(false); });
+        }
+        backdrop.addEventListener("click", function(e) {
+          if (e.target === backdrop) setOpen(false);
+        });
+        backdrop.querySelectorAll("a").forEach(function(link) {
+          link.addEventListener("click", function() { setOpen(false); });
+        });
+        document.addEventListener("keydown", function(e) {
+          if (e.key === "Escape" && !backdrop.hidden) setOpen(false);
+        });
+
+        document.querySelectorAll(".ohg-theme-choice").forEach(function(choice) {
+          choice.addEventListener("click", function() {
+            var targetScheme = choice.getAttribute("data-ohg-scheme");
+            var inputs = document.querySelectorAll('form[data-md-component="palette"] input[data-md-color-scheme]');
+            inputs.forEach(function(inp) {
+              if (inp.getAttribute("data-md-color-scheme") === targetScheme) {
+                inp.click();
+              }
+            });
+            setTimeout(syncThemeButtons, 40);
+          });
+        });
+
+        var observer = new MutationObserver(syncThemeButtons);
+        observer.observe(document.body, { attributes: true, attributeFilter: ["data-md-color-scheme"] });
+        syncThemeButtons();
+      }
+
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", initOhgMenu);
+      } else {
+        initOhgMenu();
+      }
+    })();
   </script>
 
   </body>

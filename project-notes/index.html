@@ -6,16 +6,16 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Deep technical insights, research, reading summaries, and data-driven analysis by Aditya.">
+        <meta name="description" content="Personal research terminal and living UPSC Civil Services explorable atlas by Aditya. From cosmic genesis to modern governance, rendered through real-time 3D, physics, and interactive data.">
       
       
-        <meta name="author" content="aditya">
+        <meta name="author" content="Aditya">
       
       
         <link rel="canonical" href="https://rengokusensei.github.io/Code0/project-notes/">
       
       
-        <link rel="prev" href="../about/author/">
+        <link rel="prev" href="../cosmic-dawn/">
       
       
       
@@ -23,11 +23,11 @@
       
       
       <link rel="icon" href="../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
-        <title>Project Codex & Notes - ADVANCED ANALYSIS</title>
+        <title>Architecture & Codex Notes - ADVANCED ANALYSIS</title>
       
     
     
@@ -63,14 +63,14 @@
 
     
     
-  <!-- Author & site meta -->
   <meta name="author" content="Aditya">
   <meta name="site-url" content="https://rengokusensei.github.io/Code0/">
+  <meta name="referrer" content="no-referrer">
 
-  <!-- Fonts: Oswald & Space Grotesk (GetLayers Standard) -->
+  <!-- Fonts: Inter, Space Grotesk, JetBrains Mono, Playfair Display, Oswald -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Oswald:wght@500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet">
 
   <!-- ES Module Import Map for Three.js and Lenis -->
   <script type="importmap">
@@ -85,8 +85,8 @@
 
   <!-- KaTeX for High-Performance Mathematical Formulas -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
-  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="if(window.renderMathEverywhere) window.renderMathEverywhere();"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="if(window.renderMathEverywhere) window.renderMathEverywhere();"></script>
   <script>
     function renderMathEverywhere() {
       if (typeof renderMathInElement === 'function') {
@@ -100,16 +100,11 @@
           ignoredClasses: ["mermaid", "no-katex"],
           throwOnError: false
         });
-      } else {
-        setTimeout(renderMathEverywhere, 150);
       }
     }
+    window.renderMathEverywhere = renderMathEverywhere;
     document.addEventListener("DOMContentLoaded", renderMathEverywhere);
     window.addEventListener("load", renderMathEverywhere);
-    if (typeof document$ !== 'undefined') {
-      document$.subscribe(renderMathEverywhere);
-    }
-    window.renderMathEverywhere = renderMathEverywhere;
   </script>
 
   
@@ -124,7 +119,7 @@
     
     
     
-    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="purple">
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom">
   
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
@@ -145,75 +140,93 @@
     
       
 
-  
 
-<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
-  <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href=".." title="ADVANCED ANALYSIS" class="md-header__button md-logo" aria-label="ADVANCED ANALYSIS" data-md-component="logo">
-      
-  
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m16 11.78 4.24-7.33 1.73 1-5.23 9.05-6.51-3.75L5.46 19H22v2H2V3h2v14.54L9.5 8z"/></svg>
-
-    </a>
-    <label class="md-header__button md-icon" for="__drawer">
-      
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
-    </label>
-    <div class="md-header__title" data-md-component="header-title">
-      <div class="md-header__ellipsis">
-        <div class="md-header__topic">
-          <span class="md-ellipsis">
-            ADVANCED ANALYSIS
-          </span>
-        </div>
-        <div class="md-header__topic" data-md-component="header-topic">
-          <span class="md-ellipsis">
-            
-              Project Codex & Notes
-            
-          </span>
-        </div>
-      </div>
+<header class="md-header md-header--shadow ohg-header" data-md-component="header">
+  <nav class="md-header__inner ohg-header-inner" aria-label="Header">
+    <!-- Left: Clean Encyclopedia Brand Mark -->
+    <div class="ohg-header-left">
+      <a href=".." title="ADVANCED ANALYSIS" class="ohg-brand" data-md-component="logo">
+        <span class="ohg-brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+            <polyline points="2 17 12 22 22 17"/>
+            <polyline points="2 12 12 17 22 12"/>
+          </svg>
+        </span>
+        <span class="ohg-brand-text">
+          <span class="ohg-brand-title">ADVANCED ANALYSIS</span>
+          <span class="ohg-brand-sub">UPSC CIVIL SERVICES &amp; SCIENTIFIC ATLAS</span>
+        </span>
+      </a>
     </div>
-    
+
+    <!-- Right: Compact Search, Theme Toggle & ≡ Menu Popover Trigger (Zero Left Sidebar Clutter) -->
+    <div class="ohg-header-right">
       
-        <form class="md-header__option" data-md-component="palette">
+        
+        
+          <label class="ohg-search-trigger" for="__search" title="Search Encyclopedia (Ctrl+K or /)">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+            </svg>
+            <span class="ohg-search-placeholder">Search Atlas</span>
+            <kbd class="ohg-kbd">/</kbd>
+          </label>
+          <label class="md-header__button md-icon ohg-search-mobile-btn" for="__search" aria-label="Search">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+          </label>
+        
+      
+
+      
+        
+          <div class="ohg-palette-wrap">
+            <form class="md-header__option" data-md-component="palette">
   
     
     
     
-    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="purple"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
     
       <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
       </label>
     
   
     
     
     
-    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="deep-purple"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
     
       <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_0" hidden>
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
       </label>
     
   
 </form>
-      
-    
-    
-      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
-    
-    
-    
+          </div>
+        
       
       
-        <label class="md-header__button md-icon" for="__search">
-          
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
-        </label>
-        <div class="md-search" data-md-component="search" role="dialog">
+        <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+      
+
+      <button type="button" class="ohg-menu-btn" id="ohg-menu-toggle" aria-expanded="false" aria-controls="ohg-menu-backdrop">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+        <span>Menu</span>
+      </button>
+    </div>
+  </nav>
+
+  
+    
+    
+      <div class="md-search" data-md-component="search" role="dialog">
   <label class="md-search__overlay" for="__search"></label>
   <div class="md-search__inner" role="search">
     <form class="md-search__form" name="search">
@@ -252,136 +265,84 @@
     </div>
   </div>
 </div>
-      
     
-    
-      <div class="md-header__source">
-        <a href="https://github.com/RengokuSensei/Code0" title="Go to repository" class="md-source" data-md-component="source">
-  <div class="md-source__icon md-icon">
-    
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
-  </div>
-  <div class="md-source__repository">
-    RengokuSensei/Code0
-  </div>
-</a>
+  
+
+  <!-- Origin HeartGold-Style Grid Navigation Menu Sheet -->
+  <div class="ohg-menu-backdrop" id="ohg-menu-backdrop" hidden>
+    <div class="ohg-menu-panel" role="dialog" aria-modal="true" aria-labelledby="ohg-menu-heading">
+      <div class="ohg-menu-head">
+        <span class="ohg-menu-brand" id="ohg-menu-heading">ADVANCED ANALYSIS</span>
+        <button type="button" class="ohg-menu-close" id="ohg-menu-close" aria-label="Close navigation menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
       </div>
-    
-  </nav>
-  
-    
-      
-<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
-  <div class="md-grid">
-    <ul class="md-tabs__list">
-      
-        
-  
-  
-  
-  
-    <li class="md-tabs__item">
-      <a href=".." class="md-tabs__link">
-        
-  
-  
-    
-  
-  Home
 
+      <a href="../cosmic-dawn/" class="ohg-menu-cta">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+        </svg>
+        <span>Read Episode 01: The Cosmic Dawn</span>
       </a>
-    </li>
-  
 
-      
-        
-  
-  
-  
-  
-    <li class="md-tabs__item">
-      <a href="../cosmic-dawn/" class="md-tabs__link">
-        
-  
-  
-    
-  
-  Cosmic Dawn (Page 01)
+      <div class="ohg-menu-grid">
+        <a href=".." class="ohg-menu-tile">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          <span>Atlas Home</span>
+        </a>
+        <a href="../about/author/" class="ohg-menu-tile">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <span>About Aditya</span>
+        </a>
+        <a href="../cosmic-dawn/" class="ohg-menu-tile">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+          <span>Cosmic Dawn</span>
+        </a>
+        <a href="..#convergence-lab" class="ohg-menu-tile">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+          <span>Subject Labs</span>
+        </a>
+        <a href="..#atlas" class="ohg-menu-tile">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+          <span>UPSC Syllabus</span>
+        </a>
+        <a href="./" class="ohg-menu-tile is-current">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          <span>Codex Notes</span>
+        </a>
+      </div>
 
-      </a>
-    </li>
-  
+      <details class="ohg-menu-accordion">
+        <summary>
+          <span>Channels &amp; Background Utilities</span>
+          <span aria-hidden="true">▾</span>
+        </summary>
+        <div class="ohg-menu-sublinks">
+          <a href="..#marquee">Chronological Empirical Archive</a>
+          <a href="https://github.com/RengokuSensei/Code0" target="_blank" rel="noopener noreferrer">GitHub Foundry (RengokuSensei/Code0)</a>
+          <a href="https://t.me/oOlIOo_b0t" target="_blank" rel="noopener noreferrer">Telegram Dispatch (@oOlIOo_b0t)</a>
+          <a href="https://www.youtube.com/@ADVANCED_ANALYSIS" target="_blank" rel="noopener noreferrer">YouTube (@ADVANCED_ANALYSIS)</a>
+          <a href="../voice-studio/">Voice Synthesis Utility</a>
+          <a href="../type-garden/">Botanical Type Garden</a>
+        </div>
+      </details>
 
-      
-        
-  
-  
-  
-  
-    <li class="md-tabs__item">
-      <a href="../voice-studio/" class="md-tabs__link">
-        
-  
-  
-    
-  
-  Voice & Neural Studio
-
-      </a>
-    </li>
-  
-
-      
-        
-  
-  
-  
-  
-    <li class="md-tabs__item">
-      <a href="../about/author/" class="md-tabs__link">
-        
-  
-  
-    
-  
-  About Aditya
-
-      </a>
-    </li>
-  
-
-      
-        
-  
-  
-  
-    
-  
-  
-    <li class="md-tabs__item md-tabs__item--active">
-      <a href="./" class="md-tabs__link">
-        
-  
-  
-    
-  
-  Project Codex & Notes
-
-      </a>
-    </li>
-  
-
-      
-    </ul>
+      <div class="ohg-menu-theme-bar" role="group" aria-label="Color theme">
+        <button type="button" class="ohg-theme-choice" data-ohg-scheme="default">Light</button>
+        <button type="button" class="ohg-theme-choice" data-ohg-scheme="slate">Dark</button>
+      </div>
+    </div>
   </div>
-</nav>
-    
-  
 </header>
     
     <div class="md-container" data-md-component="container">
       
       
+        
+          
         
       
       <main class="md-main" data-md-component="main">
@@ -395,31 +356,17 @@
                     
 
 
-  
 
-
-<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
     <a href=".." title="ADVANCED ANALYSIS" class="md-nav__button md-logo" aria-label="ADVANCED ANALYSIS" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m16 11.78 4.24-7.33 1.73 1-5.23 9.05-6.51-3.75L5.46 19H22v2H2V3h2v14.54L9.5 8z"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 0 3 7l1.63 1.27L12 14l7.36-5.73L21 7zm7.37 10.73L12 16.47l-7.38-5.73L3 12l9 7 9-7zm0 5L12 21.47l-7.38-5.73L3 17l9 7 9-7z"/></svg>
 
     </a>
     ADVANCED ANALYSIS
   </label>
-  
-    <div class="md-nav__source">
-      <a href="https://github.com/RengokuSensei/Code0" title="Go to repository" class="md-source" data-md-component="source">
-  <div class="md-source__icon md-icon">
-    
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
-  </div>
-  <div class="md-source__repository">
-    RengokuSensei/Code0
-  </div>
-</a>
-    </div>
   
   <ul class="md-nav__list" data-md-scrollfix>
     
@@ -427,17 +374,48 @@
       
   
   
+    
   
   
-    <li class="md-nav__item">
-      <a href=".." class="md-nav__link">
+  
+    
+    
+      
         
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href=".." class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
     
   
-    Home
+    Encyclopedia
   
 
     
@@ -445,67 +423,30 @@
   
   
 
-      </a>
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../cosmic-dawn/" class="md-nav__link">
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_1" id="__nav_1_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            
   
-  
-  <span class="md-ellipsis">
-    
-  
-    Cosmic Dawn (Page 01)
-  
-
-    
-  </span>
-  
+    Encyclopedia
   
 
-      </a>
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../voice-studio/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Voice & Neural Studio
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-    
-      
-      
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
   
   
   
@@ -530,9 +471,38 @@
     </li>
   
 
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cosmic-dawn/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
     
-      
-      
+  
+    01. The Cosmic Dawn
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
   
   
     
@@ -554,7 +524,7 @@
   <span class="md-ellipsis">
     
   
-    Project Codex & Notes
+    Architecture & Codex Notes
   
 
     
@@ -572,7 +542,7 @@
   <span class="md-ellipsis">
     
   
-    Project Codex & Notes
+    Architecture & Codex Notes
   
 
     
@@ -1713,15 +1683,15 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#18-author-page-studio-overhaul-iris-benchmark-3d-mascot-companion-authentic-dossier" class="md-nav__link">
+  <a href="#19-author-page-studio-overhaul-iris-benchmark-3d-mascot-companion-authentic-dossier" class="md-nav__link">
     <span class="md-ellipsis">
       
-        18. Author Page Studio Overhaul: Iris-Benchmark 3D Mascot Companion &amp; Authentic Dossier
+        19. Author Page Studio Overhaul: Iris-Benchmark 3D Mascot Companion &amp; Authentic Dossier
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="18. Author Page Studio Overhaul: Iris-Benchmark 3D Mascot Companion &amp; Authentic Dossier">
+    <nav class="md-nav" aria-label="19. Author Page Studio Overhaul: Iris-Benchmark 3D Mascot Companion &amp; Authentic Dossier">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -1763,15 +1733,15 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#19-page-01-architectural-deployment-the-cosmic-dawn-the-empirical-universe" class="md-nav__link">
+  <a href="#20-page-01-architectural-deployment-the-cosmic-dawn-the-empirical-universe" class="md-nav__link">
     <span class="md-ellipsis">
       
-        19. Page 01 Architectural Deployment: The Cosmic Dawn — The Empirical Universe
+        20. Page 01 Architectural Deployment: The Cosmic Dawn — The Empirical Universe
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="19. Page 01 Architectural Deployment: The Cosmic Dawn — The Empirical Universe">
+    <nav class="md-nav" aria-label="20. Page 01 Architectural Deployment: The Cosmic Dawn — The Empirical Universe">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -1826,6 +1796,14 @@
     </ul>
   
 </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
       
     </li>
   
@@ -2973,15 +2951,15 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#18-author-page-studio-overhaul-iris-benchmark-3d-mascot-companion-authentic-dossier" class="md-nav__link">
+  <a href="#19-author-page-studio-overhaul-iris-benchmark-3d-mascot-companion-authentic-dossier" class="md-nav__link">
     <span class="md-ellipsis">
       
-        18. Author Page Studio Overhaul: Iris-Benchmark 3D Mascot Companion &amp; Authentic Dossier
+        19. Author Page Studio Overhaul: Iris-Benchmark 3D Mascot Companion &amp; Authentic Dossier
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="18. Author Page Studio Overhaul: Iris-Benchmark 3D Mascot Companion &amp; Authentic Dossier">
+    <nav class="md-nav" aria-label="19. Author Page Studio Overhaul: Iris-Benchmark 3D Mascot Companion &amp; Authentic Dossier">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -3023,15 +3001,15 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#19-page-01-architectural-deployment-the-cosmic-dawn-the-empirical-universe" class="md-nav__link">
+  <a href="#20-page-01-architectural-deployment-the-cosmic-dawn-the-empirical-universe" class="md-nav__link">
     <span class="md-ellipsis">
       
-        19. Page 01 Architectural Deployment: The Cosmic Dawn — The Empirical Universe
+        20. Page 01 Architectural Deployment: The Cosmic Dawn — The Empirical Universe
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="19. Page 01 Architectural Deployment: The Cosmic Dawn — The Empirical Universe">
+    <nav class="md-nav" aria-label="20. Page 01 Architectural Deployment: The Cosmic Dawn — The Empirical Universe">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -3098,8 +3076,6 @@
 
 
 
-  
-
 
               
               <article class="md-content__inner md-typeset">
@@ -3107,15 +3083,12 @@
                   
 
 
-  
-  
-
 
 <h1 id="advanced-analysis-project-codex-architecture-notes">ADVANCED ANALYSIS &bull; Project Codex &amp; Architecture Notes<a class="headerlink" href="#advanced-analysis-project-codex-architecture-notes" title="Permanent link">&para;</a></h1>
 <div class="codex-hud-nav">
   <div class="codex-hud-header">
     <span>⚡ MASTER CODEX HUD &bull; QUICK ACCESS REGISTRY</span>
-    <span class="telemetry-pill" style="font-size: 0.65rem;">18 MODULES ACTIVE</span>
+    <span class="ohg-pill ohg-pill--accent">20 MODULES ACTIVE</span>
   </div>
   <div class="codex-hud-pills">
     <a href="#1-project-overview-intellectual-core" class="codex-jump-pill">01. Overview &amp; Core</a>
@@ -3135,8 +3108,9 @@
     <a href="#15-canvas-native-motion-templates-spatial-transitions-animosapp-architecture" class="codex-jump-pill">15. animos.app Transitions</a>
     <a href="#16-multi-purpose-creative-scientific-visual-computing-theladybugapp-architecture" class="codex-jump-pill">16. Ladybug Multi-Engine</a>
     <a href="#17-master-session-ledger-handoff-protocol-multi-page-transition-blueprint" class="codex-jump-pill">17. Session Ledger</a>
-    <a href="#18-author-page-studio-overhaul-iris-benchmark-3d-mascot-companion-authentic-dossier" class="codex-jump-pill">18. 3D Mascot Studio</a>
-    <a href="#19-page-01-architectural-deployment-the-cosmic-dawn-the-empirical-universe" class="codex-jump-pill highlight-pill">19. Cosmic Dawn (Page 01)</a>
+    <a href="#18-author-dossier-cyber-glass-re-engineering-himalayan-topographic-telemetry-engine" class="codex-jump-pill">18. Author Topographic</a>
+    <a href="#19-author-page-studio-overhaul-iris-benchmark-3d-mascot-companion-authentic-dossier" class="codex-jump-pill">19. 3D Mascot Studio</a>
+    <a href="#20-page-01-architectural-deployment-the-cosmic-dawn-the-empirical-universe" class="codex-jump-pill highlight-pill">20. Cosmic Dawn (Page 01)</a>
   </div>
 </div>
 
@@ -3158,19 +3132,19 @@
 <h3 id="core-philosophy-advanced-analysis">Core Philosophy: "Advanced Analysis"<a class="headerlink" href="#core-philosophy-advanced-analysis" title="Permanent link">&para;</a></h3>
 <ul>
 <li>Merging deep-time scientific empirical evidence with modern computational design.</li>
-<li><strong>Visual Aesthetic</strong>: Obsidian / deep space background (<code>#070913</code>, <code>#0C0C0C</code>), high-contrast display typography (<code>Playfair Display Bold</code>, <code>DM Mono</code>, <code>Space Grotesk</code>, <code>JetBrains Mono</code>), procedural organic animations, and zero-build static performance.</li>
+<li><strong>Visual Aesthetic</strong>: Calm slate-navy / clean daylight polarities (<code>#111923</code> / <code>#ffffff</code>), crisp display typography (<code>Playfair Display</code>, <code>DM Mono</code>, <code>Space Grotesk</code>, <code>JetBrains Mono</code>), procedural interactive engines, and zero-build static performance.</li>
 </ul>
 <hr />
 <h2 id="2-technical-stack-architecture">2. Technical Stack &amp; Architecture<a class="headerlink" href="#2-technical-stack-architecture" title="Permanent link">&para;</a></h2>
 <ul>
-<li><strong>Static Engine</strong>: Material for MkDocs (<code>python3 -m mkdocs build</code>).</li>
+<li><strong>Static Engine</strong>: Material for MkDocs (<code>uv run --with mkdocs-material mkdocs build</code>).</li>
 <li><strong>Build Principle</strong>: <strong>Zero-Build Vanilla Web Architecture</strong></li>
 <li>Instantaneous compilation (~0.2s to 1.1s).</li>
 <li>No heavy Node/Webpack/Vite runtime bloat.</li>
 <li>Deployed directly to GitHub Pages via GitHub Actions (<code>main</code> &rarr; <code>gh-pages</code>).</li>
 <li><strong>Live URLs</strong>:</li>
 <li>Primary Portal: <a href="https://rengokusensei.github.io/Code0/">https://rengokusensei.github.io/Code0/</a></li>
-<li>Standalone Type Garden Studio: <a href="https://rengokusensei.github.io/Code0/type-garden.html">https://rengokusensei.github.io/Code0/type-garden.html</a></li>
+<li>Standalone Type Garden Studio: <a href="https://rengokusensei.github.io/Code0/type-garden/">https://rengokusensei.github.io/Code0/type-garden/</a></li>
 <li>Full Author Biography: <a href="https://rengokusensei.github.io/Code0/about/author/">https://rengokusensei.github.io/Code0/about/author/</a></li>
 </ul>
 <hr />
@@ -3181,7 +3155,7 @@
 <li><strong>Hero Execution</strong>: Frameless, transparent procedural blooming artwork of <strong>"ADVANCED ANALYSIS"</strong> in two stacked lines of Playfair Display Bold.</li>
 <li><strong>Palette</strong>: Pure white letterforms (<code>#FFFFFF</code>), royal blue vines &amp; foliage (<code>#2648FF</code>), vivid crimson red roses (<code>#FF1400</code>) with fine petal spirals.</li>
 <li><strong>Interaction</strong>: Gentle ambient wind sway, magnetic cursor attraction (<code>faceTurn</code>), click-to-rebloom.</li>
-<li><strong>Full Studio (<code>docs/type-garden.html</code>)</strong>: Complete standalone app with Type Mode, Poster Mode, 10 colorways, motion presets, and MP4/SVG/PNG/ZIP export.</li>
+<li><strong>Full Studio (<code>docs/type-garden/index.html</code>)</strong>: Complete standalone app with Type Mode, Poster Mode, 10 colorways, motion presets, and MP4/SVG/PNG/ZIP export.</li>
 </ul>
 <h3 id="b-gsap-3-lenis-scrolltrigger-pipeline">B. GSAP 3 + Lenis ScrollTrigger Pipeline<a class="headerlink" href="#b-gsap-3-lenis-scrolltrigger-pipeline" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3240,7 +3214,7 @@
 
 <h3 id="interactive-hover-image-preview-demo">Interactive Hover Image Preview Demo<a class="headerlink" href="#interactive-hover-image-preview-demo" title="Permanent link">&para;</a></h3>
 <p><em>Hover cursor over the highlighted terms below to inspect real-time floating preview cards:</em></p>
-<div style="background: rgba(18, 22, 38, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 16px; padding: 24px; margin: 20px 0; line-height: 1.8;">
+<div style="background: var(--aa-surface); border: 1px solid var(--aa-border-strong); border-radius: 14px; padding: 20px 24px; margin: 18px 0; line-height: 1.75;">
 In modern geomorphology and evolutionary anthropology, planetary dynamics shape biological speciation. The breakup of Pangaea through 
 <span class="hover-link" data-preview-image="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=600&auto=format&fit=crop&q=80" data-preview-title="Continental Drift & Plate Tectonics" data-preview-subtitle="M.Sc. Geography • Alfred Wegener & Modern Geodynamics">Continental Drift</span> 
 isolated early mammalian lineages, giving rise to unique hominoid radiations in the East African Rift Valley where early hominins like 
@@ -3407,10 +3381,12 @@ allow continuous monitoring of lithospheric crustal deformation, desertification
 <li>Massive active context window enabling adherence to complex design systems, deep-time syllabus constraints, and CSS architecture simultaneously.</li>
 </ol>
 <h3 id="the-advanced-analysis-internal-prompt-protocol">The "Advanced Analysis" Internal Prompt Protocol<a class="headerlink" href="#the-advanced-analysis-internal-prompt-protocol" title="Permanent link">&para;</a></h3>
-<p>We internalize this pipeline within our own development environment so that simple user directives produce production-ready academic pages:
-- <strong>Component 1 (Topic)</strong>: The scientific domain (e.g., <em>Continental Drift</em>, <em>Hominin Bipedalism</em>, <em>Fifth &amp; Sixth Schedules</em>).
-- <strong>Component 2 (Hero Interaction)</strong>: The interactive visual centerpiece (e.g., <em>D3 Orthographic Halftone Globe</em>, <em>Radial Orbital Timeline</em>, <em>Ink Orbit Bento</em>).
-- <strong>Component 3 (Empirical Evidence)</strong>: Tangible case studies, anatomical measurements (cc volume), stratigraphic horizons, or constitutional legal articles.</p>
+<p>We internalize this pipeline within our own development environment so that simple user directives produce production-ready academic pages:</p>
+<ul>
+<li><strong>Component 1 (Topic)</strong>: The scientific domain (e.g., <em>Continental Drift</em>, <em>Hominin Bipedalism</em>, <em>Fifth &amp; Sixth Schedules</em>).</li>
+<li><strong>Component 2 (Hero Interaction)</strong>: The interactive visual centerpiece (e.g., <em>D3 Orthographic Halftone Globe</em>, <em>Radial Orbital Timeline</em>, <em>Ink Orbit Bento</em>).</li>
+<li><strong>Component 3 (Empirical Evidence)</strong>: Tangible case studies, anatomical measurements (cc volume), stratigraphic horizons, or constitutional legal articles.</li>
+</ul>
 <hr />
 <h2 id="9-advanced-component-blueprints-contribution-skyline-glass-folder-cards">9. Advanced Component Blueprints: Contribution Skyline &amp; Glass Folder Cards<a class="headerlink" href="#9-advanced-component-blueprints-contribution-skyline-glass-folder-cards" title="Permanent link">&para;</a></h2>
 <h3 id="a-contribution-skyline-contribution-skylinetsx">A. Contribution Skyline (<code>contribution-skyline.tsx</code>)<a class="headerlink" href="#a-contribution-skyline-contribution-skylinetsx" title="Permanent link">&para;</a></h3>
@@ -3418,13 +3394,25 @@ allow continuous monitoring of lithospheric crustal deformation, desertification
 <li><strong>Core Concept</strong>: A year of activity represented as a GitHub-style activity heat map that seamlessly folds up into an isometric 3D skyline, and folds back down again.</li>
 <li><strong>Single-Scene Camera Matrix</strong>:</li>
 <li>Rather than swapping between two separate components, one continuous camera transitions between top-down (<span class="arithmatex">\(e = 0\)</span>, yaw <span class="arithmatex">\(0\)</span>, elevation <span class="arithmatex">\(90^\circ\)</span>) and isometric corner view (<span class="arithmatex">\(e = 1\)</span>, yaw <span class="arithmatex">\(\pi/4\)</span>, elevation <span class="arithmatex">\(34^\circ\)</span>).</li>
-<li>Screen projection math:
-    $<span class="arithmatex">\(\text{project}(\text{cam}, x, y, z) = [x\cos(\text{yaw}) - y\sin(\text{yaw}), (x\sin(\text{yaw}) + y\cos(\text{yaw}))\sin(\text{elev}) - z\cos(\text{elev})]\)</span>$</li>
-<li><strong>Wave Morph Mechanics</strong>:</li>
-<li>Bars rise in a phased wave from the oldest week to the newest week (<span class="arithmatex">\(WAVE = 0.42\)</span>):
-    $<span class="arithmatex">\(\text{riseAt}(t, \text{week}, \text{weeks}, \text{day}) = \text{easeOutCubic}\left(\frac{t - d}{1 - 0.42}\right)\)</span>$
-    where <span class="arithmatex">\(d = \frac{\text{week}}{\text{weeks} - 1} \times 0.36 + \frac{\text{day}}{6} \times 0.06\)</span>.</li>
-<li><strong>Painter's Depth Sorting &amp; Rendering</strong>:</li>
+<li>
+<p>Screen projection math:</p>
+<div class="arithmatex">\[
+\text{project}(\text{cam}, x, y, z) = [x\cos(\text{yaw}) - y\sin(\text{yaw}), (x\sin(\text{yaw}) + y\cos(\text{yaw}))\sin(\text{elev}) - z\cos(\text{elev})]
+\]</div>
+</li>
+<li>
+<p><strong>Wave Morph Mechanics</strong>:</p>
+</li>
+<li>
+<p>Bars rise in a phased wave from the oldest week to the newest week (<span class="arithmatex">\(WAVE = 0.42\)</span>):</p>
+<div class="arithmatex">\[
+\text{riseAt}(t, \text{week}, \text{weeks}, \text{day}) = \text{easeOutCubic}\left(\frac{t - d}{1 - 0.42}\right)
+\]</div>
+<p>where <span class="arithmatex">\(d = \frac{\text{week}}{\text{weeks} - 1} \times 0.36 + \frac{\text{day}}{6} \times 0.06\)</span>.</p>
+</li>
+<li>
+<p><strong>Painter's Depth Sorting &amp; Rendering</strong>:</p>
+</li>
 <li>Avoids heavy WebGL overhead by using 2D Canvas with a mathematical depth sort: <span class="arithmatex">\(\text{depth} = (x + 0.5)\sin(\text{yaw}) + (y + 0.5)\cos(\text{yaw})\)</span>.</li>
 <li>Renders top, left (<span class="arithmatex">\(+y\)</span>), and right (<span class="arithmatex">\(+x\)</span>) faces with simulated diffuse shading.</li>
 <li><strong>Interactions</strong>:</li>
@@ -3447,15 +3435,21 @@ allow continuous monitoring of lithospheric crustal deformation, desertification
 <li><strong>Frosted Front Glass</strong>: Frosted panel with <code>-webkit-backdrop-filter: blur(22px) saturate(1.5)</code> hinged at its bottom edge (<code>transform-origin: 50% 100%</code>).</li>
 <li><strong>Kinematic States</strong>:</li>
 <li><strong>Rest</strong>: Flat and closed; files barely peek over the rim.</li>
-<li><strong>Hover/Focus</strong>: Front glass leans forward on bottom hinge (<span class="arithmatex">\(--\text{gf-hinge}: -11^\circ\)</span>), files lift slightly (<span class="arithmatex">\(--\text{gf-lift}: -34\text{px}\)</span>).</li>
-<li><strong>Open (Click / Enter)</strong>: Glass falls open (<span class="arithmatex">\(--\text{gf-hinge}: -24^\circ\)</span>), files rise high (<span class="arithmatex">\(--\text{gf-lift}: -96\text{px}\)</span>) and fan outward (<span class="arithmatex">\(--\text{gf-spread}: 40\text{px}, --\text{gf-fan}: 5^\circ\)</span>), becoming individual interactive links.</li>
+<li><strong>Hover/Focus</strong>: Front glass leans forward on bottom hinge (<code>--gf-hinge: -11°</code>), files lift slightly (<code>--gf-lift: -34px</code>).</li>
+<li><strong>Open (Click / Enter)</strong>: Glass falls open (<code>--gf-hinge: -24°</code>), files rise high (<code>--gf-lift: -96px</code>) and fan outward (<code>--gf-spread: 40px</code>, <code>--gf-fan: 5°</code>), becoming individual interactive links.</li>
 <li><strong>Add (<code>+</code>)</strong>: Drops a new document with an elastic bounce animation (<code>gf-drop</code>, <code>gf-bump</code>).</li>
 <li><strong>More (<code>···</code>)</strong>: Frosted contextual popover menu.</li>
 <li><strong>Procedural Liquid Artwork Engine</strong>:</li>
 <li>Generates domain-warped fractal Brownian motion (fBM) noise fields with seedable PRNG (mulberry32).</li>
-<li>Surface slope normal vector <span class="arithmatex">\(\mathbf{n} = (-\partial_x F, -\partial_y F, 1)\)</span> computes diffuse illumination and tight Phong specular highlights:
-    $<span class="arithmatex">\(\text{spec} = (\mathbf{n} \cdot \mathbf{l})^{24} \times \text{gloss} \times 255\)</span>$</li>
-<li>Five Presets: <code>aurora</code> (streak), <code>ember</code> (marble with dark veins), <code>dusk</code> (plum &amp; rust marble), <code>glacier</code> (pale cold streak), <code>verdant</code> (moss &amp; brass marble).</li>
+<li>
+<p>Surface slope normal vector <span class="arithmatex">\(\mathbf{n} = (-\partial_x F, -\partial_y F, 1)\)</span> computes diffuse illumination and tight Phong specular highlights:</p>
+<div class="arithmatex">\[
+\text{spec} = (\mathbf{n} \cdot \mathbf{l})^{24} \times \text{gloss} \times 255
+\]</div>
+</li>
+<li>
+<p>Five Presets: <code>aurora</code> (streak), <code>ember</code> (marble with dark veins), <code>dusk</code> (plum &amp; rust marble), <code>glacier</code> (pale cold streak), <code>verdant</code> (moss &amp; brass marble).</p>
+</li>
 <li><strong>Cooperative Frame Queue</strong>: Uses a time-budgeted painter queue that spends <span class="arithmatex">\(\le 7\text{ ms}\)</span> per frame (<code>performance.now() + 7</code>), ensuring zero UI lag or dropped frames even with multiple folders on screen.</li>
 <li><strong>Academic Deployment &amp; Archive System</strong>:</li>
 <li><strong>The Academic Dossier Hub</strong>:<ul>
@@ -3472,10 +3466,16 @@ allow continuous monitoring of lithospheric crustal deformation, desertification
 <ul>
 <li><strong>Key Breakthrough</strong>: A continuous 3D horizontal cylinder carousel with 5 cards moving across a circular progress variable without any external animation libraries.</li>
 <li><strong>Mathematical Mechanics</strong>:</li>
-<li><strong>Non-Linear Magnetic Dwell</strong>:
-    $<span class="arithmatex">\(\text{easedDiff} = \text{sign}(\Delta) \cdot \frac{|\Delta \cdot 2|^{4.2}}{2}\)</span>$
-    Causes cards to linger gracefully at center stage before smoothly accelerating toward the sides.</li>
-<li><strong>3-Tier Smoothstep Interpolation</strong>:<ul>
+<li>
+<p><strong>Non-Linear Magnetic Dwell</strong>:</p>
+<div class="arithmatex">\[
+\text{easedDiff} = \text{sign}(\Delta) \cdot \frac{|\Delta \cdot 2|^{4.2}}{2}
+\]</div>
+<p>Causes cards to linger gracefully at center stage before smoothly accelerating toward the sides.</p>
+</li>
+<li>
+<p><strong>3-Tier Smoothstep Interpolation</strong>:</p>
+<ul>
 <li><span class="arithmatex">\(|offset| \le 1\)</span>: Center card to adjacent (<span class="arithmatex">\(Y\)</span> shifts by <span class="arithmatex">\(cardH + gap\)</span>, <span class="arithmatex">\(Z\)</span> drops <span class="arithmatex">\(400 \to 220\)</span>, rotation tilts <span class="arithmatex">\(0^\circ \to 132^\circ\)</span>).</li>
 <li><span class="arithmatex">\(1 &lt; |offset| \le 2\)</span>: Adjacent to peeking screen edge (<span class="arithmatex">\(Z\)</span> drops <span class="arithmatex">\(220 \to -60\)</span>, rotation tilts <span class="arithmatex">\(132^\circ \to 175^\circ\)</span>, perspective-adjusted <span class="arithmatex">\(Y\)</span> offset aligns card edge just past viewport boundary).</li>
 <li><span class="arithmatex">\(2 &lt; |offset| \le 3\)</span>: Peeking to fully hidden off-screen (<span class="arithmatex">\(Z\)</span> drops to <span class="arithmatex">\(-250\)</span>, rotation tilts to <span class="arithmatex">\(195^\circ\)</span>).</li>
@@ -3555,43 +3555,63 @@ allow continuous monitoring of lithospheric crustal deformation, desertification
 <li><strong>Hydraulic Geometry (Manning's Equation)</strong>:</li>
 <li>Sinuosity index: <span class="arithmatex">\(\sigma = \frac{L_{channel}}{L_{valley}}\)</span>, modifying the effective reach slope <span class="arithmatex">\(S = \frac{S_{valley}}{\sigma}\)</span>.</li>
 <li>
-<p>Channel depth <span class="arithmatex">\(H\)</span> and mean cross-sectional flow velocity <span class="arithmatex">\(U\)</span>:
-     $<span class="arithmatex">\(H = \left(\frac{Q \cdot n}{W \sqrt{S}}\right)^{0.6}, \quad U = \frac{Q}{W \cdot H}\)</span>$
-     where <span class="arithmatex">\(Q\)</span> is discharge (<span class="arithmatex">\(20 - 400\text{ m}^3/\text{s}\)</span>), <span class="arithmatex">\(W\)</span> is channel width (<span class="arithmatex">\(90\text{ m}\)</span>), and <span class="arithmatex">\(n = 0.03\)</span> is Manning's roughness.</p>
+<p>Channel depth <span class="arithmatex">\(H\)</span> and mean cross-sectional flow velocity <span class="arithmatex">\(U\)</span>:</p>
+<div class="arithmatex">\[
+H = \left(\frac{Q \cdot n}{W \sqrt{S}}\right)^{0.6}, \quad U = \frac{Q}{W \cdot H}
+\]</div>
+<p>where <span class="arithmatex">\(Q\)</span> is discharge (<span class="arithmatex">\(20 - 400\text{ m}^3/\text{s}\)</span>), <span class="arithmatex">\(W\)</span> is channel width (<span class="arithmatex">\(90\text{ m}\)</span>), and <span class="arithmatex">\(n = 0.03\)</span> is Manning's roughness.</p>
 </li>
 <li>
 <p><strong>Near-Bank Velocity Perturbation (<span class="arithmatex">\(A[i]\)</span>)</strong>:</p>
 </li>
-<li>Water around a bend is accelerated along the outer cut bank and retarded along the inner point bar. The velocity anomaly is governed by both <strong>local curvature</strong> <span class="arithmatex">\(\kappa(s)\)</span> and an <strong>upstream-lagged convolution</strong> representing fluid inertia and secondary circulation development:
-     $<span class="arithmatex">\(\alpha = \frac{2 C_f}{H} \quad (C_f = 0.02, \text{ Darcy-Weisbach / Chezy friction})\)</span>$
-     $<span class="arithmatex">\(num_i = \kappa_i + e^{-\alpha \Delta s} num_{i-1}, \quad den_i = 1 + e^{-\alpha \Delta s} den_{i-1}, \quad \overline{\kappa}_i = \frac{num_i}{den_i}\)</span>$
-     $<span class="arithmatex">\(A[i] = \text{clamp}\left(\frac{W}{2} (\omega \kappa_i + \Gamma \overline{\kappa}_i), -A_{max}, A_{max}\right)\)</span>$
-     with <span class="arithmatex">\(\omega = -1\)</span> (local bank boundary curvature term), <span class="arithmatex">\(\Gamma = 2.5\)</span> (upstream curvature memory coefficient), and <span class="arithmatex">\(A_{max} = 0.6\)</span>.</li>
 <li>
-<p>Near-bank velocities:
-     $<span class="arithmatex">\(u_{outer} = U(1 + A[i]), \quad u_{inner} = U(1 - A[i])\)</span>$</p>
+<p>Water around a bend is accelerated along the outer cut bank and retarded along the inner point bar. The velocity anomaly is governed by both <strong>local curvature</strong> <span class="arithmatex">\(\kappa(s)\)</span> and an <strong>upstream-lagged convolution</strong> representing fluid inertia and secondary circulation development:</p>
+<div class="arithmatex">\[
+\alpha = \frac{2 C_f}{H} \quad (C_f = 0.02, \text{ Darcy-Weisbach / Chezy friction})
+\]</div>
+<div class="arithmatex">\[
+num_i = \kappa_i + e^{-\alpha \Delta s} num_{i-1}, \quad den_i = 1 + e^{-\alpha \Delta s} den_{i-1}, \quad \overline{\kappa}_i = \frac{num_i}{den_i}
+\]</div>
+<div class="arithmatex">\[
+A[i] = \text{clamp}\left(\frac{W}{2} (\omega \kappa_i + \Gamma \overline{\kappa}_i), -A_{max}, A_{max}\right)
+\]</div>
+<p>with <span class="arithmatex">\(\omega = -1\)</span> (local bank boundary curvature term), <span class="arithmatex">\(\Gamma = 2.5\)</span> (upstream curvature memory coefficient), and <span class="arithmatex">\(A_{max} = 0.6\)</span>.</p>
+</li>
+<li>
+<p>Near-bank velocities:</p>
+<div class="arithmatex">\[
+u_{outer} = U(1 + A[i]), \quad u_{inner} = U(1 - A[i])
+\]</div>
 </li>
 <li>
 <p><strong>Excess Shear Stress Bank Erosion (<span class="arithmatex">\(e\)</span>)</strong>:</p>
 </li>
 <li>
-<p>The outer bank (cut bank cliff) scours only when near-bank boundary velocity exceeds the critical erodibility threshold <span class="arithmatex">\(u_c = 1.35\text{ m/s}\)</span> (corresponding to critical entrainment shear stress <span class="arithmatex">\(\tau_c\)</span>):
-     $<span class="arithmatex">\(e = M \cdot \max\left(0, \left(\frac{u}{u_c}\right)^2 - 1\right) \quad (M = 5\text{ m/yr})\)</span>$</p>
+<p>The outer bank (cut bank cliff) scours only when near-bank boundary velocity exceeds the critical erodibility threshold <span class="arithmatex">\(u_c = 1.35\text{ m/s}\)</span> (corresponding to critical entrainment shear stress <span class="arithmatex">\(\tau_c\)</span>):</p>
+<div class="arithmatex">\[
+e = M \cdot \max\left(0, \left(\frac{u}{u_c}\right)^2 - 1\right) \quad (M = 5\text{ m/yr})
+\]</div>
 </li>
 <li>
 <p><strong>Point Bar Sediment Accretion (<span class="arithmatex">\(d\)</span>)</strong>:</p>
 </li>
 <li>
-<p>On the inner bank, secondary helical flow decelerates water below the settling threshold <span class="arithmatex">\(u_d = 1.25\text{ m/s}\)</span>. Suspended and bedload sediment drops to build point bars:
-     $<span class="arithmatex">\(d = K_d \cdot C_{eff} \cdot \max\left(0, 1 - \left(\frac{u}{u_d}\right)^2\right) \quad (K_d = 5)\)</span>$
-     where effective sediment load <span class="arithmatex">\(C_{eff} = C_{in} + \beta \cdot \overline{e}\)</span> reflects upstream bank collapse feedback.</p>
+<p>On the inner bank, secondary helical flow decelerates water below the settling threshold <span class="arithmatex">\(u_d = 1.25\text{ m/s}\)</span>. Suspended and bedload sediment drops to build point bars:</p>
+<div class="arithmatex">\[
+d = K_d \cdot C_{eff} \cdot \max\left(0, 1 - \left(\frac{u}{u_d}\right)^2\right) \quad (K_d = 5)
+\]</div>
+<p>where effective sediment load <span class="arithmatex">\(C_{eff} = C_{in} + \beta \cdot \overline{e}\)</span> reflects upstream bank collapse feedback.</p>
 </li>
 <li>
 <p><strong>Centerline Migration Vector &amp; Width Relaxation</strong>:</p>
 </li>
-<li>Centerline lateral displacement rate:
-     $<span class="arithmatex">\(mig_i = \frac{(e_R - d_R) - (e_L - d_L)}{2}\)</span>$
-     Nodes are displaced along the local normal vector: <span class="arithmatex">\(\vec{x}_i \leftarrow \vec{x}_i + \vec{n}_i \cdot (mig_i \Delta t + \text{noise})\)</span>.</li>
+<li>
+<p>Centerline lateral displacement rate:</p>
+<div class="arithmatex">\[
+mig_i = \frac{(e_R - d_R) - (e_L - d_L)}{2}
+\]</div>
+<p>Nodes are displaced along the local normal vector: <span class="arithmatex">\(\vec{x}_i \leftarrow \vec{x}_i + \vec{n}_i \cdot (mig_i \Delta t + \text{noise})\)</span>.</p>
+</li>
 <li>
 <p>Width <span class="arithmatex">\(W\)</span> relaxes toward equilibrium hydraulic geometry (<span class="arithmatex">\(W_{eq} \propto Q^{0.4}\)</span>) over decadal timescales <span class="arithmatex">\(T_w \approx 60\text{ yr}\)</span>.</p>
 </li>
@@ -3599,9 +3619,11 @@ allow continuous monitoring of lithospheric crustal deformation, desertification
 <p><strong>Neck Cutoff &amp; Oxbow Lake Formation</strong>:</p>
 </li>
 <li>
-<p>As sinuosity increases, meander loop necks narrow. When the Euclidean distance between two non-adjacent channel points falls below critical neck width:
-     $<span class="arithmatex">\(\Delta r_{neck} &lt; 1.6 \cdot W\)</span>$
-     an instantaneous <strong>neck cutoff</strong> occurs. The meander loop is abandoned, isolating an <strong>oxbow lake</strong> (billabong) that progressively fills with fine clay plugs, while the active river straightens, abruptly reducing sinuosity.</p>
+<p>As sinuosity increases, meander loop necks narrow. When the Euclidean distance between two non-adjacent channel points falls below critical neck width:</p>
+<div class="arithmatex">\[
+\Delta r_{neck} &lt; 1.6 \cdot W
+\]</div>
+<p>an instantaneous <strong>neck cutoff</strong> occurs. The meander loop is abandoned, isolating an <strong>oxbow lake</strong> (billabong) that progressively fills with fine clay plugs, while the active river straightens, abruptly reducing sinuosity.</p>
 </li>
 <li>
 <p><strong>Helical / Secondary Flow (The Corkscrew)</strong>:</p>
@@ -3611,23 +3633,29 @@ allow continuous monitoring of lithospheric crustal deformation, desertification
 </ol>
 <hr />
 <h3 id="b-performance-resource-weight-audit-3d-heavy-vs-zero-build-lightweight">B. Performance &amp; Resource Weight Audit: 3D Heavy vs. Zero-Build Lightweight<a class="headerlink" href="#b-performance-resource-weight-audit-3d-heavy-vs-zero-build-lightweight" title="Permanent link">&para;</a></h3>
-<p>Addressing the critical question regarding computational load:
-- <strong>Why <code>sael.net</code> is Resource-Heavy</strong>:
-  - The heavy load is <strong>not caused by the river math</strong>, but by the lavish <strong>desktop-grade 3D showroom rendering</strong>:
-    1. <strong>2.5 Million Pixel Budget</strong> (rendering at high devicePixelRatio).
-    2. <strong>6-Stage Postprocessing Pipeline</strong>: 4x MSAA Scene Pass, 2048x2048 PCF soft shadows, Ground Truth Ambient Occlusion (GTAO) with 12 samples, Half-Float UnrealBloomPass, 72-tap Poisson gather Depth of Field (MacroDOF), and SMAA anti-aliasing.
-    3. <strong>Planar Floor Mirror Reflection</strong>: A secondary camera (<code>reflCam</code>) re-renders the complete scene geometry every frame with oblique clipping planes.
-    4. <strong>Dual 32-Bit Float GPU Render Targets</strong>: Dynamically writing distance fields and historical age stamps into GPU memory.
-    - <em>Result</em>: 14–20 ms per frame on high-end GPUs, causing battery drain and thermal throttling on mobile devices.
-- <strong>Why the Mathematical Simulation is Featherlight</strong>:
-  - The Howard-Knutson 1D centerline ODE operates on just <strong>40 to 80 nodes</strong>!
-  - Manning depth calculation, curvature convolution, excess shear erosion, and neck cutoff detection require <strong>less than 0.15 ms per timestep on standard JavaScript</strong>. Stepping 30 simulated years per second consumes less than 2% of a single CPU thread.
-- <strong>Our Zero-Build Adaptation Strategy</strong>:
-  - Instead of a GPU-punishing 3D flume tank, we deploy a <strong>lightweight HTML5 2D Canvas / WebGL2 topographic ribbon</strong>:
-    - <strong>60 FPS, &lt; 1% CPU utilization, 0% idle load</strong>, perfectly responsive on mobile phones.
-    - <strong>Interactive Controls</strong>: Discharge slider (<span class="arithmatex">\(Q: 20 - 400\text{ m}^3/\text{s}\)</span>), Sediment concentration slider (<span class="arithmatex">\(C: 0 - 2\text{ g/L}\)</span>), Time scrubber (<span class="arithmatex">\(0 - 1200\text{ yr}\)</span>), and live telemetry dials for Sinuosity (<span class="arithmatex">\(\sigma\)</span>) and Cut Bank erosion velocity (<span class="arithmatex">\(m/\text{yr}\)</span>).
-    - <strong>Helical Flow Cross-Section Popover</strong>: Interactive vector cutaway displaying the corkscrew flow (cyan outward surface vector, amber inward bed return vector).
-    - <strong>Oxbow Lake Timeline</strong>: Chronological color coding of abandoned loops and clay plug infill history.</p>
+<p>Addressing the critical question regarding computational load:</p>
+<ul>
+<li><strong>Why <code>sael.net</code> is Resource-Heavy</strong>:</li>
+<li>The heavy load is <strong>not caused by the river math</strong>, but by the lavish <strong>desktop-grade 3D showroom rendering</strong>:<ol>
+<li><strong>2.5 Million Pixel Budget</strong> (rendering at high devicePixelRatio).</li>
+<li><strong>6-Stage Postprocessing Pipeline</strong>: 4x MSAA Scene Pass, 2048x2048 PCF soft shadows, Ground Truth Ambient Occlusion (GTAO) with 12 samples, Half-Float UnrealBloomPass, 72-tap Poisson gather Depth of Field (MacroDOF), and SMAA anti-aliasing.</li>
+<li><strong>Planar Floor Mirror Reflection</strong>: A secondary camera (<code>reflCam</code>) re-renders the complete scene geometry every frame with oblique clipping planes.</li>
+<li><strong>Dual 32-Bit Float GPU Render Targets</strong>: Dynamically writing distance fields and historical age stamps into GPU memory.</li>
+<li><em>Result</em>: 14–20 ms per frame on high-end GPUs, causing battery drain and thermal throttling on mobile devices.</li>
+</ol>
+</li>
+<li><strong>Why the Mathematical Simulation is Featherlight</strong>:</li>
+<li>The Howard-Knutson 1D centerline ODE operates on just <strong>40 to 80 nodes</strong>!</li>
+<li>Manning depth calculation, curvature convolution, excess shear erosion, and neck cutoff detection require <strong>less than 0.15 ms per timestep on standard JavaScript</strong>. Stepping 30 simulated years per second consumes less than 2% of a single CPU thread.</li>
+<li><strong>Our Zero-Build Adaptation Strategy</strong>:</li>
+<li>Instead of a GPU-punishing 3D flume tank, we deploy a <strong>lightweight HTML5 2D Canvas / WebGL2 topographic ribbon</strong>:<ul>
+<li><strong>60 FPS, &lt; 1% CPU utilization, 0% idle load</strong>, perfectly responsive on mobile phones.</li>
+<li><strong>Interactive Controls</strong>: Discharge slider (<span class="arithmatex">\(Q: 20 - 400\text{ m}^3/\text{s}\)</span>), Sediment concentration slider (<span class="arithmatex">\(C: 0 - 2\text{ g/L}\)</span>), Time scrubber (<span class="arithmatex">\(0 - 1200\text{ yr}\)</span>), and live telemetry dials for Sinuosity (<span class="arithmatex">\(\sigma\)</span>) and Cut Bank erosion velocity (<span class="arithmatex">\(m/\text{yr}\)</span>).</li>
+<li><strong>Helical Flow Cross-Section Popover</strong>: Interactive vector cutaway displaying the corkscrew flow (cyan outward surface vector, amber inward bed return vector).</li>
+<li><strong>Oxbow Lake Timeline</strong>: Chronological color coding of abandoned loops and clay plug infill history.</li>
+</ul>
+</li>
+</ul>
 <hr />
 <h3 id="c-academic-mapping-examination-syllabus-integration">C. Academic Mapping &amp; Examination Syllabus Integration<a class="headerlink" href="#c-academic-mapping-examination-syllabus-integration" title="Permanent link">&para;</a></h3>
 <table>
@@ -3714,24 +3742,38 @@ allow continuous monitoring of lithospheric crustal deformation, desertification
 <hr />
 <h2 id="13-anatomical-decomposition-3d-spatial-dissection-astra-ai-human-body-atlas">13. Anatomical Decomposition &amp; 3D Spatial Dissection (Astra AI Human Body Atlas)<a class="headerlink" href="#13-anatomical-decomposition-3d-spatial-dissection-astra-ai-human-body-atlas" title="Permanent link">&para;</a></h2>
 <h3 id="a-core-architecture-open-data-foundations">A. Core Architecture &amp; Open Data Foundations<a class="headerlink" href="#a-core-architecture-open-data-foundations" title="Permanent link">&para;</a></h3>
-<p>Reverse-engineered from Astra AI's <em>Human Body 3D Lab</em> (<code>https://app.astra-ai.co/en-IN/lab/human-body-3d</code>):
-- <strong>Primary Data Sources</strong>:
-  - <strong>BodyParts3D</strong>: Comprehensive polygon models by The Database Center for Life Science (DBCLS, Japan, CC BY 4.0).
-  - <strong>ashemag/human-atlas</strong>: Open-source MIT Three.js web-atlas engine.
-  - <strong>HuBMAP / Visible Human Project</strong>: High-resolution female reference organs by the NIH Human Reference Atlas (HRA, CC BY 4.0).
-  - <strong>MakeHuman</strong>: Anatomical gender dimorphism reference meshes (CC0).
-- <strong>Taxonomic Nomenclature</strong>:
-  - Dual-indexed via <strong>FIPAT Terminologia Anatomica 2 (TA2)</strong> and <strong>Foundational Model of Anatomy (FMA)</strong> identifiers (e.g., <code>FMA:7155</code> Heart), ensuring clinical-grade accuracy.</p>
+<p>Reverse-engineered from Astra AI's <em>Human Body 3D Lab</em> (<code>https://app.astra-ai.co/en-IN/lab/human-body-3d</code>):</p>
+<ul>
+<li><strong>Primary Data Sources</strong>:</li>
+<li><strong>BodyParts3D</strong>: Comprehensive polygon models by The Database Center for Life Science (DBCLS, Japan, CC BY 4.0).</li>
+<li><strong>ashemag/human-atlas</strong>: Open-source MIT Three.js web-atlas engine.</li>
+<li><strong>HuBMAP / Visible Human Project</strong>: High-resolution female reference organs by the NIH Human Reference Atlas (HRA, CC BY 4.0).</li>
+<li><strong>MakeHuman</strong>: Anatomical gender dimorphism reference meshes (CC0).</li>
+<li><strong>Taxonomic Nomenclature</strong>:</li>
+<li>Dual-indexed via <strong>FIPAT Terminologia Anatomica 2 (TA2)</strong> and <strong>Foundational Model of Anatomy (FMA)</strong> identifiers (e.g., <code>FMA:7155</code> Heart), ensuring clinical-grade accuracy.</li>
+</ul>
 <h3 id="b-the-4-spatial-dissection-mechanics">B. The 4 Spatial Dissection Mechanics<a class="headerlink" href="#b-the-4-spatial-dissection-mechanics" title="Permanent link">&para;</a></h3>
 <ol>
 <li><strong>Layer Peeling &amp; Alpha Blending ("Peel Back" / "Restore")</strong>:</li>
-<li>Progressive visibility sliders moving through anatomical depths:
-     $<span class="arithmatex">\(\text{Dermal / Integumentary} \longrightarrow \text{Superficial Muscles} \longrightarrow \text{Deep Fascia} \longrightarrow \text{Visceral Organs} \longrightarrow \text{Endoskeleton}\)</span>$</li>
-<li>Independent per-system opacity controls for multi-system overlapping analysis.</li>
+<li>
+<p>Progressive visibility sliders moving through anatomical depths:</p>
+<div class="arithmatex">\[
+\text{Dermal / Integumentary} \longrightarrow \text{Superficial Muscles} \longrightarrow \text{Deep Fascia} \longrightarrow \text{Visceral Organs} \longrightarrow \text{Endoskeleton}
+\]</div>
+</li>
+<li>
+<p>Independent per-system opacity controls for multi-system overlapping analysis.</p>
+</li>
 <li><strong>Exploded Assembly Animation ("Spread Apart" / "Reassemble")</strong>:</li>
-<li>Translates organ groups outwards from their regional centroid along normal expansion vectors:
-     $<span class="arithmatex">\(\vec{p}_{exploded} = \vec{p}_{rest} + \vec{v}_{expand} \cdot t \quad (t \in [0, 1])\)</span>$</li>
-<li>Allows inspection of deeply nested organs (e.g., pulling the ribcage forward to expose the mediastinum, pericardium, and heart chambers).</li>
+<li>
+<p>Translates organ groups outwards from their regional centroid along normal expansion vectors:</p>
+<div class="arithmatex">\[
+\vec{p}_{exploded} = \vec{p}_{rest} + \vec{v}_{expand} \cdot t \quad (t \in [0, 1])
+\]</div>
+</li>
+<li>
+<p>Allows inspection of deeply nested organs (e.g., pulling the ribcage forward to expose the mediastinum, pericardium, and heart chambers).</p>
+</li>
 <li><strong>Focal Isolation &amp; Ghosting ("Isolate" / "Surrounding")</strong>:</li>
 <li>Isolates a selected organ at <span class="arithmatex">\(1.0\)</span> opacity while switching surrounding anatomy to an interactive translucent Fresnel/x-ray shader (<span class="arithmatex">\(\approx 0.1\)</span> opacity).</li>
 <li><strong>Smart Proximity Billboard Pins</strong>:</li>
@@ -3771,25 +3813,25 @@ allow continuous monitoring of lithospheric crustal deformation, desertification
 <li><strong>Closed Color Script</strong>: Every scene is constrained to strictly <strong>10 hex codes</strong> (e.g., <code>sky</code>, <code>ink</code>, <code>moon</code>, <code>accent</code>, <code>practical</code>, <code>iris</code>, <code>skin</code>, <code>hair</code>, <code>sclera</code>, <code>line</code>). No arbitrary off-palette colors.</li>
 </ul>
 </li>
-<li><strong><code>html-anime-cel</code> (Flat Cel Painting)</strong>:<ul>
-<li>Strict z-index depth order from background to foreground:
-   $<span class="arithmatex">\(\text{Sky} \longrightarrow \text{Far Silhouette} \longrightarrow \text{Ground / Wide Figures} \longrightarrow \text{Atmosphere / Weather} \longrightarrow \text{Close Hero} \longrightarrow \text{Type}\)</span>$</li>
+<li>
+<p><strong><code>html-anime-cel</code> (Flat Cel Painting)</strong>:</p>
+<ul>
+<li>Strict z-index depth order from background to foreground:</li>
+</ul>
+<div class="arithmatex">\[
+\text{Sky} \longrightarrow \text{Far Silhouette} \longrightarrow \text{Ground / Wide Figures} \longrightarrow \text{Atmosphere / Weather} \longrightarrow \text{Close Hero} \longrightarrow \text{Type}
+\]</div>
+<ul>
 <li>Hard-edged shadows (e.g., <code>ink</code> at 20% opacity over local color) &mdash; no fuzzy gradients or airbrush blur.</li>
 <li>Deterministic particles and rain coordinates (never unseeded <code>Math.random()</code>).</li>
-</ul>
-</li>
-<li><strong><code>html-anime-timing</code> (Traditional Anime Cadence)</strong>:<ul>
+<li><strong><code>html-anime-timing</code> (Traditional Anime Cadence)</strong>:</li>
 <li>Animates on <strong>"twos"</strong> (12 drawings/s in a 24 FPS container) and holds.</li>
 <li>Stepped opacity toggling (<code>tl.set</code>) between discrete SVG poses instead of continuous rubbery tweening, replicating authentic hand-drawn cel animation.</li>
 <li>Directional speed lines, smear frames, and tapered blade/motion arcs.</li>
-</ul>
-</li>
-<li><strong><code>html-anime-camera</code> (Cinematic Lens &amp; Cutting)</strong>:<ul>
+<li><strong><code>html-anime-camera</code> (Cinematic Lens &amp; Cutting)</strong>:</li>
 <li>Symmetrical framing, wide-shot atmospheric silhouettes vs. close-up vector detail.</li>
 <li><strong>The Color-Dip Cut</strong>: An opaque full-screen accent color flash (<code>#dip</code> overlay, duration <span class="arithmatex">\(\approx 0.3\text{s}\)</span>) to transition between shots without jump cuts.</li>
-</ul>
-</li>
-<li><strong><code>html-anime-render</code></strong>:<ul>
+<li><strong><code>html-anime-render</code></strong>:</li>
 <li>Zero-dependency, pure web execution runnable directly in any browser without build tooling.</li>
 </ul>
 </li>
@@ -3903,26 +3945,54 @@ allow continuous monitoring of lithospheric crustal deformation, desertification
 <h3 id="b-mathematical-time-space-framework">B. Mathematical Time-Space Framework<a class="headerlink" href="#b-mathematical-time-space-framework" title="Permanent link">&para;</a></h3>
 <ol>
 <li><strong>The Global Discrete Card Indexer (<code>Rt(s, m)</code>)</strong>:</li>
-<li>Given normalized continuous progress <span class="arithmatex">\(s \in [0, 1]\)</span> and <span class="arithmatex">\(m\)</span> cards/specimens:
-     $<span class="arithmatex">\(s' = \text{clamp}(s, 0, 1) \cdot m\)</span>$
-     $<span class="arithmatex">\(\text{index} = \lfloor s' \rfloor, \quad \text{local} = s' - \text{index}\)</span>$</li>
-<li><code>index</code>: Designates the currently active focal item in the sequence (<span class="arithmatex">\(0, 1, \dots, m-1\)</span>).</li>
+<li>
+<p>Given normalized continuous progress <span class="arithmatex">\(s \in [0, 1]\)</span> and <span class="arithmatex">\(m\)</span> cards/specimens:</p>
+<div class="arithmatex">\[
+s' = \text{clamp}(s, 0, 1) \cdot m
+\]</div>
+<div class="arithmatex">\[
+\text{index} = \lfloor s' \rfloor, \quad \text{local} = s' - \text{index}
+\]</div>
+</li>
+<li>
+<p><code>index</code>: Designates the currently active focal item in the sequence (<span class="arithmatex">\(0, 1, \dots, m-1\)</span>).</p>
+</li>
 <li>
 <p><code>local</code>: Fractional sub-step progress (<span class="arithmatex">\(0.0 \to 1.0\)</span>) driving the active card transition and secondary background reactions.</p>
 </li>
 <li>
 <p><strong>Closed-Form Physics &amp; Built-in Easing Suite</strong>:</p>
 </li>
-<li><strong>Natural Bézier Solver</strong>: Custom Newton-Raphson solver evaluating cubic-bezier curves with bisection fallback:
-     $<span class="arithmatex">\(\text{natural} = \text{cubic-bezier}(0.4, 0, 0.2, 1)\)</span>$</li>
-<li><strong>Snappy Exponential Ease-Out</strong>:
-     $<span class="arithmatex">\(f(t) = 1 - 2^{-10t}\)</span>$</li>
-<li><strong>Polynomial Overshoot (Zero Spring Library Overhead)</strong>:
-     $<span class="arithmatex">\(f(t) = 1 + 3.2(t - 1)^3 + 2.2(t - 1)^2\)</span>$</li>
-<li><strong>Damped Harmonic Elastic Bounce</strong>:
-     $<span class="arithmatex">\(f(t) = 2^{-10t} \cdot \sin\left(\left(10t - 0.75\right) \cdot \frac{2\pi}{3}\right) + 1\)</span>$</li>
-<li><strong>Smooth Cubic Hermite</strong>:
-     $<span class="arithmatex">\(f(t) = \begin{cases} 4t^3 &amp; \text{if } t &lt; 0.5 \\ 1 - \frac{(-2t + 2)^3}{2} &amp; \text{if } t \ge 0.5 \end{cases}\)</span>$</li>
+<li>
+<p><strong>Natural Bézier Solver</strong>: Custom Newton-Raphson solver evaluating cubic-bezier curves with bisection fallback:</p>
+<div class="arithmatex">\[
+\text{natural} = \text{cubic-bezier}(0.4, 0, 0.2, 1)
+\]</div>
+</li>
+<li>
+<p><strong>Snappy Exponential Ease-Out</strong>:</p>
+<div class="arithmatex">\[
+f(t) = 1 - 2^{-10t}
+\]</div>
+</li>
+<li>
+<p><strong>Polynomial Overshoot (Zero Spring Library Overhead)</strong>:</p>
+<div class="arithmatex">\[
+f(t) = 1 + 3.2(t - 1)^3 + 2.2(t - 1)^2
+\]</div>
+</li>
+<li>
+<p><strong>Damped Harmonic Elastic Bounce</strong>:</p>
+<div class="arithmatex">\[
+f(t) = 2^{-10t} \cdot \sin\left(\left(10t - 0.75\right) \cdot \frac{2\pi}{3}\right) + 1
+\]</div>
+</li>
+<li>
+<p><strong>Smooth Cubic Hermite</strong>:</p>
+<div class="arithmatex">\[
+f(t) = \begin{cases} 4t^3 &amp; \text{if } t &lt; 0.5 \\ 1 - \frac{(-2t + 2)^3}{2} &amp; \text{if } t \ge 0.5 \end{cases}
+\]</div>
+</li>
 </ol>
 <hr />
 <h3 id="c-catalog-of-69-spatial-motion-templates">C. Catalog of 69+ Spatial Motion Templates<a class="headerlink" href="#c-catalog-of-69-spatial-motion-templates" title="Permanent link">&para;</a></h3>
@@ -4015,9 +4085,14 @@ allow continuous monitoring of lithospheric crustal deformation, desertification
 <h3 id="e-zero-build-implementation-protocol-in-code0">E. Zero-Build Implementation Protocol in <code>Code0</code><a class="headerlink" href="#e-zero-build-implementation-protocol-in-code0" title="Permanent link">&para;</a></h3>
 <ol>
 <li><strong>Dual Execution Modes</strong>:</li>
-<li><strong>Mode 1: Ambient Continuous Loop</strong> (for hero banners &amp; showcase teasers):
-     $<span class="arithmatex">\(s = \left(\frac{\text{currentTime}}{\text{duration}}\right) \bmod 1\)</span>$</li>
-<li><strong>Mode 2: Scroll-Driven Scrubbing</strong> (for deep-dive academic articles):
+<li>
+<p><strong>Mode 1: Ambient Continuous Loop</strong> (for hero banners &amp; showcase teasers):</p>
+<div class="arithmatex">\[
+s = \left(\frac{\text{currentTime}}{\text{duration}}\right) \bmod 1
+\]</div>
+</li>
+<li>
+<p><strong>Mode 2: Scroll-Driven Scrubbing</strong> (for deep-dive academic articles):
      Tied directly to the document scroll position via Lenis and GSAP <code>ScrollTrigger</code>:
      <div class="language-javascript highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="kd">const</span><span class="w"> </span><span class="nx">showcase</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="nx">CanvasMotionShowcase</span><span class="p">({</span>
 </span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">  </span><span class="nx">canvas</span><span class="o">:</span><span class="w"> </span><span class="nb">document</span><span class="p">.</span><span class="nx">querySelector</span><span class="p">(</span><span class="s1">'#hominin-showcase'</span><span class="p">),</span>
@@ -4032,7 +4107,8 @@ allow continuous monitoring of lithospheric crustal deformation, desertification
 </span><span id="__span-3-11"><a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a><span class="w">  </span><span class="nx">scrub</span><span class="o">:</span><span class="w"> </span><span class="mf">0.6</span><span class="p">,</span>
 </span><span id="__span-3-12"><a id="__codelineno-3-12" name="__codelineno-3-12" href="#__codelineno-3-12"></a><span class="w">  </span><span class="nx">onUpdate</span><span class="o">:</span><span class="w"> </span><span class="p">(</span><span class="nx">self</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">showcase</span><span class="p">.</span><span class="nx">render</span><span class="p">(</span><span class="nx">self</span><span class="p">.</span><span class="nx">progress</span><span class="p">)</span>
 </span><span id="__span-3-13"><a id="__codelineno-3-13" name="__codelineno-3-13" href="#__codelineno-3-13"></a><span class="p">});</span>
-</span></code></pre></div></li>
+</span></code></pre></div></p>
+</li>
 <li><strong>Design Cohesion with Obsidian Dark System</strong>:</li>
 <li>The original Animos palette is mapped to our site tokens:<ul>
 <li>Background: Deep Obsidian Space (<code>#070913</code>, <code>#0C1022</code>)</li>
@@ -4333,10 +4409,16 @@ allow continuous monitoring of lithospheric crustal deformation, desertification
 </li>
 <li><strong>Data Hatching (<code>Data Hatching 01</code>)</strong>: Renders geological cross-sections showing synclines, anticlines, strike-and-dip strata angles, and Davisian peneplain evolution.</li>
 <li><strong>Remote Sensing &amp; Satellite Image Processing (M.Sc. Geography)</strong>:</li>
-<li><strong>False Color Composite (FCC) Remapping</strong>: Re-synthesizes Landsat-9 and Sentinel-2 multi-spectral bands:
-    $<span class="arithmatex">\(\text{Red} \leftarrow \text{Band 5 (NIR)}, \quad \text{Green} \leftarrow \text{Band 4 (Red)}, \quad \text{Blue} \leftarrow \text{Band 3 (Green)}\)</span>$
-    Dense Himalayan deodar/pine forest canopies reflect intense near-infrared energy, glowing incandescent crimson-red, while sediment-laden rivers appear turquoise-blue.</li>
-<li><strong>Halftone &amp; Bayer Dithering (<code>Golden Halftones</code>, <code>Ditbox</code>)</strong>: Emulates satellite sensor spatial resolution, detector pixel pitch, and radiometric quantization (8-bit vs. 12-bit dynamic range).</li>
+<li>
+<p><strong>False Color Composite (FCC) Remapping</strong>: Re-synthesizes Landsat-9 and Sentinel-2 multi-spectral bands:</p>
+<div class="arithmatex">\[
+\text{Red} \leftarrow \text{Band 5 (NIR)}, \quad \text{Green} \leftarrow \text{Band 4 (Red)}, \quad \text{Blue} \leftarrow \text{Band 3 (Green)}
+\]</div>
+<p>Dense Himalayan deodar/pine forest canopies reflect intense near-infrared energy, glowing incandescent crimson-red, while sediment-laden rivers appear turquoise-blue.</p>
+</li>
+<li>
+<p><strong>Halftone &amp; Bayer Dithering (<code>Golden Halftones</code>, <code>Ditbox</code>)</strong>: Emulates satellite sensor spatial resolution, detector pixel pitch, and radiometric quantization (8-bit vs. 12-bit dynamic range).</p>
+</li>
 </ul>
 <h4 id="2-upsc-anthropology-physical-anthropology-prehistory-optional-paper-1-2">2. UPSC Anthropology (Physical Anthropology &amp; Prehistory - Optional Paper 1 &amp; 2):<a class="headerlink" href="#2-upsc-anthropology-physical-anthropology-prehistory-optional-paper-1-2" title="Permanent link">&para;</a></h4>
 <ul>
@@ -4400,33 +4482,49 @@ allow continuous monitoring of lithospheric crustal deformation, desertification
 <ol>
 <li><strong>Atmospheric State Variables &amp; The Ideal Gas Law</strong>:</li>
 <li>
-<p>The scalar barometric pressure field <span class="arithmatex">\(P(x, y)\)</span> and temperature field <span class="arithmatex">\(T(x, y)\)</span> govern local air density <span class="arithmatex">\(\rho(x, y)\)</span> through the dry air equation of state:
-     $<span class="arithmatex">\(\rho(x, y) = \frac{P(x, y)}{R_d \cdot T(x, y)}\)</span>$
-     where <span class="arithmatex">\(R_d = 287.058\text{ J}/(\text{kg}\cdot\text{K})\)</span> is the specific gas constant for dry air.</p>
+<p>The scalar barometric pressure field <span class="arithmatex">\(P(x, y)\)</span> and temperature field <span class="arithmatex">\(T(x, y)\)</span> govern local air density <span class="arithmatex">\(\rho(x, y)\)</span> through the dry air equation of state:</p>
+<div class="arithmatex">\[
+\rho(x, y) = \frac{P(x, y)}{R_d \cdot T(x, y)}
+\]</div>
+<p>where <span class="arithmatex">\(R_d = 287.058\text{ J}/(\text{kg}\cdot\text{K})\)</span> is the specific gas constant for dry air.</p>
 </li>
 <li>
 <p><strong>Pressure Gradient Force (PGF)</strong>:</p>
 </li>
 <li>
-<p>The fundamental driving force accelerating air parcels from high pressure cells toward low pressure sinks:
-     $<span class="arithmatex">\(\vec{F}_{\text{pgf}} = -\frac{1}{\rho}\nabla P = -\frac{1}{\rho}\left(\frac{\partial P}{\partial x}\hat{i} + \frac{\partial P}{\partial y}\hat{j}\right)\)</span>$</p>
+<p>The fundamental driving force accelerating air parcels from high pressure cells toward low pressure sinks:</p>
+<div class="arithmatex">\[
+\vec{F}_{\text{pgf}} = -\frac{1}{\rho}\nabla P = -\frac{1}{\rho}\left(\frac{\partial P}{\partial x}\hat{i} + \frac{\partial P}{\partial y}\hat{j}\right)
+\]</div>
 </li>
 <li>
 <p><strong>Coriolis Acceleration &amp; Geostrophic Balance</strong>:</p>
 </li>
 <li>On a rotating sphere with angular velocity <span class="arithmatex">\(\Omega = 7.2921 \times 10^{-5}\text{ rad/s}\)</span> at latitude <span class="arithmatex">\(\phi\)</span>, the Coriolis parameter is <span class="arithmatex">\(f = 2\Omega\sin\phi\)</span>.</li>
-<li>In geostrophic equilibrium (above the planetary boundary layer where surface friction is negligible), the horizontal PGF is exactly balanced by the Coriolis force:
-     $<span class="arithmatex">\(\vec{F}_{\text{pgf}} + \vec{F}_c = 0 \implies -2\Omega\sin\phi \cdot (\hat{k} \times \vec{v}_g) = \frac{1}{\rho}\nabla P\)</span>$</li>
-<li>Decomposed into Cartesian velocity components:
-     $<span class="arithmatex">\(u_g = -\frac{1}{f\rho}\frac{\partial P}{\partial y}, \quad v_g = \frac{1}{f\rho}\frac{\partial P}{\partial x}\)</span>$</li>
+<li>
+<p>In geostrophic equilibrium (above the planetary boundary layer where surface friction is negligible), the horizontal PGF is exactly balanced by the Coriolis force:</p>
+<div class="arithmatex">\[
+\vec{F}_{\text{pgf}} + \vec{F}_c = 0 \implies -2\Omega\sin\phi \cdot (\hat{k} \times \vec{v}_g) = \frac{1}{\rho}\nabla P
+\]</div>
+</li>
+<li>
+<p>Decomposed into Cartesian velocity components:</p>
+<div class="arithmatex">\[
+u_g = -\frac{1}{f\rho}\frac{\partial P}{\partial y}, \quad v_g = \frac{1}{f\rho}\frac{\partial P}{\partial x}
+\]</div>
+</li>
 <li>
 <p><strong>Visual Implication</strong>: Winds blow <em>parallel</em> to isobars rather than across them! Cyclonic circulation flows counter-clockwise around Lows in the Northern Hemisphere, while anticyclonic circulation flows clockwise around Highs.</p>
 </li>
 <li>
 <p><strong>Thermal Wind Relation (Baroclinic Shear)</strong>:</p>
 </li>
-<li>The vertical shear of the geostrophic wind is directly proportional to horizontal temperature gradients:
-     $<span class="arithmatex">\(\frac{\partial \vec{v}_g}{\partial \ln p} = -\frac{R_d}{f}\left(\hat{k} \times \nabla_p T\right)\)</span>$</li>
+<li>
+<p>The vertical shear of the geostrophic wind is directly proportional to horizontal temperature gradients:</p>
+<div class="arithmatex">\[
+\frac{\partial \vec{v}_g}{\partial \ln p} = -\frac{R_d}{f}\left(\hat{k} \times \nabla_p T\right)
+\]</div>
+</li>
 <li>
 <p>Explains the formation of the Subtropical Westerly Jet Stream (STWJ) over the Indo-Gangetic Plains and Himalayas due to the steep meridional temperature gradient between the equator and Tibetan landmass.</p>
 </li>
@@ -4724,11 +4822,13 @@ allow continuous monitoring of lithospheric crustal deformation, desertification
 <h2 id="18-author-dossier-cyber-glass-re-engineering-himalayan-topographic-telemetry-engine">18. Author Dossier Cyber-Glass Re-Engineering &amp; Himalayan Topographic Telemetry Engine<a class="headerlink" href="#18-author-dossier-cyber-glass-re-engineering-himalayan-topographic-telemetry-engine" title="Permanent link">&para;</a></h2>
 <h3 id="a-executive-delivery-overview">A. Executive Delivery Overview<a class="headerlink" href="#a-executive-delivery-overview" title="Permanent link">&para;</a></h3>
 <p>In accordance with Phase 1 of our multi-page transition roadmap, the Author Profile page at <code>docs/about/author.md</code> has been reformed and redesigned from the ground up to mirror the high-contrast cyber-glass obsidian aesthetic of <code>overrides/home.html</code>.</p>
-<p>The upgraded author dossier integrates:
-1. <strong>Interactive Himalayan Hypsometric Transect Engine</strong>: Real-time cross-section probe spanning Shivalik foothills (<span class="arithmatex">\(350\text{m}\)</span>) through Dhauladhar, Pir Panjal, Shimla Ridge, and the Great Himalayan Crest (<span class="arithmatex">\(6,816\text{m}\)</span>) into the Spiti cold desert.
-2. <strong>Disciplinary Convergence Matrix &amp; Interactive Coupling Hub</strong>: Seamless 4-tab interactive matrix linking Zoology, Geography, Anthropology, and Data Analytics into direct UPSC civil services problem-solving.
-3. <strong>Dedicated Geolocation &amp; Tectonic Suture Terminal</strong>: Grounded in Aditya's roots in Himachal Pradesh (<span class="arithmatex">\(31.1048^\circ\text{N}, 77.1734^\circ\text{E}\)</span>), explaining orographic monsoon barrier physics, Main Boundary Thrust (MBT) and Main Central Thrust (MCT) plate kinematics, altitudinal ecotones, and Gaddi transhumant customary governance.
-4. <strong>Minimalist Citadel &amp; Social Console</strong>: Full cyber-glass cards with hover glow and direct redirection to Telegram Citadel, YouTube Studio, Instagram Lab, and GitHub Foundry.</p>
+<p>The upgraded author dossier integrates:</p>
+<ol>
+<li><strong>Interactive Himalayan Hypsometric Transect Engine</strong>: Real-time cross-section probe spanning Shivalik foothills (<span class="arithmatex">\(350\text{m}\)</span>) through Dhauladhar, Pir Panjal, Shimla Ridge, and the Great Himalayan Crest (<span class="arithmatex">\(6,816\text{m}\)</span>) into the Spiti cold desert.</li>
+<li><strong>Disciplinary Convergence Matrix &amp; Interactive Coupling Hub</strong>: Seamless 4-tab interactive matrix linking Zoology, Geography, Anthropology, and Data Analytics into direct UPSC civil services problem-solving.</li>
+<li><strong>Dedicated Geolocation &amp; Tectonic Suture Terminal</strong>: Grounded in Aditya's roots in Himachal Pradesh (<span class="arithmatex">\(31.1048^\circ\text{N}, 77.1734^\circ\text{E}\)</span>), explaining orographic monsoon barrier physics, Main Boundary Thrust (MBT) and Main Central Thrust (MCT) plate kinematics, altitudinal ecotones, and Gaddi transhumant customary governance.</li>
+<li><strong>Minimalist Citadel &amp; Social Console</strong>: Full cyber-glass cards with hover glow and direct redirection to Telegram Citadel, YouTube Studio, Instagram Lab, and GitHub Foundry.</li>
+</ol>
 <hr />
 <h3 id="b-interactive-himalayan-elevation-transect-sensor-architecture">B. Interactive Himalayan Elevation Transect &amp; Sensor Architecture<a class="headerlink" href="#b-interactive-himalayan-elevation-transect-sensor-architecture" title="Permanent link">&para;</a></h3>
 <p>The interactive SVG transect at <code>docs/about/author.md</code> provides an empirical sounding probe that calculates physical atmospheric and ecotonal properties dynamically as the user hovers over the topographic profile:</p>
@@ -4860,7 +4960,7 @@ allow continuous monitoring of lithospheric crustal deformation, desertification
 <li><strong>Zero Console Errors</strong>: 100% clean compilation.</li>
 </ul>
 <hr />
-<h2 id="18-author-page-studio-overhaul-iris-benchmark-3d-mascot-companion-authentic-dossier">18. Author Page Studio Overhaul: Iris-Benchmark 3D Mascot Companion &amp; Authentic Dossier<a class="headerlink" href="#18-author-page-studio-overhaul-iris-benchmark-3d-mascot-companion-authentic-dossier" title="Permanent link">&para;</a></h2>
+<h2 id="19-author-page-studio-overhaul-iris-benchmark-3d-mascot-companion-authentic-dossier">19. Author Page Studio Overhaul: Iris-Benchmark 3D Mascot Companion &amp; Authentic Dossier<a class="headerlink" href="#19-author-page-studio-overhaul-iris-benchmark-3d-mascot-companion-authentic-dossier" title="Permanent link">&para;</a></h2>
 <h3 id="a-architectural-motivation-paradigm-shift">A. Architectural Motivation &amp; Paradigm Shift<a class="headerlink" href="#a-architectural-motivation-paradigm-shift" title="Permanent link">&para;</a></h3>
 <p>In response to architectural review, the Author page (<code>docs/about/author.md</code>) underwent a complete purge of synthetic gimmicks (such as artificial holographic scanners, military radar beacons, and exaggerated topographic terrain spaces). The page has been reimagined as an authentic, high-fidelity personal laboratory and systems dossier centered exclusively on Aditya’s real-world identity, intellectual trajectory, and authentic interests.</p>
 <h3 id="b-core-dossier-components">B. Core Dossier Components<a class="headerlink" href="#b-core-dossier-components" title="Permanent link">&para;</a></h3>
@@ -4904,22 +5004,24 @@ allow continuous monitoring of lithospheric crustal deformation, desertification
 </ol>
 <hr />
 <h3 id="c-iris-3d-companion-mascot-engineering">C. Iris 3D Companion Mascot Engineering<a class="headerlink" href="#c-iris-3d-companion-mascot-engineering" title="Permanent link">&para;</a></h3>
-<p>Inspired by state-of-the-art interactive companion benchmarks (Iris AI hero):
-- <strong>WebGL Engine</strong>: Built on Three.js r185 with ES module import architecture (<code>three</code>, <code>three/addons/loaders/GLTFLoader.js</code>, <code>three/addons/postprocessing/EffectComposer.js</code>, <code>UnrealBloomPass.js</code>).
-- <strong>Asset Hierarchy &amp; Fallback</strong>:
-  - Remote CORS-enabled GLB assets: <code>HEAD_GLB</code> and <code>ARM_GLB</code>.
-  - Zero-fail procedural fallback: Dark graphite <code>SphereGeometry</code> with ear caps, antenna rods, glowing violet spheres, and <code>CapsuleGeometry</code> floating arms with Fresnel rim shaders (<code>createRimMaterial</code>).
-- <strong>Kinematic &amp; Interaction Pipeline</strong>:
-  - Exponential decay pointer smoothing: <code>look += (target - look) * (1 - 0.0025^dt)</code>.
-  - Realistic pupil tracking: Procedural glowing iris and catchlight glint shift with cursor position within clamped bounds.
-  - Natural blinking cycle: Random intervals between 2.5s and 6s with cubic compression and expansion.
-  - Floating arm physics: Harmonic oscillation with phase offset <code>sin(t * 2.0 + phase)</code>.
-  - Idle look-around: Smooth sinusoidal surveying when pointer is inactive for <span class="arithmatex">\(&gt; 3.5\text{s}\)</span>.
-  - Performance optimization: <code>IntersectionObserver</code> automatically halts the render loop when scrolled off-screen, ensuring zero idle GPU consumption.</p>
+<p>Inspired by state-of-the-art interactive companion benchmarks (Iris AI hero):</p>
+<ul>
+<li><strong>WebGL Engine</strong>: Built on Three.js r185 with ES module import architecture (<code>three</code>, <code>three/addons/loaders/GLTFLoader.js</code>, <code>three/addons/postprocessing/EffectComposer.js</code>, <code>UnrealBloomPass.js</code>).</li>
+<li><strong>Asset Hierarchy &amp; Fallback</strong>:</li>
+<li>Remote CORS-enabled GLB assets: <code>HEAD_GLB</code> and <code>ARM_GLB</code>.</li>
+<li>Zero-fail procedural fallback: Dark graphite <code>SphereGeometry</code> with ear caps, antenna rods, glowing violet spheres, and <code>CapsuleGeometry</code> floating arms with Fresnel rim shaders (<code>createRimMaterial</code>).</li>
+<li><strong>Kinematic &amp; Interaction Pipeline</strong>:</li>
+<li>Exponential decay pointer smoothing: <code>look += (target - look) * (1 - 0.0025^dt)</code>.</li>
+<li>Realistic pupil tracking: Procedural glowing iris and catchlight glint shift with cursor position within clamped bounds.</li>
+<li>Natural blinking cycle: Random intervals between 2.5s and 6s with cubic compression and expansion.</li>
+<li>Floating arm physics: Harmonic oscillation with phase offset <code>sin(t * 2.0 + phase)</code>.</li>
+<li>Idle look-around: Smooth sinusoidal surveying when pointer is inactive for <span class="arithmatex">\(&gt; 3.5\text{s}\)</span>.</li>
+<li>Performance optimization: <code>IntersectionObserver</code> automatically halts the render loop when scrolled off-screen, ensuring zero idle GPU consumption.</li>
+</ul>
 <hr />
-<h2 id="19-page-01-architectural-deployment-the-cosmic-dawn-the-empirical-universe">19. Page 01 Architectural Deployment: The Cosmic Dawn — The Empirical Universe<a class="headerlink" href="#19-page-01-architectural-deployment-the-cosmic-dawn-the-empirical-universe" title="Permanent link">&para;</a></h2>
+<h2 id="20-page-01-architectural-deployment-the-cosmic-dawn-the-empirical-universe">20. Page 01 Architectural Deployment: The Cosmic Dawn — The Empirical Universe<a class="headerlink" href="#20-page-01-architectural-deployment-the-cosmic-dawn-the-empirical-universe" title="Permanent link">&para;</a></h2>
 <h3 id="a-architectural-context-purpose">A. Architectural Context &amp; Purpose<a class="headerlink" href="#a-architectural-context-purpose" title="Permanent link">&para;</a></h3>
-<p>With Section 18 completing the Author Page transformation, <strong>Page 01: The Cosmic Dawn — The Empirical Universe</strong> (<code>docs/cosmic-dawn.md</code>) deploys the foundational opening chapter of Aditya's Living UPSC &amp; Scientific Codex. Spanning cosmic genesis to the ignition of our living Sun, it synthesizes empirical observational astronomy, theoretical particle physics, stellar nucleosynthesis, and helioseismology into an explorable web platform.</p>
+<p>With Section 19 completing the Author Page transformation, <strong>Page 01: The Cosmic Dawn — The Empirical Universe</strong> (<code>docs/cosmic-dawn.md</code>) deploys the foundational opening chapter of Aditya's Living UPSC &amp; Scientific Codex. Spanning cosmic genesis to the ignition of our living Sun, it synthesizes empirical observational astronomy, theoretical particle physics, stellar nucleosynthesis, and helioseismology into an explorable web platform.</p>
 <h3 id="b-the-6-act-master-scientific-monograph">B. The 6-Act Master Scientific Monograph<a class="headerlink" href="#b-the-6-act-master-scientific-monograph" title="Permanent link">&para;</a></h3>
 <ol>
 <li><strong>Act I: The Looking Glass of Time</strong>:</li>
@@ -5009,12 +5111,36 @@ allow continuous monitoring of lithospheric crustal deformation, desertification
       
         <footer class="md-footer">
   
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../cosmic-dawn/" class="md-footer__link md-footer__link--prev" aria-label="Previous: 01. The Cosmic Dawn">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                01. The Cosmic Dawn
+              </div>
+            </div>
+          </a>
+        
+        
+      </nav>
+    
+  
   <div class="md-footer-meta md-typeset">
     <div class="md-footer-meta__inner md-grid">
       <div class="md-copyright">
   
     <div class="md-copyright__highlight">
-      Copyright &copy; 2026 Aditya &mdash; ADVANCED ANALYSIS
+      Copyright &copy; 2026 Aditya &mdash; ADVANCED ANALYSIS (Code0)
     </div>
   
   
@@ -5071,17 +5197,15 @@ allow continuous monitoring of lithospheric crustal deformation, desertification
       <div class="md-dialog__inner md-typeset"></div>
     </div>
     
-      <div class="md-progress" data-md-component="progress" role="progressbar"></div>
-    
     
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.instant", "navigation.instant.progress", "navigation.tracking", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.path", "navigation.indexes", "navigation.top", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.code.annotate", "content.tooltips", "header.autohide"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tracking", "navigation.sections", "navigation.expand", "navigation.path", "navigation.indexes", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.code.annotate", "content.tooltips"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
   
-      <script src="../assets/javascripts/bundle.c21346df.min.js"></script>
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="../javascripts/vendor/three.min.js"></script>
       
@@ -5102,13 +5226,82 @@ allow continuous monitoring of lithospheric crustal deformation, desertification
     
   <script type="module" src="../javascripts/getlayers-init.js"></script>
   <script>
-    if (typeof document$ !== 'undefined') {
-      document$.subscribe(function() {
-        if (typeof window.renderMathEverywhere === 'function') {
-          window.renderMathEverywhere();
+    // Search shortcut (Ctrl+K) + Origin HeartGold Grid Menu Overlay controller
+    (function() {
+      document.addEventListener("keydown", function(e) {
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
+          var toggle = document.getElementById("__search");
+          if (toggle) {
+            e.preventDefault();
+            toggle.checked = !toggle.checked;
+            if (toggle.checked) {
+              var input = document.querySelector(".md-search__input");
+              if (input) setTimeout(function() { input.focus(); }, 60);
+            }
+          }
         }
       });
-    }
+
+      function syncThemeButtons() {
+        var current = document.body.getAttribute("data-md-color-scheme") || "slate";
+        document.querySelectorAll(".ohg-theme-choice").forEach(function(btn) {
+          btn.classList.toggle("is-active", btn.getAttribute("data-ohg-scheme") === current);
+        });
+      }
+
+      function initOhgMenu() {
+        var btn = document.getElementById("ohg-menu-toggle");
+        var backdrop = document.getElementById("ohg-menu-backdrop");
+        var closeBtn = document.getElementById("ohg-menu-close");
+        if (!btn || !backdrop) return;
+
+        function setOpen(open) {
+          backdrop.hidden = !open;
+          btn.setAttribute("aria-expanded", open ? "true" : "false");
+          document.body.classList.toggle("ohg-menu-open", open);
+          if (open) syncThemeButtons();
+        }
+
+        btn.addEventListener("click", function() {
+          setOpen(backdrop.hidden);
+        });
+        if (closeBtn) {
+          closeBtn.addEventListener("click", function() { setOpen(false); });
+        }
+        backdrop.addEventListener("click", function(e) {
+          if (e.target === backdrop) setOpen(false);
+        });
+        backdrop.querySelectorAll("a").forEach(function(link) {
+          link.addEventListener("click", function() { setOpen(false); });
+        });
+        document.addEventListener("keydown", function(e) {
+          if (e.key === "Escape" && !backdrop.hidden) setOpen(false);
+        });
+
+        document.querySelectorAll(".ohg-theme-choice").forEach(function(choice) {
+          choice.addEventListener("click", function() {
+            var targetScheme = choice.getAttribute("data-ohg-scheme");
+            var inputs = document.querySelectorAll('form[data-md-component="palette"] input[data-md-color-scheme]');
+            inputs.forEach(function(inp) {
+              if (inp.getAttribute("data-md-color-scheme") === targetScheme) {
+                inp.click();
+              }
+            });
+            setTimeout(syncThemeButtons, 40);
+          });
+        });
+
+        var observer = new MutationObserver(syncThemeButtons);
+        observer.observe(document.body, { attributes: true, attributeFilter: ["data-md-color-scheme"] });
+        syncThemeButtons();
+      }
+
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", initOhgMenu);
+      } else {
+        initOhgMenu();
+      }
+    })();
   </script>
 
   </body>
