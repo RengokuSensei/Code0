@@ -4512,6 +4512,14 @@ html {
   line-height: 1.35;
 }
 
+/* Anchor scroll offset below fixed 64px top bar */
+.ohg-section,
+.ohg-home-wrap section[id],
+.md-typeset [id] {
+  scroll-margin-top: 84px;
+}
+
+
 
 
 

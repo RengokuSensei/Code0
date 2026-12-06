@@ -124,6 +124,10 @@ markdown_extensions:
       custom_checkbox: true
   - pymdownx.tilde
 
+# Build Hooks (Content-hashed cache busting for local CSS/JS assets)
+hooks:
+  - hooks/cache_bust.py
+
 # Structured Encyclopedia Navigation (Accessible via ≡ Menu & Prev/Next Footer)
 nav:
   - Encyclopedia:
