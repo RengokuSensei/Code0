@@ -4513,8 +4513,13 @@ html {
 }
 
 /* Anchor scroll offset below fixed 64px top bar */
+html {
+  scroll-padding-top: 84px;
+}
+
+#convergence-lab,
 .ohg-section,
-.ohg-home-wrap section[id],
+.ohg-home-wrap [id],
 .md-typeset [id] {
   scroll-margin-top: 84px;
 }
