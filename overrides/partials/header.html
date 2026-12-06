@@ -1,0 +1,139 @@
+{% set class = "md-header md-header--shadow ohg-header" %}
+{% set current_url = page.url if page else "" %}
+{% set home_url = config.extra.homepage | d(nav.homepage.url, true) | url %}
+<header class="{{ class }}" data-md-component="header">
+  <nav class="md-header__inner ohg-header-inner" aria-label="{{ lang.t('header') }}">
+    <!-- Left: Clean Encyclopedia Brand Mark -->
+    <div class="ohg-header-left">
+      <a href="{{ home_url }}" title="{{ config.site_name | e }}" class="ohg-brand" data-md-component="logo">
+        <span class="ohg-brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+            <polyline points="2 17 12 22 22 17"/>
+            <polyline points="2 12 12 17 22 12"/>
+          </svg>
+        </span>
+        <span class="ohg-brand-text">
+          <span class="ohg-brand-title">ADVANCED ANALYSIS</span>
+          <span class="ohg-brand-sub">UPSC CIVIL SERVICES &amp; SCIENTIFIC ATLAS</span>
+        </span>
+      </a>
+    </div>
+
+    <!-- Right: Compact Search, Theme Toggle & ≡ Menu Popover Trigger (Zero Left Sidebar Clutter) -->
+    <div class="ohg-header-right">
+      {% if "material/search" in config.plugins %}
+        {% set search = config.plugins["material/search"] | attr("config") %}
+        {% if search.enabled %}
+          <label class="ohg-search-trigger" for="__search" title="Search Encyclopedia (Ctrl+K or /)">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+            </svg>
+            <span class="ohg-search-placeholder">Search Atlas</span>
+            <kbd class="ohg-kbd">/</kbd>
+          </label>
+          <label class="md-header__button md-icon ohg-search-mobile-btn" for="__search" aria-label="Search">
+            {% set icon = config.theme.icon.search or "material/magnify" %}
+            {% include ".icons/" ~ icon ~ ".svg" %}
+          </label>
+        {% endif %}
+      {% endif %}
+
+      {% if config.theme.palette %}
+        {% if not config.theme.palette is mapping %}
+          <div class="ohg-palette-wrap">
+            {% include "partials/palette.html" %}
+          </div>
+        {% endif %}
+      {% endif %}
+      {% if not config.theme.palette is mapping %}
+        {% include "partials/javascripts/palette.html" %}
+      {% endif %}
+
+      <button type="button" class="ohg-menu-btn" id="ohg-menu-toggle" aria-expanded="false" aria-controls="ohg-menu-backdrop">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+        <span>Menu</span>
+      </button>
+    </div>
+  </nav>
+
+  {% if "material/search" in config.plugins %}
+    {% set search = config.plugins["material/search"] | attr("config") %}
+    {% if search.enabled %}
+      {% include "partials/search.html" %}
+    {% endif %}
+  {% endif %}
+
+  <!-- Origin HeartGold-Style Grid Navigation Menu Sheet -->
+  <div class="ohg-menu-backdrop" id="ohg-menu-backdrop" hidden>
+    <div class="ohg-menu-panel" role="dialog" aria-modal="true" aria-labelledby="ohg-menu-heading">
+      <div class="ohg-menu-head">
+        <span class="ohg-menu-brand" id="ohg-menu-heading">ADVANCED ANALYSIS</span>
+        <button type="button" class="ohg-menu-close" id="ohg-menu-close" aria-label="Close navigation menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+
+      <a href="{{ 'cosmic-dawn/' | url }}" class="ohg-menu-cta">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+        </svg>
+        <span>Read Episode 01: The Cosmic Dawn</span>
+      </a>
+
+      <div class="ohg-menu-grid">
+        <a href="{{ home_url }}" class="ohg-menu-tile{% if not current_url %} is-current{% endif %}">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          <span>Atlas Home</span>
+        </a>
+        <a href="{{ 'about/author/' | url }}" class="ohg-menu-tile{% if 'about/author' in current_url %} is-current{% endif %}">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <span>About Aditya</span>
+        </a>
+        <a href="{{ 'cosmic-dawn/' | url }}" class="ohg-menu-tile{% if 'cosmic-dawn' in current_url %} is-current{% endif %}">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+          <span>Cosmic Dawn</span>
+        </a>
+        <a href="{{ home_url }}#convergence-lab" class="ohg-menu-tile">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+          <span>Subject Labs</span>
+        </a>
+        <a href="{{ home_url }}#atlas" class="ohg-menu-tile">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+          <span>UPSC Syllabus</span>
+        </a>
+        <a href="{{ 'project-notes/' | url }}" class="ohg-menu-tile{% if 'project-notes' in current_url %} is-current{% endif %}">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          <span>Codex Notes</span>
+        </a>
+      </div>
+
+      <details class="ohg-menu-accordion">
+        <summary>
+          <span>Channels &amp; Background Utilities</span>
+          <span aria-hidden="true">▾</span>
+        </summary>
+        <div class="ohg-menu-sublinks">
+          <a href="{{ home_url }}#marquee">Chronological Empirical Archive</a>
+          <a href="https://github.com/RengokuSensei/Code0" target="_blank" rel="noopener noreferrer">GitHub Foundry (RengokuSensei/Code0)</a>
+          <a href="https://t.me/oOlIOo_b0t" target="_blank" rel="noopener noreferrer">Telegram Dispatch (@oOlIOo_b0t)</a>
+          <a href="https://www.youtube.com/@ADVANCED_ANALYSIS" target="_blank" rel="noopener noreferrer">YouTube (@ADVANCED_ANALYSIS)</a>
+          <a href="{{ 'voice-studio/' | url }}">Voice Synthesis Utility</a>
+          <a href="{{ 'type-garden/' | url }}">Botanical Type Garden</a>
+        </div>
+      </details>
+
+      <div class="ohg-menu-theme-bar" role="group" aria-label="Color theme">
+        <button type="button" class="ohg-theme-choice" data-ohg-scheme="default">Light</button>
+        <button type="button" class="ohg-theme-choice" data-ohg-scheme="slate">Dark</button>
+      </div>
+    </div>
+  </div>
+</header>

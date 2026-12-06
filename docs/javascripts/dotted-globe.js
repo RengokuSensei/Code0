@@ -30,7 +30,7 @@
         geoJsonUrl: options.geoJsonUrl || (window.location.pathname.includes('/Code0/') ? '/Code0/assets/data/ne_110m_land.json' : '/assets/data/ne_110m_land.json')
       }, options);
 
-      this.rotation = [0, -15];
+      this.rotation = options.initialRotation ? options.initialRotation.slice() : [0, -15];
       this.isDragging = false;
       this.autoRotateActive = this.options.autoRotate;
       this.resumeTimeout = null;
@@ -57,11 +57,13 @@
       this.canvas.style.cursor = 'grab';
       this.container.appendChild(this.canvas);
 
-      // Create Controls / Hint Badge
-      this.badge = document.createElement('div');
-      this.badge.className = 'aa-globe-hint-badge';
-      this.badge.innerHTML = `<span>Drag to rotate</span><span class="aa-hint-sep">•</span><span>Scroll to zoom</span>`;
-      this.container.appendChild(this.badge);
+      // Create Controls / Hint Badge (optional)
+      if (this.options.showBadge !== false) {
+        this.badge = document.createElement('div');
+        this.badge.className = 'aa-globe-hint-badge';
+        this.badge.innerHTML = `<span>Drag to rotate</span><span class="aa-hint-sep">•</span><span>Scroll to zoom</span>`;
+        this.container.appendChild(this.badge);
+      }
 
       this.context = this.canvas.getContext('2d');
       this.updateDimensions();
@@ -178,6 +180,7 @@
 
         this.landFeatures = await res.json();
         cachedLandGeoJSON = this.landFeatures;
+        window.__aa_cachedLandGeoJSON = cachedLandGeoJSON;
 
         const generated = [];
         this.landFeatures.features.forEach(f => {

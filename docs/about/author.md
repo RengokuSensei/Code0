@@ -68,7 +68,7 @@ description: Founder of ADVANCED ANALYSIS (Code0). Multidisciplinary convergence
   <!-- Right Column: Interactive 3D Companion Mascot Stage -->
   <div class="author-hero-3d-stage">
     <canvas id="iris-stage" aria-label="Interactive 3D Companion Mascot"></canvas>
-    <div class="iris-3d-hint">✦ DRAG TO INTERACT &bull; EYES &amp; HEAD TRACK CURSOR</div>
+    <div class="iris-3d-hint">✦ DRAG TO ORBIT &bull; TRACKS CURSOR</div>
   </div>
 
 </div>
@@ -386,25 +386,8 @@ function toggleDispatchDrawer() {
 }
 window.toggleDispatchDrawer = toggleDispatchDrawer;
 
-// Dynamic 3D Card Tilt Listener
-(function initAuthorCardTilt() {
-  const cards = document.querySelectorAll('.card-3d-tilt');
-  cards.forEach(card => {
-    card.addEventListener('mousemove', (e) => {
-      const rect = card.getBoundingClientRect();
-      const x = e.clientX - rect.left;
-      const y = e.clientY - rect.top;
-      const centerX = rect.width / 2;
-      const centerY = rect.height / 2;
-      const rotateX = ((y - centerY) / centerY) * -7;
-      const rotateY = ((x - centerX) / centerX) * 7;
-      card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.02, 1.02, 1.02)`;
-    });
-    card.addEventListener('mouseleave', () => {
-      card.style.transform = '';
-    });
-  });
-})();
+// Disabled aggressive 3D card wobble to keep long reading calm and stable
+window.initAuthorCardTilt = function() {};
 </script>
 
 <!-- ==========================================================================
@@ -418,7 +401,7 @@ import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 
-(function initIrisCompanion() {
+function initIrisCompanion() {
   const canvas = document.getElementById('iris-stage');
   if (!canvas) return;
   if (canvas.dataset.initialized === 'true') return;

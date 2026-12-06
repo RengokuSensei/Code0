@@ -3,7 +3,7 @@
 <div class="codex-hud-nav">
   <div class="codex-hud-header">
     <span>⚡ MASTER CODEX HUD &bull; QUICK ACCESS REGISTRY</span>
-    <span class="telemetry-pill" style="font-size: 0.65rem;">18 MODULES ACTIVE</span>
+    <span class="ohg-pill ohg-pill--accent">20 MODULES ACTIVE</span>
   </div>
   <div class="codex-hud-pills">
     <a href="#1-project-overview-intellectual-core" class="codex-jump-pill">01. Overview &amp; Core</a>
@@ -23,8 +23,9 @@
     <a href="#15-canvas-native-motion-templates-spatial-transitions-animosapp-architecture" class="codex-jump-pill">15. animos.app Transitions</a>
     <a href="#16-multi-purpose-creative-scientific-visual-computing-theladybugapp-architecture" class="codex-jump-pill">16. Ladybug Multi-Engine</a>
     <a href="#17-master-session-ledger-handoff-protocol-multi-page-transition-blueprint" class="codex-jump-pill">17. Session Ledger</a>
-    <a href="#18-author-page-studio-overhaul-iris-benchmark-3d-mascot-companion-authentic-dossier" class="codex-jump-pill">18. 3D Mascot Studio</a>
-    <a href="#19-page-01-architectural-deployment-the-cosmic-dawn-the-empirical-universe" class="codex-jump-pill highlight-pill">19. Cosmic Dawn (Page 01)</a>
+    <a href="#18-author-dossier-cyber-glass-re-engineering-himalayan-topographic-telemetry-engine" class="codex-jump-pill">18. Author Topographic</a>
+    <a href="#19-author-page-studio-overhaul-iris-benchmark-3d-mascot-companion-authentic-dossier" class="codex-jump-pill">19. 3D Mascot Studio</a>
+    <a href="#20-page-01-architectural-deployment-the-cosmic-dawn-the-empirical-universe" class="codex-jump-pill highlight-pill">20. Cosmic Dawn (Page 01)</a>
   </div>
 </div>
 
@@ -36,6 +37,7 @@
 ## 1. Project Overview & Intellectual Core
 
 ### Creator Profile
+
 - **Aditya**
 - **Discipline Matrix**:
   - **Zoology** (B.Sc. Honors): Evolutionary biology, cellular genetics, vertebrate anatomy.
@@ -44,21 +46,22 @@
   - **Data Analytics & Creative Computing**: Empirical simulations, interactive visualization, Linux kernel customization.
 
 ### Core Philosophy: "Advanced Analysis"
+
 - Merging deep-time scientific empirical evidence with modern computational design.
-- **Visual Aesthetic**: Obsidian / deep space background (`#070913`, `#0C0C0C`), high-contrast display typography (`Playfair Display Bold`, `DM Mono`, `Space Grotesk`, `JetBrains Mono`), procedural organic animations, and zero-build static performance.
+- **Visual Aesthetic**: Calm slate-navy / clean daylight polarities (`#111923` / `#ffffff`), crisp display typography (`Playfair Display`, `DM Mono`, `Space Grotesk`, `JetBrains Mono`), procedural interactive engines, and zero-build static performance.
 
 ---
 
 ## 2. Technical Stack & Architecture
 
-- **Static Engine**: Material for MkDocs (`python3 -m mkdocs build`).
+- **Static Engine**: Material for MkDocs (`uv run --with mkdocs-material mkdocs build`).
 - **Build Principle**: **Zero-Build Vanilla Web Architecture**
   - Instantaneous compilation (~0.2s to 1.1s).
   - No heavy Node/Webpack/Vite runtime bloat.
   - Deployed directly to GitHub Pages via GitHub Actions (`main` &rarr; `gh-pages`).
 - **Live URLs**:
   - Primary Portal: [https://rengokusensei.github.io/Code0/](https://rengokusensei.github.io/Code0/)
-  - Standalone Type Garden Studio: [https://rengokusensei.github.io/Code0/type-garden.html](https://rengokusensei.github.io/Code0/type-garden.html)
+  - Standalone Type Garden Studio: [https://rengokusensei.github.io/Code0/type-garden/](https://rengokusensei.github.io/Code0/type-garden/)
   - Full Author Biography: [https://rengokusensei.github.io/Code0/about/author/](https://rengokusensei.github.io/Code0/about/author/)
 
 ---
@@ -66,13 +69,15 @@
 ## 3. Component & Interactive Engine Registry
 
 ### A. Animated Botanical Centerpiece (`hero-type-garden.js`)
+
 - **Origin**: Adapted from Akshat Agarwal's procedural *Type Garden* algorithm.
 - **Hero Execution**: Frameless, transparent procedural blooming artwork of **"ADVANCED ANALYSIS"** in two stacked lines of Playfair Display Bold.
 - **Palette**: Pure white letterforms (`#FFFFFF`), royal blue vines & foliage (`#2648FF`), vivid crimson red roses (`#FF1400`) with fine petal spirals.
 - **Interaction**: Gentle ambient wind sway, magnetic cursor attraction (`faceTurn`), click-to-rebloom.
-- **Full Studio (`docs/type-garden.html`)**: Complete standalone app with Type Mode, Poster Mode, 10 colorways, motion presets, and MP4/SVG/PNG/ZIP export.
+- **Full Studio (`docs/type-garden/index.html`)**: Complete standalone app with Type Mode, Poster Mode, 10 colorways, motion presets, and MP4/SVG/PNG/ZIP export.
 
 ### B. GSAP 3 + Lenis ScrollTrigger Pipeline
+
 - **Vendored Core**:
   - `docs/javascripts/vendor/gsap.min.js` (v3.12.5)
   - `docs/javascripts/vendor/ScrollTrigger.min.js` (v3.12.5)
@@ -86,6 +91,7 @@
   - **Staggered Reveals**: Academic matrix nodes and Curiosity Matrix cards smoothly fade and slide in.
 
 ### C. Sitewide Micro-FX Engine (`interactive-fx.js`)
+
 - **`ClickSpark`** (inspired by `react-bits`):
   - Fixed hardware-accelerated canvas overlay.
   - Radiates multi-colored light sparks (`#02d2e3`, `#5df0a8`, `#ffffff`, `#8c68ff`) from click/tap coordinates.
@@ -102,12 +108,14 @@
 ### D. Deployed Visual Computing Components
 
 #### 1. Hover Image Preview (`hover-preview.js`)
+
 - **Status**: **Active Sitewide**
 - **Mechanism**: Zero-dependency vanilla JS listening for `data-preview-image`, `data-preview-title`, and `data-preview-subtitle`.
 - **UX Features**: Follows mouse coordinates with subtle spring interpolation, glassmorphic obsidian card, automatic viewport boundary clamping, top/bottom flip detection, and preload cache.
 - **Academic Utility**: Allows any academic essay or glossary to preview fossil specimens, tectonic maps, and ethnographic artifacts on text hover without disrupting reading flow.
 
 #### 2. D3 Halftone Dotted Wireframe Globe (`dotted-globe.js`)
+
 - **Status**: **Active & Mountable**
 - **Engine**: Vendored `d3.v7.min.js` + offline Natural Earth 110m land boundaries (`ne_110m_land.json`).
 - **Visual Features**: Orthographic projection, graticule grid, vector land outlines, high-density halftone stippled land dots, atmospheric glow gradient ring.
@@ -130,7 +138,7 @@
 ### Interactive Hover Image Preview Demo
 *Hover cursor over the highlighted terms below to inspect real-time floating preview cards:*
 
-<div style="background: rgba(18, 22, 38, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 16px; padding: 24px; margin: 20px 0; line-height: 1.8;">
+<div style="background: var(--aa-surface); border: 1px solid var(--aa-border-strong); border-radius: 14px; padding: 20px 24px; margin: 18px 0; line-height: 1.75;">
 In modern geomorphology and evolutionary anthropology, planetary dynamics shape biological speciation. The breakup of Pangaea through 
 <span class="hover-link" data-preview-image="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=600&auto=format&fit=crop&q=80" data-preview-title="Continental Drift & Plate Tectonics" data-preview-subtitle="M.Sc. Geography • Alfred Wegener & Modern Geodynamics">Continental Drift</span> 
 isolated early mammalian lineages, giving rise to unique hominoid radiations in the East African Rift Valley where early hominins like 
@@ -162,6 +170,7 @@ allow continuous monitoring of lithospheric crustal deformation, desertification
 ## 6. Deep Research: Component Analysis & Academic Mapping
 
 ### A. Radial Orbital Timeline (`radial-orbital-timeline.tsx`)
+
 - **Visual Mechanism**:
   - Central pulsating glowing core with multi-layer ping animations.
   - Orbital radius ($R = 200\text{ px}$) around which $N$ nodes rotate with trig-derived coordinates ($x = R \cos\theta, y = R \sin\theta$).
@@ -180,6 +189,7 @@ allow continuous monitoring of lithospheric crustal deformation, desertification
 ---
 
 ### B. Ink Orbit Features Bento (`ink-orbit-features.tsx`)
+
 - **Visual Mechanism**:
   - Blueprint aesthetic with subtle cross-hatch background (`repeating-linear-gradient(135deg, ...)`).
   - Four spring-animated corner brackets (`.ib-c`, `.ib-c-tl`, `.ib-c-tr`, `.ib-c-bl`, `.ib-c-br`) on each card.
@@ -196,6 +206,7 @@ allow continuous monitoring of lithospheric crustal deformation, desertification
 ---
 
 ### C. Natural Media Generative Art (`p5.brush.js`)
+
 - **Capabilities**: Watercolor bleeding, charcoal smudges, pencil grain, cross-hatching, and vector flow fields that bend strokes dynamically.
 - **Academic Value**:
   - High-resolution anatomical sketches (comparative vertebrate anatomy, hominin cranial superimposition).
@@ -238,6 +249,7 @@ When a user submits a simple one-line prompt to platforms like Trickle.so, v0, o
 ```
 
 ### Key Engineering Pillars
+
 1. **The Meta-Prompt Expansion Layer**:
    - Translates loose user queries into structured UX directives specifying spatial placement (left/right/centered), visual hierarchy (hero &rarr; bento &rarr; simulation &rarr; footnotes), and aesthetic tone.
 2. **Pre-Injected Design Tokens (`shadcn` / Tailwind Preset)**:
@@ -251,6 +263,7 @@ When a user submits a simple one-line prompt to platforms like Trickle.so, v0, o
 
 ### The "Advanced Analysis" Internal Prompt Protocol
 We internalize this pipeline within our own development environment so that simple user directives produce production-ready academic pages:
+
 - **Component 1 (Topic)**: The scientific domain (e.g., *Continental Drift*, *Hominin Bipedalism*, *Fifth & Sixth Schedules*).
 - **Component 2 (Hero Interaction)**: The interactive visual centerpiece (e.g., *D3 Orthographic Halftone Globe*, *Radial Orbital Timeline*, *Ink Orbit Bento*).
 - **Component 3 (Empirical Evidence)**: Tangible case studies, anatomical measurements (cc volume), stratigraphic horizons, or constitutional legal articles.
@@ -260,15 +273,25 @@ We internalize this pipeline within our own development environment so that simp
 ## 9. Advanced Component Blueprints: Contribution Skyline & Glass Folder Cards
 
 ### A. Contribution Skyline (`contribution-skyline.tsx`)
+
 - **Core Concept**: A year of activity represented as a GitHub-style activity heat map that seamlessly folds up into an isometric 3D skyline, and folds back down again.
 - **Single-Scene Camera Matrix**:
   - Rather than swapping between two separate components, one continuous camera transitions between top-down ($e = 0$, yaw $0$, elevation $90^\circ$) and isometric corner view ($e = 1$, yaw $\pi/4$, elevation $34^\circ$).
   - Screen projection math:
-    $$\text{project}(\text{cam}, x, y, z) = [x\cos(\text{yaw}) - y\sin(\text{yaw}), (x\sin(\text{yaw}) + y\cos(\text{yaw}))\sin(\text{elev}) - z\cos(\text{elev})]$$
+
+    $$
+    \text{project}(\text{cam}, x, y, z) = [x\cos(\text{yaw}) - y\sin(\text{yaw}), (x\sin(\text{yaw}) + y\cos(\text{yaw}))\sin(\text{elev}) - z\cos(\text{elev})]
+    $$
+
 - **Wave Morph Mechanics**:
   - Bars rise in a phased wave from the oldest week to the newest week ($WAVE = 0.42$):
-    $$\text{riseAt}(t, \text{week}, \text{weeks}, \text{day}) = \text{easeOutCubic}\left(\frac{t - d}{1 - 0.42}\right)$$
+
+    $$
+    \text{riseAt}(t, \text{week}, \text{weeks}, \text{day}) = \text{easeOutCubic}\left(\frac{t - d}{1 - 0.42}\right)
+    $$
+
     where $d = \frac{\text{week}}{\text{weeks} - 1} \times 0.36 + \frac{\text{day}}{6} \times 0.06$.
+
 - **Painter's Depth Sorting & Rendering**:
   - Avoids heavy WebGL overhead by using 2D Canvas with a mathematical depth sort: $\text{depth} = (x + 0.5)\sin(\text{yaw}) + (y + 0.5)\cos(\text{yaw})$.
   - Renders top, left ($+y$), and right ($+x$) faces with simulated diffuse shading.
@@ -285,6 +308,7 @@ We internalize this pipeline within our own development environment so that simp
 ---
 
 ### B. Glass Folder Cards (`glass-folder-cards.tsx`)
+
 - **Core Concept**: A physical, tactile folder drawn as an object with authentic frosted glass physics and procedural liquid artwork.
 - **Three-Layer Physical Sandwich**:
   1. **Back Panel**: Structural back plate carrying procedural liquid artwork or custom imagery, with subtle light sheen and rim highlight.
@@ -292,14 +316,18 @@ We internalize this pipeline within our own development environment so that simp
   3. **Frosted Front Glass**: Frosted panel with `-webkit-backdrop-filter: blur(22px) saturate(1.5)` hinged at its bottom edge (`transform-origin: 50% 100%`).
 - **Kinematic States**:
   - **Rest**: Flat and closed; files barely peek over the rim.
-  - **Hover/Focus**: Front glass leans forward on bottom hinge ($--\text{gf-hinge}: -11^\circ$), files lift slightly ($--\text{gf-lift}: -34\text{px}$).
-  - **Open (Click / Enter)**: Glass falls open ($--\text{gf-hinge}: -24^\circ$), files rise high ($--\text{gf-lift}: -96\text{px}$) and fan outward ($--\text{gf-spread}: 40\text{px}, --\text{gf-fan}: 5^\circ$), becoming individual interactive links.
+  - **Hover/Focus**: Front glass leans forward on bottom hinge (`--gf-hinge: -11°`), files lift slightly (`--gf-lift: -34px`).
+  - **Open (Click / Enter)**: Glass falls open (`--gf-hinge: -24°`), files rise high (`--gf-lift: -96px`) and fan outward (`--gf-spread: 40px`, `--gf-fan: 5°`), becoming individual interactive links.
   - **Add (`+`)**: Drops a new document with an elastic bounce animation (`gf-drop`, `gf-bump`).
   - **More (`···`)**: Frosted contextual popover menu.
 - **Procedural Liquid Artwork Engine**:
   - Generates domain-warped fractal Brownian motion (fBM) noise fields with seedable PRNG (mulberry32).
   - Surface slope normal vector $\mathbf{n} = (-\partial_x F, -\partial_y F, 1)$ computes diffuse illumination and tight Phong specular highlights:
-    $$\text{spec} = (\mathbf{n} \cdot \mathbf{l})^{24} \times \text{gloss} \times 255$$
+
+    $$
+    \text{spec} = (\mathbf{n} \cdot \mathbf{l})^{24} \times \text{gloss} \times 255
+    $$
+
   - Five Presets: `aurora` (streak), `ember` (marble with dark veins), `dusk` (plum & rust marble), `glacier` (pale cold streak), `verdant` (moss & brass marble).
   - **Cooperative Frame Queue**: Uses a time-budgeted painter queue that spends $\le 7\text{ ms}$ per frame (`performance.now() + 7`), ensuring zero UI lag or dropped frames even with multiple folders on screen.
 - **Academic Deployment & Archive System**:
@@ -314,11 +342,17 @@ We internalize this pipeline within our own development environment so that simp
 ## 10. Master Visual Computing & UI Archetypes
 
 ### A. 3D Volumetric Cylinder Carousel (`3D Bank Cards`)
+
 - **Key Breakthrough**: A continuous 3D horizontal cylinder carousel with 5 cards moving across a circular progress variable without any external animation libraries.
 - **Mathematical Mechanics**:
   - **Non-Linear Magnetic Dwell**:
-    $$\text{easedDiff} = \text{sign}(\Delta) \cdot \frac{|\Delta \cdot 2|^{4.2}}{2}$$
+
+    $$
+    \text{easedDiff} = \text{sign}(\Delta) \cdot \frac{|\Delta \cdot 2|^{4.2}}{2}
+    $$
+
     Causes cards to linger gracefully at center stage before smoothly accelerating toward the sides.
+
   - **3-Tier Smoothstep Interpolation**:
     - $|offset| \le 1$: Center card to adjacent ($Y$ shifts by $cardH + gap$, $Z$ drops $400 \to 220$, rotation tilts $0^\circ \to 132^\circ$).
     - $1 < |offset| \le 2$: Adjacent to peeking screen edge ($Z$ drops $220 \to -60$, rotation tilts $132^\circ \to 175^\circ$, perspective-adjusted $Y$ offset aligns card edge just past viewport boundary).
@@ -336,6 +370,7 @@ We internalize this pipeline within our own development environment so that simp
 ---
 
 ### B. "TOONHUB" Figurine 4-Role Carousel
+
 - **Key Breakthrough**: A character-figurine hero where 4 assets cycle between dedicated visual roles (`center`, `left`, `right`, `back`).
 - **Role Transformation Matrix**:
   - `center`: Scale $1.68$, blur $0\text{px}$, opacity $1.0$, z-index $20$, height $92\%$.
@@ -353,6 +388,7 @@ We internalize this pipeline within our own development environment so that simp
 ---
 
 ### C. "Wandor" Liquid-Glass Video Hero
+
 - **Key Breakthrough**: Full-viewport ambient hero combining continuous video backgrounds with thick-bordered frosted liquid glass.
 - **Liquid Glass Construction**:
   - Very low-opacity white fill: `bg-white/[0.06]`.
@@ -368,6 +404,7 @@ We internalize this pipeline within our own development environment so that simp
 ---
 
 ### D. "LŪMEN // ÍNDEX" Cyber-Grid Telemetry Hero
+
 - **Key Breakthrough**: Ultra-disciplined institutional cyber-grid viewport layout with zero arbitrary margins.
 - **Architectural Rules**:
   - **Two-Value Gutter System**: Strict $20\text{px}$ on mobile and $35\text{px}$ on desktop across nav padding, H1 position, and bottom row offsets.
@@ -389,36 +426,70 @@ Based on our deep study of Ryan Sael's *River Bend Lab* (`https://sael.net/river
 1. **Hydraulic Geometry (Manning's Equation)**:
    - Sinuosity index: $\sigma = \frac{L_{channel}}{L_{valley}}$, modifying the effective reach slope $S = \frac{S_{valley}}{\sigma}$.
    - Channel depth $H$ and mean cross-sectional flow velocity $U$:
-     $$H = \left(\frac{Q \cdot n}{W \sqrt{S}}\right)^{0.6}, \quad U = \frac{Q}{W \cdot H}$$
+
+    $$
+    H = \left(\frac{Q \cdot n}{W \sqrt{S}}\right)^{0.6}, \quad U = \frac{Q}{W \cdot H}
+    $$
+
      where $Q$ is discharge ($20 - 400\text{ m}^3/\text{s}$), $W$ is channel width ($90\text{ m}$), and $n = 0.03$ is Manning's roughness.
 
 2. **Near-Bank Velocity Perturbation ($A[i]$)**:
    - Water around a bend is accelerated along the outer cut bank and retarded along the inner point bar. The velocity anomaly is governed by both **local curvature** $\kappa(s)$ and an **upstream-lagged convolution** representing fluid inertia and secondary circulation development:
-     $$\alpha = \frac{2 C_f}{H} \quad (C_f = 0.02, \text{ Darcy-Weisbach / Chezy friction})$$
-     $$num_i = \kappa_i + e^{-\alpha \Delta s} num_{i-1}, \quad den_i = 1 + e^{-\alpha \Delta s} den_{i-1}, \quad \overline{\kappa}_i = \frac{num_i}{den_i}$$
-     $$A[i] = \text{clamp}\left(\frac{W}{2} (\omega \kappa_i + \Gamma \overline{\kappa}_i), -A_{max}, A_{max}\right)$$
+
+    $$
+    \alpha = \frac{2 C_f}{H} \quad (C_f = 0.02, \text{ Darcy-Weisbach / Chezy friction})
+    $$
+
+    $$
+    num_i = \kappa_i + e^{-\alpha \Delta s} num_{i-1}, \quad den_i = 1 + e^{-\alpha \Delta s} den_{i-1}, \quad \overline{\kappa}_i = \frac{num_i}{den_i}
+    $$
+
+    $$
+    A[i] = \text{clamp}\left(\frac{W}{2} (\omega \kappa_i + \Gamma \overline{\kappa}_i), -A_{max}, A_{max}\right)
+    $$
+
      with $\omega = -1$ (local bank boundary curvature term), $\Gamma = 2.5$ (upstream curvature memory coefficient), and $A_{max} = 0.6$.
+
    - Near-bank velocities:
-     $$u_{outer} = U(1 + A[i]), \quad u_{inner} = U(1 - A[i])$$
+
+    $$
+    u_{outer} = U(1 + A[i]), \quad u_{inner} = U(1 - A[i])
+    $$
 
 3. **Excess Shear Stress Bank Erosion ($e$)**:
    - The outer bank (cut bank cliff) scours only when near-bank boundary velocity exceeds the critical erodibility threshold $u_c = 1.35\text{ m/s}$ (corresponding to critical entrainment shear stress $\tau_c$):
-     $$e = M \cdot \max\left(0, \left(\frac{u}{u_c}\right)^2 - 1\right) \quad (M = 5\text{ m/yr})$$
+
+    $$
+    e = M \cdot \max\left(0, \left(\frac{u}{u_c}\right)^2 - 1\right) \quad (M = 5\text{ m/yr})
+    $$
 
 4. **Point Bar Sediment Accretion ($d$)**:
    - On the inner bank, secondary helical flow decelerates water below the settling threshold $u_d = 1.25\text{ m/s}$. Suspended and bedload sediment drops to build point bars:
-     $$d = K_d \cdot C_{eff} \cdot \max\left(0, 1 - \left(\frac{u}{u_d}\right)^2\right) \quad (K_d = 5)$$
+
+    $$
+    d = K_d \cdot C_{eff} \cdot \max\left(0, 1 - \left(\frac{u}{u_d}\right)^2\right) \quad (K_d = 5)
+    $$
+
      where effective sediment load $C_{eff} = C_{in} + \beta \cdot \overline{e}$ reflects upstream bank collapse feedback.
 
 5. **Centerline Migration Vector & Width Relaxation**:
    - Centerline lateral displacement rate:
-     $$mig_i = \frac{(e_R - d_R) - (e_L - d_L)}{2}$$
+
+    $$
+    mig_i = \frac{(e_R - d_R) - (e_L - d_L)}{2}
+    $$
+
      Nodes are displaced along the local normal vector: $\vec{x}_i \leftarrow \vec{x}_i + \vec{n}_i \cdot (mig_i \Delta t + \text{noise})$.
+
    - Width $W$ relaxes toward equilibrium hydraulic geometry ($W_{eq} \propto Q^{0.4}$) over decadal timescales $T_w \approx 60\text{ yr}$.
 
 6. **Neck Cutoff & Oxbow Lake Formation**:
    - As sinuosity increases, meander loop necks narrow. When the Euclidean distance between two non-adjacent channel points falls below critical neck width:
-     $$\Delta r_{neck} < 1.6 \cdot W$$
+
+    $$
+    \Delta r_{neck} < 1.6 \cdot W
+    $$
+
      an instantaneous **neck cutoff** occurs. The meander loop is abandoned, isolating an **oxbow lake** (billabong) that progressively fills with fine clay plugs, while the active river straightens, abruptly reducing sinuosity.
 
 7. **Helical / Secondary Flow (The Corkscrew)**:
@@ -429,6 +500,7 @@ Based on our deep study of Ryan Sael's *River Bend Lab* (`https://sael.net/river
 
 ### B. Performance & Resource Weight Audit: 3D Heavy vs. Zero-Build Lightweight
 Addressing the critical question regarding computational load:
+
 - **Why `sael.net` is Resource-Heavy**:
   - The heavy load is **not caused by the river math**, but by the lavish **desktop-grade 3D showroom rendering**:
     1. **2.5 Million Pixel Budget** (rendering at high devicePixelRatio).
@@ -463,6 +535,7 @@ Addressing the critical question regarding computational load:
 ## 12. Generative Blueprints, 3D Solvers & Video Scrubbing Architecture
 
 ### A. The 7-Stage Incremental Builder ("Jelly Study" Protocol)
+
 - **Problem**: Monolithic 3D prompt requests fail because LLMs mix physics, geometry generation, UI state, and raycasting all at once, creating unstable code.
 - **Architectural Solution**: The 7-stage constraint chain:
   1. *Visual Foundation*: Stage, camera orbit, static geometry, typography behind 3D (`pointer-events: none`).
@@ -474,6 +547,7 @@ Addressing the critical question regarding computational load:
   7. *Performance & Leak Prevention*: Zero per-frame memory allocation, disposal of removed meshes/buffers, GPU budget cap.
 
 ### B. Anti-Jitter Video Scrubbing (`CursorScrubVideo` & Scroll Engine)
+
 - **Key Breakthrough**: Continuous video playhead scrubbing driven by mouse coordinates or scroll position without browser playback lag.
 - **Critical Technical Guards**:
   - *All-Keyframe Encoding*: Must encode video with All-Intra (`-g 1 -keyint_min 1 -x264-params "scenecut=0"` via FFmpeg). Standard inter-frame compression creates 200–500ms seek latency.
@@ -482,19 +556,23 @@ Addressing the critical question regarding computational load:
   - *Lerp Damping*: RAF loop with `next = current + (target - current) * smoothing` (smoothing 0.15–0.25).
 
 ### C. "Living Atlas" Specimen Explorer Layout
+
 - **Composition**: Left 3D viewport (`.glb` models with unconstrained z-index overflow) + Right taxonomy and traits table, bounded by an overarching baseline alignment grid.
 - **Choreography**: Symmetrical slide-out (right, 280ms) and slide-in (left, 280ms) for 3D creature models synced with text cross-fade.
 - **Academic Application**: Specimen inspection for Zoology (invertebrate anatomy) and Anthropology (fossil crania, e.g., Taung Child, Turkana Boy, Petralona skull).
 
 ### D. Touchless Vision & Gesture Control (MediaPipe Hand Tracking)
+
 - **Concept**: Draggable webcam HUD window running in-browser ML hand-tracking (open hand = play/rotate, closed fist = pause/lock).
 - **Academic Application**: Kiosk / interactive museum display mode for examining fragile archaeological specimens and geomorphological block models without mouse or keyboard inputs.
 
 ### E. Industrial Telemetry & Scroll-to-Orbit Camera Handoff
+
 - **Concept**: Multi-section scroll sequence where the camera tracks strict cinematic angles along a technical model, culminating in an unconstrained interactive OrbitControls handoff.
 - **Academic Application**: Stratigraphic crustal drilling models and satellite remote sensing telemetry (M.Sc. Cartography).
 
 ### F. Identity Anchoring & Physics Constraints in Generative Visuals
+
 - **Techniques**:
   - *Faceted Vector Likeness*: Strict feature preservation without smoothing, high-frequency facial polygons, low-frequency torso planes.
   - *Subtle Micro-Motion Video*: Locked camera, unchanging head position, micro-movement confined exclusively to secondary elements (eyeblinks, wind-blown foliage, rising hand) to eliminate morphing artifacts.
@@ -505,6 +583,7 @@ Addressing the critical question regarding computational load:
 
 ### A. Core Architecture & Open Data Foundations
 Reverse-engineered from Astra AI's *Human Body 3D Lab* (`https://app.astra-ai.co/en-IN/lab/human-body-3d`):
+
 - **Primary Data Sources**:
   - **BodyParts3D**: Comprehensive polygon models by The Database Center for Life Science (DBCLS, Japan, CC BY 4.0).
   - **ashemag/human-atlas**: Open-source MIT Three.js web-atlas engine.
@@ -514,13 +593,22 @@ Reverse-engineered from Astra AI's *Human Body 3D Lab* (`https://app.astra-ai.co
   - Dual-indexed via **FIPAT Terminologia Anatomica 2 (TA2)** and **Foundational Model of Anatomy (FMA)** identifiers (e.g., `FMA:7155` Heart), ensuring clinical-grade accuracy.
 
 ### B. The 4 Spatial Dissection Mechanics
+
 1. **Layer Peeling & Alpha Blending ("Peel Back" / "Restore")**:
    - Progressive visibility sliders moving through anatomical depths:
-     $$\text{Dermal / Integumentary} \longrightarrow \text{Superficial Muscles} \longrightarrow \text{Deep Fascia} \longrightarrow \text{Visceral Organs} \longrightarrow \text{Endoskeleton}$$
+
+    $$
+    \text{Dermal / Integumentary} \longrightarrow \text{Superficial Muscles} \longrightarrow \text{Deep Fascia} \longrightarrow \text{Visceral Organs} \longrightarrow \text{Endoskeleton}
+    $$
+
    - Independent per-system opacity controls for multi-system overlapping analysis.
 2. **Exploded Assembly Animation ("Spread Apart" / "Reassemble")**:
    - Translates organ groups outwards from their regional centroid along normal expansion vectors:
-     $$\vec{p}_{exploded} = \vec{p}_{rest} + \vec{v}_{expand} \cdot t \quad (t \in [0, 1])$$
+
+    $$
+    \vec{p}_{exploded} = \vec{p}_{rest} + \vec{v}_{expand} \cdot t \quad (t \in [0, 1])
+    $$
+
    - Allows inspection of deeply nested organs (e.g., pulling the ribcage forward to expose the mediastinum, pericardium, and heart chambers).
 3. **Focal Isolation & Ghosting ("Isolate" / "Surrounding")**:
    - Isolates a selected organ at $1.0$ opacity while switching surrounding anatomy to an interactive translucent Fresnel/x-ray shader ($\approx 0.1$ opacity).
@@ -528,11 +616,13 @@ Reverse-engineered from Astra AI's *Human Body 3D Lab* (`https://app.astra-ai.co
    - Vector markers that fade in based on camera frustum distance, anchoring Latin/English names to exact bone processes and organ sulci.
 
 ### C. 14 Anatomical Systems & 5 Regional Partitions
+
 - **14 Systems**: Skeletal, Muscular, Cardiac, Arterial, Venous, Nervous, Respiratory, Digestive, Urinary, Lymphatic, Endocrine, Reproductive, Connective, Sensory.
 - **5 Clinical Regions**: Head & Neck, Chest (Thorax), Abdomen & Pelvis, Arms & Hands, Legs & Feet.
 - **Guided Explorations & Tours**: Step-by-step camera path animations (e.g., tracing bolus transit through the GI tract or oxygenated blood flow through cardiac chambers).
 
 ### D. Academic Mapping to Aditya's Examination Syllabus
+
 - **Zoology (Paper I & II - Animal Physiology & Functional Anatomy)**:
   - Dissection-level study of mammalian systems (coronary circulation, digestive loops, nephron filtration, endocrine axis).
 - **UPSC Anthropology (Paper I - Section 1.4 & 1.5 - Human Physical Evolution)**:
@@ -546,6 +636,7 @@ Reverse-engineered from Astra AI's *Human Body 3D Lab* (`https://app.astra-ai.co
 ## 14. Code-Drawn Vector Animation & Visual Keyframe Pipelines (`html-anime` & `html-animator`)
 
 ### A. `html-anime` Architecture (Prompt-to-Code Animation Without Video Models)
+
 - **Origin & Core Philosophy**:
   - Reverse-engineered from `blixvip/html-anime` (`https://github.com/blixvip/html-anime.git`).
   - Completely eliminates heavy `.mp4` video downloads, GPU-taxing generative video models, and AI hallucination artifacts.
@@ -560,7 +651,11 @@ Reverse-engineered from Astra AI's *Human Body 3D Lab* (`https://app.astra-ai.co
      - **Closed Color Script**: Every scene is constrained to strictly **10 hex codes** (e.g., `sky`, `ink`, `moon`, `accent`, `practical`, `iris`, `skin`, `hair`, `sclera`, `line`). No arbitrary off-palette colors.
   2. **`html-anime-cel` (Flat Cel Painting)**:
      - Strict z-index depth order from background to foreground:
-       $$\text{Sky} \longrightarrow \text{Far Silhouette} \longrightarrow \text{Ground / Wide Figures} \longrightarrow \text{Atmosphere / Weather} \longrightarrow \text{Close Hero} \longrightarrow \text{Type}$$
+
+    $$
+    \text{Sky} \longrightarrow \text{Far Silhouette} \longrightarrow \text{Ground / Wide Figures} \longrightarrow \text{Atmosphere / Weather} \longrightarrow \text{Close Hero} \longrightarrow \text{Type}
+    $$
+
      - Hard-edged shadows (e.g., `ink` at 20% opacity over local color) &mdash; no fuzzy gradients or airbrush blur.
      - Deterministic particles and rain coordinates (never unseeded `Math.random()`).
   3. **`html-anime-timing` (Traditional Anime Cadence)**:
@@ -576,6 +671,7 @@ Reverse-engineered from Astra AI's *Human Body 3D Lab* (`https://app.astra-ai.co
 ---
 
 ### B. `html-animator` Architecture (Keyframe Studio & Pure CSS Exporter)
+
 - **Origin & Core Philosophy**:
   - Reverse-engineered from `html-animator/web-app` (`https://github.com/html-animator/web-app.git`).
   - Web-based GUI timeline and keyframe editor built on Anime.js concepts.
@@ -604,6 +700,7 @@ Reverse-engineered from Astra AI's *Human Body 3D Lab* (`https://app.astra-ai.co
 ---
 
 ### D. Zero-Build Implementation Protocol in `Code0`
+
 1. **Interactive Scroll Scrubbing**:
    - Bind any `html-anime` GSAP timeline to our sitewide `ScrollTrigger` and `Lenis` engine:
      ```javascript
@@ -625,6 +722,7 @@ Reverse-engineered from Astra AI's *Human Body 3D Lab* (`https://app.astra-ai.co
 ## 15. Canvas-Native Motion Templates & Spatial Transitions (`animos.app` Architecture)
 
 ### A. Reverse-Engineered Architecture & Performance Principles
+
 - **Origin & Core Philosophy**:
   - Reverse-engineered from `animos.app/editor` (`https://animos.app/`).
   - Achieves rich, 3D-perspective card layouts, spherical rotations, and multi-axis spatial cascades without loading Three.js, Babylon, or GPU-heavy WebGL vertex shaders.
@@ -645,24 +743,51 @@ Reverse-engineered from Astra AI's *Human Body 3D Lab* (`https://app.astra-ai.co
     - Minimal CPU usage ($< 1\%$), 0% idle GPU battery drain, and zero external npm/build dependencies.
 
 ### B. Mathematical Time-Space Framework
+
 1. **The Global Discrete Card Indexer (`Rt(s, m)`)**:
    - Given normalized continuous progress $s \in [0, 1]$ and $m$ cards/specimens:
-     $$s' = \text{clamp}(s, 0, 1) \cdot m$$
-     $$\text{index} = \lfloor s' \rfloor, \quad \text{local} = s' - \text{index}$$
+
+    $$
+    s' = \text{clamp}(s, 0, 1) \cdot m
+    $$
+
+    $$
+    \text{index} = \lfloor s' \rfloor, \quad \text{local} = s' - \text{index}
+    $$
+
    - `index`: Designates the currently active focal item in the sequence ($0, 1, \dots, m-1$).
    - `local`: Fractional sub-step progress ($0.0 \to 1.0$) driving the active card transition and secondary background reactions.
 
 2. **Closed-Form Physics & Built-in Easing Suite**:
    - **Natural Bézier Solver**: Custom Newton-Raphson solver evaluating cubic-bezier curves with bisection fallback:
-     $$\text{natural} = \text{cubic-bezier}(0.4, 0, 0.2, 1)$$
+
+    $$
+    \text{natural} = \text{cubic-bezier}(0.4, 0, 0.2, 1)
+    $$
+
    - **Snappy Exponential Ease-Out**:
-     $$f(t) = 1 - 2^{-10t}$$
+
+    $$
+    f(t) = 1 - 2^{-10t}
+    $$
+
    - **Polynomial Overshoot (Zero Spring Library Overhead)**:
-     $$f(t) = 1 + 3.2(t - 1)^3 + 2.2(t - 1)^2$$
+
+    $$
+    f(t) = 1 + 3.2(t - 1)^3 + 2.2(t - 1)^2
+    $$
+
    - **Damped Harmonic Elastic Bounce**:
-     $$f(t) = 2^{-10t} \cdot \sin\left(\left(10t - 0.75\right) \cdot \frac{2\pi}{3}\right) + 1$$
+
+    $$
+    f(t) = 2^{-10t} \cdot \sin\left(\left(10t - 0.75\right) \cdot \frac{2\pi}{3}\right) + 1
+    $$
+
    - **Smooth Cubic Hermite**:
-     $$f(t) = \begin{cases} 4t^3 & \text{if } t < 0.5 \\ 1 - \frac{(-2t + 2)^3}{2} & \text{if } t \ge 0.5 \end{cases}$$
+
+    $$
+    f(t) = \begin{cases} 4t^3 & \text{if } t < 0.5 \\ 1 - \frac{(-2t + 2)^3}{2} & \text{if } t \ge 0.5 \end{cases}
+    $$
 
 ---
 
@@ -694,9 +819,14 @@ Reverse-engineered from Astra AI's *Human Body 3D Lab* (`https://app.astra-ai.co
 
 <span id="d-zero-build-implementation-protocol-in-code0"></span>
 ### E. Zero-Build Implementation Protocol in `Code0`
+
 1. **Dual Execution Modes**:
    - **Mode 1: Ambient Continuous Loop** (for hero banners & showcase teasers):
-     $$s = \left(\frac{\text{currentTime}}{\text{duration}}\right) \bmod 1$$
+
+    $$
+    s = \left(\frac{\text{currentTime}}{\text{duration}}\right) \bmod 1
+    $$
+
    - **Mode 2: Scroll-Driven Scrubbing** (for deep-dive academic articles):
      Tied directly to the document scroll position via Lenis and GSAP `ScrollTrigger`:
      ```javascript
@@ -726,6 +856,7 @@ Reverse-engineered from Astra AI's *Human Body 3D Lab* (`https://app.astra-ai.co
 ## 16. Multi-Purpose Creative & Scientific Visual Computing (`theladybug.app` Architecture)
 
 ### A. Reverse-Engineered Architecture & The 7 Core Production Engines
+
 - **Origin & Core Philosophy**:
   - Reverse-engineered from `app.theladybug.app/home/` and `theladybug.app`.
   - Ladybug is a zero-server, high-performance in-browser creative effects studio designed for instant, local media processing without render farms, background servers, or upload latency.
@@ -747,6 +878,7 @@ Reverse-engineered from Astra AI's *Human Body 3D Lab* (`https://app.astra-ai.co
 ```
 
 #### The 7 Core Architectural Engines:
+
 1. **`LOOKS` Engine (60 Effects, 300+ Pre-Configured Looks)**:
    - Client-side fragment shader presets transforming standard visual inputs into retro-futuristic, scientific, and technical representations (`Thermal Pink`, `RISO 01`, `ASCII CG0`, `Golden Halftones`, `Pixel Dither G0`, `Data Hatching 01`, `VHS 01`, `RETRO MATRIX`).
 2. **`DEPTH` Engine (Monocular Depth Map Estimation & 2.5D Spatial Parallax)**:
@@ -826,6 +958,7 @@ Ladybug's visual processing engines provide exceptional multi-purpose capabiliti
 ```
 
 #### 1. UPSC Geography & Earth Dynamics (GS-1 & Optional Paper 1):
+
 * **Atmospheric Climatology & Synoptic Meteorology**:
   * **Thermal FLIR (`Thermal Pink`)**: Maps sea-surface temperature (SST) anomalies during El Niño/La Niña (ENSO) in the Pacific, positive/negative Indian Ocean Dipole (IOD), and the thermal sensible heat flux over the **Tibetan Plateau** ($996\text{ hPa}$) that triggers the Indian Southwest Monsoon.
   * **Isoline Contouring (`Line Craze`)**: Generates real-time barometric isobars ($hPa$), isotherms ($^\circ\text{C}$), and isohyets ($mm$), showing pressure troughs, ridges, and cyclonic gradients.
@@ -837,11 +970,17 @@ Ladybug's visual processing engines provide exceptional multi-purpose capabiliti
   * **Data Hatching (`Data Hatching 01`)**: Renders geological cross-sections showing synclines, anticlines, strike-and-dip strata angles, and Davisian peneplain evolution.
 * **Remote Sensing & Satellite Image Processing (M.Sc. Geography)**:
   * **False Color Composite (FCC) Remapping**: Re-synthesizes Landsat-9 and Sentinel-2 multi-spectral bands:
-    $$\text{Red} \leftarrow \text{Band 5 (NIR)}, \quad \text{Green} \leftarrow \text{Band 4 (Red)}, \quad \text{Blue} \leftarrow \text{Band 3 (Green)}$$
+
+    $$
+    \text{Red} \leftarrow \text{Band 5 (NIR)}, \quad \text{Green} \leftarrow \text{Band 4 (Red)}, \quad \text{Blue} \leftarrow \text{Band 3 (Green)}
+    $$
+
     Dense Himalayan deodar/pine forest canopies reflect intense near-infrared energy, glowing incandescent crimson-red, while sediment-laden rivers appear turquoise-blue.
+
   * **Halftone & Bayer Dithering (`Golden Halftones`, `Ditbox`)**: Emulates satellite sensor spatial resolution, detector pixel pitch, and radiometric quantization (8-bit vs. 12-bit dynamic range).
 
 #### 2. UPSC Anthropology (Physical Anthropology & Prehistory - Optional Paper 1 & 2):
+
 * **Paleoanthropology & Cranial Morphometrics**:
   * **Depth & 3D Flyaround (`DEPTH` Engine)**: Adds volumetric front-and-back spatial inspection to fossil crania (*Australopithecus afarensis* Lucy, *Homo habilis* KNM-ER 1813, *Homo erectus* Java/Peking Man, *Neanderthal* La Chapelle-aux-Saints, *Homo sapiens* Cro-Magnon).
   * Enables interactive visual comparison of the supraorbital torus (brow ridge), sagittal crest, facial prognathism, and foramen magnum positioning.
@@ -857,6 +996,7 @@ Ladybug's visual processing engines provide exceptional multi-purpose capabiliti
     * Mongoloid tribal groups of the Northeast (Nagas, Mizos, Khasis).
 
 #### 3. B.Sc. Zoology & Cellular Biology:
+
 * **Confocal Laser Scanning & Epifluorescence Microscopy**:
   * **Thermal FLIR & Riso Glow**: Emulates multi-fluorophore immunofluorescence imaging:
     * DAPI fluorophore ($461\text{ nm}$ Blue): Staining condensed nuclear DNA and mitotic metaphase chromosomes.
@@ -869,6 +1009,7 @@ Ladybug's visual processing engines provide exceptional multi-purpose capabiliti
     * Phonocardiogram (PCG) visualization of vertebrate heart sounds ($S_1, S_2, S_3, S_4$).
 
 #### 4. Data Analytics & Quantitative Governance (UPSC GS-3 & Economics):
+
 * **Thermodynamic Socio-Economic Heatmaps**:
   * **Thermal FLIR Remapping**: Replaces static Excel charts with interactive multi-gradient thermodynamic maps:
     * District-level Multidimensional Poverty Index (NITI Aayog MPI).
@@ -878,6 +1019,7 @@ Ladybug's visual processing engines provide exceptional multi-purpose capabiliti
   * **Bayer Halftone Grids (`Golden Halftones`)**: Visualizes population density, rural-to-urban labor migration corridors, and renewable energy grid capacity across India's states.
 
 #### 5. Cyber-Codex & Creative UI/UX Presentation:
+
 * **Ancient Epigraphy & Decipherment Terminal (`ASCII CG0`, `RETRO MATRIX`)**:
   * Renders undeciphered Harappan / Indus Valley script seal glyphs, Ashokan rock edict Brahmi inscriptions, and Kharosthi scrolls into interactive cyber-archaeological matrices that shimmer with optical bloom on cursor hover.
 * **Analog Research Telemetry HUD (`VHS 01`, `Counter VHS`)**:
@@ -890,24 +1032,43 @@ By abstracting Ladybug's visual filters into physical solvers, we transform imag
 
 1. **Atmospheric State Variables & The Ideal Gas Law**:
    - The scalar barometric pressure field $P(x, y)$ and temperature field $T(x, y)$ govern local air density $\rho(x, y)$ through the dry air equation of state:
-     $$\rho(x, y) = \frac{P(x, y)}{R_d \cdot T(x, y)}$$
+
+    $$
+    \rho(x, y) = \frac{P(x, y)}{R_d \cdot T(x, y)}
+    $$
+
      where $R_d = 287.058\text{ J}/(\text{kg}\cdot\text{K})$ is the specific gas constant for dry air.
 
 2. **Pressure Gradient Force (PGF)**:
    - The fundamental driving force accelerating air parcels from high pressure cells toward low pressure sinks:
-     $$\vec{F}_{\text{pgf}} = -\frac{1}{\rho}\nabla P = -\frac{1}{\rho}\left(\frac{\partial P}{\partial x}\hat{i} + \frac{\partial P}{\partial y}\hat{j}\right)$$
+
+    $$
+    \vec{F}_{\text{pgf}} = -\frac{1}{\rho}\nabla P = -\frac{1}{\rho}\left(\frac{\partial P}{\partial x}\hat{i} + \frac{\partial P}{\partial y}\hat{j}\right)
+    $$
 
 3. **Coriolis Acceleration & Geostrophic Balance**:
    - On a rotating sphere with angular velocity $\Omega = 7.2921 \times 10^{-5}\text{ rad/s}$ at latitude $\phi$, the Coriolis parameter is $f = 2\Omega\sin\phi$.
    - In geostrophic equilibrium (above the planetary boundary layer where surface friction is negligible), the horizontal PGF is exactly balanced by the Coriolis force:
-     $$\vec{F}_{\text{pgf}} + \vec{F}_c = 0 \implies -2\Omega\sin\phi \cdot (\hat{k} \times \vec{v}_g) = \frac{1}{\rho}\nabla P$$
+
+    $$
+    \vec{F}_{\text{pgf}} + \vec{F}_c = 0 \implies -2\Omega\sin\phi \cdot (\hat{k} \times \vec{v}_g) = \frac{1}{\rho}\nabla P
+    $$
+
    - Decomposed into Cartesian velocity components:
-     $$u_g = -\frac{1}{f\rho}\frac{\partial P}{\partial y}, \quad v_g = \frac{1}{f\rho}\frac{\partial P}{\partial x}$$
+
+    $$
+    u_g = -\frac{1}{f\rho}\frac{\partial P}{\partial y}, \quad v_g = \frac{1}{f\rho}\frac{\partial P}{\partial x}
+    $$
+
    - **Visual Implication**: Winds blow *parallel* to isobars rather than across them! Cyclonic circulation flows counter-clockwise around Lows in the Northern Hemisphere, while anticyclonic circulation flows clockwise around Highs.
 
 4. **Thermal Wind Relation (Baroclinic Shear)**:
    - The vertical shear of the geostrophic wind is directly proportional to horizontal temperature gradients:
-     $$\frac{\partial \vec{v}_g}{\partial \ln p} = -\frac{R_d}{f}\left(\hat{k} \times \nabla_p T\right)$$
+
+    $$
+    \frac{\partial \vec{v}_g}{\partial \ln p} = -\frac{R_d}{f}\left(\hat{k} \times \nabla_p T\right)
+    $$
+
    - Explains the formation of the Subtropical Westerly Jet Stream (STWJ) over the Indo-Gangetic Plains and Himalayas due to the steep meridional temperature gradient between the equator and Tibetan landmass.
 
 5. **Orographic Lift & Adiabatic Thermodynamic Profiles**:
@@ -1041,6 +1202,7 @@ function renderIsobarLine(ctx, gx, gy, step, pressureVal, interval = 4) {
 ---
 
 ### G. Live Zero-Build Integration in `overrides/home.html`
+
 1. **Interactive Thermodynamic Engine**:
    - Integrated as the 5th mode in the **Convergence Lab** (`switchLabMode('thermo')`).
    - Features real-time switching between 4 visual filters:
@@ -1062,6 +1224,7 @@ function renderIsobarLine(ctx, gx, gy, step, pressureVal, interval = 4) {
 ## 17. Master Session Ledger, Handoff Protocol & Multi-Page Transition Blueprint
 
 ### A. Executive System State & Repository Metadata
+
 - **Live Deployment URL**: [https://rengokusensei.github.io/Code0/](https://rengokusensei.github.io/Code0/)
 - **Live Codex URL**: [https://rengokusensei.github.io/Code0/project-notes/](https://rengokusensei.github.io/Code0/project-notes/)
 - **Target Author Page URL**: [https://rengokusensei.github.io/Code0/about/author/](https://rengokusensei.github.io/Code0/about/author/)
@@ -1171,6 +1334,7 @@ When starting the next conversation, the immediate development sequence is:
 ---
 
 ### E. Multi-Page Roadmap Status
+
 - [x] **Phase 1: Full Redesign of `/about/author/` Page**: Fully completed in Section 18.
 - [ ] **Phase 2: Upgrade `/project-notes/` Standalone Experience**: Scrollspy ToC & embedded live mini-canvas previews.
 - [ ] **Phase 3: 2.5D Monocular Depth Cards**: Ladybug `DEPTH` engine for fossil & stratigraphy cards.
@@ -1185,6 +1349,7 @@ When starting the next conversation, the immediate development sequence is:
 In accordance with Phase 1 of our multi-page transition roadmap, the Author Profile page at `docs/about/author.md` has been reformed and redesigned from the ground up to mirror the high-contrast cyber-glass obsidian aesthetic of `overrides/home.html`.
 
 The upgraded author dossier integrates:
+
 1. **Interactive Himalayan Hypsometric Transect Engine**: Real-time cross-section probe spanning Shivalik foothills ($350\text{m}$) through Dhauladhar, Pir Panjal, Shimla Ridge, and the Great Himalayan Crest ($6,816\text{m}$) into the Spiti cold desert.
 2. **Disciplinary Convergence Matrix & Interactive Coupling Hub**: Seamless 4-tab interactive matrix linking Zoology, Geography, Anthropology, and Data Analytics into direct UPSC civil services problem-solving.
 3. **Dedicated Geolocation & Tectonic Suture Terminal**: Grounded in Aditya's roots in Himachal Pradesh ($31.1048^\circ\text{N}, 77.1734^\circ\text{E}$), explaining orographic monsoon barrier physics, Main Boundary Thrust (MBT) and Main Central Thrust (MCT) plate kinematics, altitudinal ecotones, and Gaddi transhumant customary governance.
@@ -1232,6 +1397,7 @@ The interactive SVG transect at `docs/about/author.md` provides an empirical sou
 ---
 
 ### D. Zero-Build Build Performance & Verification Metrics
+
 - **Local MkDocs Material Build**: `uv run --with mkdocs-material mkdocs build` $\to$ **0.49 seconds**.
 - **Console Errors**: 0 errors, 0 warnings.
 - **Theme Support**: Full automated dark-mode (`slate`) and light-mode (`default`) contrast overrides for all cyber-glass cards.
@@ -1278,18 +1444,20 @@ Following direct user instructions to transform the entire Author Dossier into a
 ---
 
 ### F. Verification & Performance Metrics
+
 - **Vendored Three.js r128**: Added globally to `mkdocs.yml` (`extra_javascript`) for instant offline execution.
 - **Local MkDocs Material Build**: `uv run --with mkdocs-material mkdocs build` $\to$ **0.46 seconds**.
 - **Zero Console Errors**: 100% clean compilation.
 
 ---
 
-## 18. Author Page Studio Overhaul: Iris-Benchmark 3D Mascot Companion & Authentic Dossier
+## 19. Author Page Studio Overhaul: Iris-Benchmark 3D Mascot Companion & Authentic Dossier
 
 ### A. Architectural Motivation & Paradigm Shift
 In response to architectural review, the Author page (`docs/about/author.md`) underwent a complete purge of synthetic gimmicks (such as artificial holographic scanners, military radar beacons, and exaggerated topographic terrain spaces). The page has been reimagined as an authentic, high-fidelity personal laboratory and systems dossier centered exclusively on Aditya’s real-world identity, intellectual trajectory, and authentic interests.
 
 ### B. Core Dossier Components
+
 1. **Aditya's Authentic Identity & Origin**:
    - Mountain base: Himachal Pradesh, India (`31.1°N, 77.1°E`), serving as an environment of quiet focus, clean air, and high-altitude road running.
    - Mission: Rejecting rote memorization to pioneer interactive 3D simulations and living exploratory codices (*Code0*).
@@ -1319,6 +1487,7 @@ In response to architectural review, the Author page (`docs/about/author.md`) un
 
 ### C. Iris 3D Companion Mascot Engineering
 Inspired by state-of-the-art interactive companion benchmarks (Iris AI hero):
+
 - **WebGL Engine**: Built on Three.js r185 with ES module import architecture (`three`, `three/addons/loaders/GLTFLoader.js`, `three/addons/postprocessing/EffectComposer.js`, `UnrealBloomPass.js`).
 - **Asset Hierarchy & Fallback**:
   - Remote CORS-enabled GLB assets: `HEAD_GLB` and `ARM_GLB`.
@@ -1333,12 +1502,13 @@ Inspired by state-of-the-art interactive companion benchmarks (Iris AI hero):
 
 ---
 
-## 19. Page 01 Architectural Deployment: The Cosmic Dawn — The Empirical Universe
+## 20. Page 01 Architectural Deployment: The Cosmic Dawn — The Empirical Universe
 
 ### A. Architectural Context & Purpose
-With Section 18 completing the Author Page transformation, **Page 01: The Cosmic Dawn — The Empirical Universe** (`docs/cosmic-dawn.md`) deploys the foundational opening chapter of Aditya's Living UPSC & Scientific Codex. Spanning cosmic genesis to the ignition of our living Sun, it synthesizes empirical observational astronomy, theoretical particle physics, stellar nucleosynthesis, and helioseismology into an explorable web platform.
+With Section 19 completing the Author Page transformation, **Page 01: The Cosmic Dawn — The Empirical Universe** (`docs/cosmic-dawn.md`) deploys the foundational opening chapter of Aditya's Living UPSC & Scientific Codex. Spanning cosmic genesis to the ignition of our living Sun, it synthesizes empirical observational astronomy, theoretical particle physics, stellar nucleosynthesis, and helioseismology into an explorable web platform.
 
 ### B. The 6-Act Master Scientific Monograph
+
 1. **Act I: The Looking Glass of Time**:
    - Electromagnetic wave physics: $c = \lambda \cdot f$ and $E = h \cdot f$.
    - Cosmological Redshift: $1 + z = \frac{\lambda_{\text{obs}}}{\lambda_{\text{emit}}} = \frac{a(t_0)}{a(t)}$.
@@ -1376,6 +1546,7 @@ With Section 18 completing the Author Page transformation, **Page 01: The Cosmic
 ---
 
 ### C. The 3 Interactive Simulation Engines (`docs/javascripts/cosmic-sims.js`)
+
 1. **Engine 1: 3D Sun Anatomy & Helioseismic p-Mode Cutaway (`#sun-anatomy-canvas`)**:
    - Built on Three.js r185 with a native $90^\circ$ quadrant cutaway showing the Thermonuclear Core ($r < 0.25\,R_\odot$), Radiative Zone, Tachocline shear ring, Convection Zone, Photosphere with sunspots, and Coronal Loops.
    - Helioseismic 5-Min $p$-mode toggle: animates acoustic wave ripple pulses through the interior.
@@ -1392,6 +1563,7 @@ With Section 18 completing the Author Page transformation, **Page 01: The Cosmic
 ---
 
 ### D. System Integration & Verification
+
 - **MkDocs Material Compilation**: Built cleanly via `uv run --with mkdocs-material mkdocs build` $\to$ **0.88s**.
 - **MathJax Integration**: Added to `overrides/main.html` for clean LaTeX rendering across all browsers.
 - **Top Navigation Updated**: Added `Cosmic Dawn (Page 01)` to `mkdocs.yml` and the floating cyber-glass capsule navbar in `overrides/home.html`.

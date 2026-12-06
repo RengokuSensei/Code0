@@ -1,7 +1,7 @@
 /**
  * ADVANCED ANALYSIS — Interactive Creative FX
- * Inspired by react-bits (ClickSpark, Magnet, DecryptedText) & modern creative web design.
- * Zero-dependency, vanilla JS, lightweight, responsive.
+ * ClickSpark bursts, subtle Magnet attraction, and safe hover-only DecryptedText.
+ * Never alters original text at rest and never stalls in scrambled glyphs.
  */
 
 (function() {
@@ -11,6 +11,10 @@
   // 1. CLICK SPARK — Radial particle spark bursts on click
   // =========================================================================
   function initClickSpark() {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    if (window.__aaClickSparkInit) return;
+    window.__aaClickSparkInit = true;
+
     let canvas = document.getElementById('click-spark-canvas');
     if (!canvas) {
       canvas = document.createElement('canvas');
@@ -31,25 +35,25 @@
     resize();
     window.addEventListener('resize', resize);
 
-    const colors = ['#02d2e3', '#5df0a8', '#ffffff', '#8c68ff', '#ff6b8b'];
+    const colors = ['#02d2e3', '#5df0a8', '#f3f5f7', '#67e8f9', '#f0c45c'];
 
     class Spark {
       constructor(x, y) {
         this.x = x * dpr;
         this.y = y * dpr;
         this.angle = Math.random() * Math.PI * 2;
-        this.speed = (Math.random() * 3.5 + 2.0) * dpr;
-        this.radius = Math.random() * 2.2 + 1.2;
-        this.length = (Math.random() * 12 + 6) * dpr;
+        this.speed = (Math.random() * 3.2 + 1.8) * dpr;
+        this.radius = Math.random() * 2.0 + 1.1;
+        this.length = (Math.random() * 11 + 5) * dpr;
         this.color = colors[Math.floor(Math.random() * colors.length)];
         this.alpha = 1.0;
-        this.decay = Math.random() * 0.035 + 0.025;
+        this.decay = Math.random() * 0.04 + 0.03;
       }
 
       update() {
         this.x += Math.cos(this.angle) * this.speed;
         this.y += Math.sin(this.angle) * this.speed;
-        this.speed *= 0.94;
+        this.speed *= 0.93;
         this.alpha -= this.decay;
         return this.alpha > 0;
       }
@@ -88,14 +92,10 @@
     }
 
     window.addEventListener('pointerdown', (e) => {
-      // Don't spark on range inputs or scrollbars
       if (e.target && e.target.tagName === 'INPUT' && e.target.type === 'range') return;
-      
-      const count = 9;
-      for (let i = 0; i < count; i++) {
+      for (let i = 0; i < 8; i++) {
         sparks.push(new Spark(e.clientX, e.clientY));
       }
-
       if (!isRunning) {
         isRunning = true;
         requestAnimationFrame(animate);
@@ -104,18 +104,19 @@
   }
 
   // =========================================================================
-  // 2. MAGNET BUTTONS — Fluid cursor magnetic attraction
+  // 2. MAGNET BUTTONS — Subtle cursor attraction on primary CTAs & dock items
   // =========================================================================
   function initMagnetButtons() {
-    // Only enable on devices that have a precise hover pointer (mouse / trackpad)
     if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
-    const selector = '.btn, .nav-cta, .social-link, .magnet-btn, .stage-toggle-btn, .tool-card';
+    const selector = '.magnet-btn, .social-dock-item, .ohg-btn-primary';
     const elements = document.querySelectorAll(selector);
 
     elements.forEach(el => {
-      let isHovered = false;
-      const strength = el.classList.contains('tool-card') ? 0.08 : 0.28;
+      if (el.dataset.magnetInit === 'true') return;
+      el.dataset.magnetInit = 'true';
+      const strength = 0.18;
 
       el.addEventListener('mousemove', (e) => {
         const rect = el.getBoundingClientRect();
@@ -126,81 +127,73 @@
 
         el.style.transform = `translate3d(${dx}px, ${dy}px, 0)`;
         el.style.transition = 'transform 0.12s cubic-bezier(0.2, 0, 0.3, 1)';
-        isHovered = true;
       });
 
       el.addEventListener('mouseleave', () => {
-        isHovered = false;
         el.style.transform = 'translate3d(0, 0, 0)';
-        el.style.transition = 'transform 0.45s cubic-bezier(0.25, 1, 0.5, 1)';
+        el.style.transition = 'transform 0.4s cubic-bezier(0.25, 1, 0.5, 1)';
       });
     });
   }
 
   // =========================================================================
-  // 3. DECRYPTED TEXT — Cyber / scientific glyph decoding reveal
+  // 3. DECRYPTED TEXT — Deterministic hover reveal (never locks gibberish!)
   // =========================================================================
   function initDecryptedText() {
-    const selector = '[data-decrypt], .decrypt-text, .section-eyebrow';
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const selector = '[data-decrypt], .decrypt-text';
     const elements = document.querySelectorAll(selector);
-    const glyphs = '01αβγδεθλπΣΩ✦∆∇∯≈≠≡ABCDEFGHJKLMNPQRSTUVWXYZ';
+    const glyphs = '01αβγδεθλπΣΩ✦∆∇≈≡ABCDEFGHJKLMNPQRSTUVWXYZ';
+    const activeRafs = new WeakMap();
 
-    function decryptElement(el) {
-      if (el._isDecrypting) return;
-      el._isDecrypting = true;
-
-      const original = el.dataset.originalText || el.textContent.trim();
-      el.dataset.originalText = original;
-
-      let iteration = 0;
-      const totalSteps = original.length;
-      const duration = Math.min(850, Math.max(450, totalSteps * 24));
-      const stepTime = duration / (totalSteps * 1.8);
-
-      const interval = setInterval(() => {
-        const revealed = original
-          .split('')
-          .map((char, index) => {
-            if (char === ' ' || char === '•' || char === '·' || char === '✦') return char;
-            if (index < iteration) {
-              return original[index];
-            }
-            return glyphs[Math.floor(Math.random() * glyphs.length)];
-          })
-          .join('');
-
-        el.textContent = revealed;
-
-        iteration += 0.8;
-        if (iteration >= totalSteps) {
-          clearInterval(interval);
-          el.textContent = original;
-          el._isDecrypting = false;
-        }
-      }, stepTime);
-    }
-
-    if (window.IntersectionObserver) {
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            decryptElement(entry.target);
-          }
-        });
-      }, { threshold: 0.15 });
-
-      elements.forEach(el => observer.observe(el));
-    }
-
-    // Also trigger on hover for high-touch feedback
     elements.forEach(el => {
-      el.addEventListener('mouseenter', () => decryptElement(el));
+      // Snapshot true readable text immediately before anything mutates it
+      if (!el.dataset.originalText) {
+        el.dataset.originalText = el.textContent.trim();
+      }
+      if (el.dataset.decryptBound === 'true') return;
+      el.dataset.decryptBound = 'true';
+
+      function playDecode() {
+        const original = el.dataset.originalText;
+        if (!original) return;
+
+        const prevId = activeRafs.get(el);
+        if (prevId) cancelAnimationFrame(prevId);
+
+        const start = performance.now();
+        const duration = Math.min(420, Math.max(220, original.length * 14));
+
+        function frame(now) {
+          const progress = Math.min(1, (now - start) / duration);
+          const lockedCount = Math.floor(progress * original.length);
+
+          if (progress >= 1) {
+            el.textContent = original;
+            activeRafs.delete(el);
+            return;
+          }
+
+          let out = '';
+          for (let i = 0; i < original.length; i++) {
+            const ch = original[i];
+            if (i < lockedCount || ch === ' ' || ch === '•' || ch === '·' || ch === '✦') {
+              out += ch;
+            } else {
+              out += glyphs[Math.floor(Math.random() * glyphs.length)];
+            }
+          }
+          el.textContent = out;
+          activeRafs.set(el, requestAnimationFrame(frame));
+        }
+
+        activeRafs.set(el, requestAnimationFrame(frame));
+      }
+
+      el.addEventListener('mouseenter', playDecode);
     });
   }
 
-  // =========================================================================
-  // 4. LIFECYCLE INITIALIZER
-  // =========================================================================
   function init() {
     initClickSpark();
     initMagnetButtons();
@@ -211,12 +204,5 @@
     document.addEventListener('DOMContentLoaded', init);
   } else {
     init();
-  }
-
-  // Re-run on dynamic MkDocs instant navigation
-  if (typeof document$ !== 'undefined') {
-    document$.subscribe(() => {
-      setTimeout(init, 50);
-    });
   }
 })();

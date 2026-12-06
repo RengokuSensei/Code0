@@ -40,8 +40,10 @@ export function initSunAnatomy3D() {
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
   renderer.toneMappingExposure = 1.1;
 
-  // Master Sun Group
+  // Master Sun Group (orient concentric cutaway opening toward viewer)
   const sunGroup = new THREE.Group();
+  sunGroup.rotation.y = Math.PI * 0.76;
+  sunGroup.rotation.x = 0.20;
   scene.add(sunGroup);
 
   // Layer State
@@ -49,7 +51,7 @@ export function initSunAnatomy3D() {
   let pModeActive = true;
 
   // 1. Core Sphere (p-p Thermonuclear Engine, r < 0.25 R_sun)
-  const coreGeo = new THREE.SphereGeometry(0.35, 32, 24, 0, Math.PI * 1.5);
+  const coreGeo = new THREE.SphereGeometry(0.35, 32, 24);
   const coreMat = new THREE.MeshBasicMaterial({
     color: 0xffffff,
     wireframe: false
@@ -63,13 +65,14 @@ export function initSunAnatomy3D() {
     color: 0xffaa00,
     transparent: true,
     opacity: 0.65,
+    depthWrite: false,
     blending: THREE.AdditiveBlending
   });
   const coreGlow = new THREE.Mesh(coreGlowGeo, coreGlowMat);
   sunGroup.add(coreGlow);
 
   // 2. Radiative Zone (0.25 <= r <= 0.70 R_sun)
-  const radGeo = new THREE.SphereGeometry(0.75, 36, 28, 0, Math.PI * 1.5);
+  const radGeo = new THREE.SphereGeometry(0.75, 36, 28, 0, Math.PI * 1.62);
   const radMat = new THREE.MeshStandardMaterial({
     color: 0xff6b00,
     roughness: 0.4,
@@ -94,7 +97,7 @@ export function initSunAnatomy3D() {
   sunGroup.add(tachoMesh);
 
   // 4. Convective Zone (0.70 <= r <= 1.00 R_sun)
-  const convGeo = new THREE.SphereGeometry(1.15, 48, 36, 0, Math.PI * 1.5);
+  const convGeo = new THREE.SphereGeometry(1.12, 48, 36, 0, Math.PI * 1.48);
   const convMat = new THREE.MeshStandardMaterial({
     color: 0xffaa00,
     roughness: 0.5,
@@ -105,8 +108,8 @@ export function initSunAnatomy3D() {
   const convMesh = new THREE.Mesh(convGeo, convMat);
   sunGroup.add(convMesh);
 
-  // 5. Photosphere (Visible surface, r = 1.0 R_sun)
-  const photoGeo = new THREE.SphereGeometry(1.16, 48, 36, Math.PI * 1.5, Math.PI * 0.5);
+  // 5. Photosphere (Visible surface, r = 1.0 R_sun, shares cutaway opening)
+  const photoGeo = new THREE.SphereGeometry(1.16, 48, 36, 0, Math.PI * 1.48);
   const photoMat = new THREE.MeshStandardMaterial({
     color: 0xffe066,
     roughness: 0.2,
@@ -335,19 +338,18 @@ export function initSunAnatomy3D() {
     if (btn) btn.classList.toggle('pulse-active', pModeActive);
   };
 
-  // Visibility Sleep
-  let isVisible = true;
-  const io = new IntersectionObserver(([entry]) => {
-    isVisible = entry.isIntersecting;
-  }, { threshold: 0.1 });
-  io.observe(canvas);
+  // Resize Handling
+  function onResize() {
+    W = container.clientWidth || 600;
+    H = container.clientHeight || 520;
+    camera.aspect = W / H;
+    camera.updateProjectionMatrix();
+    renderer.setSize(W, H, false);
+  }
 
   // Animation Loop
-  let clock = new THREE.Clock();
-  function animate() {
-    requestAnimationFrame(animate);
-    if (!isVisible) return;
-
+  const clock = new THREE.Clock();
+  function renderSunFrame() {
     const t = clock.getElapsedTime();
 
     // Natural differential solar rotation
@@ -364,7 +366,7 @@ export function initSunAnatomy3D() {
 
     // Helioseismic 5-Min p-mode Acoustic Wave Propagation
     if (pModeActive) {
-      pRings.forEach((r, idx) => {
+      pRings.forEach((r) => {
         const waveScale = 1.0 + Math.sin(t * 2.5 + r.phase) * 0.06;
         r.mesh.scale.set(waveScale, waveScale, 1);
         r.mesh.material.opacity = 0.2 + (Math.sin(t * 2.5 + r.phase) + 1) * 0.2;
@@ -373,17 +375,31 @@ export function initSunAnatomy3D() {
 
     renderer.render(scene, camera);
   }
+
+  let isVisible = true;
+  const io = new IntersectionObserver(([entry]) => {
+    isVisible = entry.isIntersecting;
+    if (isVisible) {
+      onResize();
+      renderSunFrame();
+    }
+  }, { threshold: 0, rootMargin: '120px' });
+  io.observe(container);
+
+  function animate() {
+    requestAnimationFrame(animate);
+    if (!isVisible) return;
+    renderSunFrame();
+  }
+
+  onResize();
+  renderSunFrame();
   requestAnimationFrame(animate);
 
-  // Resize Handling
-  function onResize() {
-    W = container.clientWidth || 600;
-    H = container.clientHeight || 520;
-    camera.aspect = W / H;
-    camera.updateProjectionMatrix();
-    renderer.setSize(W, H);
-  }
-  const ro = new ResizeObserver(onResize);
+  const ro = new ResizeObserver(() => {
+    onResize();
+    renderSunFrame();
+  });
   ro.observe(container);
 }
 
@@ -445,15 +461,8 @@ export function initRedshiftSimulator() {
 
   let time = 0;
   let isVisible = true;
-  const io = new IntersectionObserver(([entry]) => {
-    isVisible = entry.isIntersecting;
-  }, { threshold: 0.1 });
-  io.observe(canvas);
 
-  function draw() {
-    requestAnimationFrame(draw);
-    if (!isVisible) return;
-
+  function renderFrame() {
     time += 0.04;
     currentZ += (targetZ - currentZ) * 0.1;
     updateReadouts(currentZ);
@@ -546,12 +555,29 @@ export function initRedshiftSimulator() {
     }
   }
 
-  requestAnimationFrame(draw);
-
-  window.addEventListener('resize', () => {
+  function resizeRedshift() {
     W = canvas.width = container.clientWidth || 600;
     H = canvas.height = container.clientHeight || 360;
-  });
+    renderFrame();
+  }
+
+  const io = new IntersectionObserver(([entry]) => {
+    isVisible = entry.isIntersecting;
+    if (isVisible) resizeRedshift();
+  }, { threshold: 0, rootMargin: '120px' });
+  io.observe(container);
+
+  function animate() {
+    requestAnimationFrame(animate);
+    if (!isVisible) return;
+    renderFrame();
+  }
+
+  resizeRedshift();
+  requestAnimationFrame(animate);
+
+  const ro = new ResizeObserver(resizeRedshift);
+  ro.observe(container);
 }
 
 // =============================================================================
@@ -608,14 +634,8 @@ export function initMagnetosphereSimulator() {
   }
 
   let isVisible = true;
-  const io = new IntersectionObserver(([entry]) => {
-    isVisible = entry.isIntersecting;
-  }, { threshold: 0.1 });
-  io.observe(canvas);
 
-  function draw() {
-    requestAnimationFrame(draw);
-    if (!isVisible) return;
+  function renderFrame() {
 
     ctx.fillStyle = '#050711';
     ctx.fillRect(0, 0, W, H);
@@ -763,12 +783,29 @@ export function initMagnetosphereSimulator() {
     ctx.fillText(`Day-Side Standoff: ${geodynamoActive ? (stormMode ? '4.8 R_Earth (Compressed)' : '10.2 R_Earth') : '0.0 R_Earth (Stripped)'}`, 26, 68);
   }
 
-  requestAnimationFrame(draw);
-
-  window.addEventListener('resize', () => {
+  function resizeMagnetosphere() {
     W = canvas.width = container.clientWidth || 600;
     H = canvas.height = container.clientHeight || 420;
-  });
+    renderFrame();
+  }
+
+  const io = new IntersectionObserver(([entry]) => {
+    isVisible = entry.isIntersecting;
+    if (isVisible) resizeMagnetosphere();
+  }, { threshold: 0, rootMargin: '120px' });
+  io.observe(container);
+
+  function animate() {
+    requestAnimationFrame(animate);
+    if (!isVisible) return;
+    renderFrame();
+  }
+
+  resizeMagnetosphere();
+  requestAnimationFrame(animate);
+
+  const ro = new ResizeObserver(resizeMagnetosphere);
+  ro.observe(container);
 }
 
 // =============================================================================
@@ -3442,9 +3479,9 @@ export function initStellarGenesisStage() {
     const ctx = c.getContext('2d');
     const grad = ctx.createRadialGradient(32, 32, 0, 32, 32, 32);
     grad.addColorStop(0, 'rgba(255,255,255,1)');
-    grad.addColorStop(0.3, 'rgba(255,200,100,0.8)');
-    grad.addColorStop(0.7, 'rgba(255,100,20,0.25)');
-    grad.addColorStop(1, 'rgba(0,0,0,0)');
+    grad.addColorStop(0.28, 'rgba(255,220,145,0.75)');
+    grad.addColorStop(0.65, 'rgba(255,130,50,0.22)');
+    grad.addColorStop(1, 'rgba(255,90,10,0)');
     ctx.fillStyle = grad;
     ctx.fillRect(0, 0, 64, 64);
     return new THREE.CanvasTexture(c);
@@ -3470,11 +3507,13 @@ export function initStellarGenesisStage() {
   }
   p0Geo.setAttribute('position', new THREE.BufferAttribute(p0Pos, 3));
   const p0Mat = new THREE.PointsMaterial({
-    size: 2.2,
-    color: 0x94a3b8,
+    size: 0.72,
+    sizeAttenuation: true,
+    color: 0xcbd5e1,
     map: softTex,
     transparent: true,
-    opacity: 0.75,
+    opacity: 0.72,
+    depthWrite: false,
     blending: THREE.AdditiveBlending
   });
   const bokCloud = new THREE.Points(p0Geo, p0Mat);
@@ -3496,11 +3535,13 @@ export function initStellarGenesisStage() {
   }
   p1DiskGeo.setAttribute('position', new THREE.BufferAttribute(p1DiskPos, 3));
   const p1DiskMat = new THREE.PointsMaterial({
-    size: 2.0,
+    size: 0.68,
+    sizeAttenuation: true,
     color: 0xffaa00,
     map: softTex,
     transparent: true,
     opacity: 0.85,
+    depthWrite: false,
     blending: THREE.AdditiveBlending
   });
   const protoDisk = new THREE.Points(p1DiskGeo, p1DiskMat);
@@ -3520,11 +3561,13 @@ export function initStellarGenesisStage() {
   }
   jetGeo.setAttribute('position', new THREE.BufferAttribute(jetPos, 3));
   const jetMat = new THREE.PointsMaterial({
-    size: 2.2,
+    size: 0.78,
+    sizeAttenuation: true,
     color: 0x02d2e3,
     map: softTex,
     transparent: true,
     opacity: 0.9,
+    depthWrite: false,
     blending: THREE.AdditiveBlending
   });
   const bipolarJets = new THREE.Points(jetGeo, jetMat);
@@ -3549,11 +3592,13 @@ export function initStellarGenesisStage() {
   }
   p2Geo.setAttribute('position', new THREE.BufferAttribute(p2Pos, 3));
   const p2Mat = new THREE.PointsMaterial({
-    size: 2.4,
+    size: 0.85,
+    sizeAttenuation: true,
     color: 0xff6b00,
     map: softTex,
     transparent: true,
     opacity: 0.85,
+    depthWrite: false,
     blending: THREE.AdditiveBlending
   });
   const blastWave = new THREE.Points(p2Geo, p2Mat);
@@ -3587,6 +3632,7 @@ export function initStellarGenesisStage() {
       color: 0x5df0a8,
       transparent: true,
       opacity: 0.75,
+      depthWrite: false,
       blending: THREE.AdditiveBlending
     });
     const lMesh = new THREE.Mesh(loopG, loopM);
@@ -3705,18 +3751,16 @@ export function initStellarGenesisStage() {
     }
   });
 
-  let isVisible = true;
-  const io = new IntersectionObserver(([entry]) => {
-    isVisible = entry.isIntersecting;
-  }, { threshold: 0.1 });
-  io.observe(root);
+  function onStageResize() {
+    W = container.clientWidth || 800;
+    H = container.clientHeight || 520;
+    forgeGroup.position.x = W > 760 ? 1.85 : 0;
+    camera.aspect = W / H;
+    camera.updateProjectionMatrix();
+    renderer.setSize(W, H, false);
+  }
 
-  let stageAnimId = null;
-
-  function renderStage(now) {
-    stageAnimId = requestAnimationFrame(renderStage);
-    if (!isVisible) return;
-
+  function drawStageFrame(now) {
     currentRotX += (targetRotX - currentRotX) * 0.08;
     currentRotY += (targetRotY - currentRotY) * 0.08;
 
@@ -3747,16 +3791,34 @@ export function initStellarGenesisStage() {
     renderer.render(scene, camera);
   }
 
+  let isVisible = true;
+  const io = new IntersectionObserver(([entry]) => {
+    isVisible = entry.isIntersecting;
+    if (isVisible) {
+      onStageResize();
+      drawStageFrame(performance.now());
+    }
+  }, { threshold: 0, rootMargin: '120px' });
+  io.observe(root);
+
+  let stageAnimId = null;
+
+  function renderStage(now) {
+    stageAnimId = requestAnimationFrame(renderStage);
+    if (!isVisible) return;
+    drawStageFrame(now);
+  }
+
+  onStageResize();
   setPhase(0);
+  drawStageFrame(performance.now());
   stageAnimId = requestAnimationFrame(renderStage);
 
-  window.addEventListener('resize', () => {
-    W = container.clientWidth || 800;
-    H = container.clientHeight || 520;
-    camera.aspect = W / H;
-    camera.updateProjectionMatrix();
-    renderer.setSize(W, H);
+  const ro = new ResizeObserver(() => {
+    onStageResize();
+    drawStageFrame(performance.now());
   });
+  ro.observe(container);
 }
 
 // Fallback no-op to protect any legacy calls

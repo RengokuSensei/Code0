@@ -1,20 +1,20 @@
 {% extends "base.html" %}
 
-<!-- 
+<!--
   =============================================================
-  ADVANCED ANALYSIS - Custom HTML Overrides Template
+  ADVANCED ANALYSIS - Unified Base HTML Overrides Template
   =============================================================
 -->
 
 {% block extrahead %}
-  <!-- Author & site meta -->
   <meta name="author" content="Aditya">
   <meta name="site-url" content="{{ config.site_url }}">
+  <meta name="referrer" content="no-referrer">
 
-  <!-- Fonts: Oswald & Space Grotesk (GetLayers Standard) -->
+  <!-- Fonts: Inter, Space Grotesk, JetBrains Mono, Playfair Display, Oswald -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Oswald:wght@500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet">
 
   <!-- ES Module Import Map for Three.js and Lenis -->
   <script type="importmap">
@@ -29,8 +29,8 @@
 
   <!-- KaTeX for High-Performance Mathematical Formulas -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
-  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="if(window.renderMathEverywhere) window.renderMathEverywhere();"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="if(window.renderMathEverywhere) window.renderMathEverywhere();"></script>
   <script>
     function renderMathEverywhere() {
       if (typeof renderMathInElement === 'function') {
@@ -44,16 +44,11 @@
           ignoredClasses: ["mermaid", "no-katex"],
           throwOnError: false
         });
-      } else {
-        setTimeout(renderMathEverywhere, 150);
       }
     }
+    window.renderMathEverywhere = renderMathEverywhere;
     document.addEventListener("DOMContentLoaded", renderMathEverywhere);
     window.addEventListener("load", renderMathEverywhere);
-    if (typeof document$ !== 'undefined') {
-      document$.subscribe(renderMathEverywhere);
-    }
-    window.renderMathEverywhere = renderMathEverywhere;
   </script>
 
   {{ super() }}
@@ -63,12 +58,81 @@
   {{ super() }}
   <script type="module" src="{{ base_url }}/javascripts/getlayers-init.js"></script>
   <script>
-    if (typeof document$ !== 'undefined') {
-      document$.subscribe(function() {
-        if (typeof window.renderMathEverywhere === 'function') {
-          window.renderMathEverywhere();
+    // Search shortcut (Ctrl+K) + Origin HeartGold Grid Menu Overlay controller
+    (function() {
+      document.addEventListener("keydown", function(e) {
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
+          var toggle = document.getElementById("__search");
+          if (toggle) {
+            e.preventDefault();
+            toggle.checked = !toggle.checked;
+            if (toggle.checked) {
+              var input = document.querySelector(".md-search__input");
+              if (input) setTimeout(function() { input.focus(); }, 60);
+            }
+          }
         }
       });
-    }
+
+      function syncThemeButtons() {
+        var current = document.body.getAttribute("data-md-color-scheme") || "slate";
+        document.querySelectorAll(".ohg-theme-choice").forEach(function(btn) {
+          btn.classList.toggle("is-active", btn.getAttribute("data-ohg-scheme") === current);
+        });
+      }
+
+      function initOhgMenu() {
+        var btn = document.getElementById("ohg-menu-toggle");
+        var backdrop = document.getElementById("ohg-menu-backdrop");
+        var closeBtn = document.getElementById("ohg-menu-close");
+        if (!btn || !backdrop) return;
+
+        function setOpen(open) {
+          backdrop.hidden = !open;
+          btn.setAttribute("aria-expanded", open ? "true" : "false");
+          document.body.classList.toggle("ohg-menu-open", open);
+          if (open) syncThemeButtons();
+        }
+
+        btn.addEventListener("click", function() {
+          setOpen(backdrop.hidden);
+        });
+        if (closeBtn) {
+          closeBtn.addEventListener("click", function() { setOpen(false); });
+        }
+        backdrop.addEventListener("click", function(e) {
+          if (e.target === backdrop) setOpen(false);
+        });
+        backdrop.querySelectorAll("a").forEach(function(link) {
+          link.addEventListener("click", function() { setOpen(false); });
+        });
+        document.addEventListener("keydown", function(e) {
+          if (e.key === "Escape" && !backdrop.hidden) setOpen(false);
+        });
+
+        document.querySelectorAll(".ohg-theme-choice").forEach(function(choice) {
+          choice.addEventListener("click", function() {
+            var targetScheme = choice.getAttribute("data-ohg-scheme");
+            var inputs = document.querySelectorAll('form[data-md-component="palette"] input[data-md-color-scheme]');
+            inputs.forEach(function(inp) {
+              if (inp.getAttribute("data-md-color-scheme") === targetScheme) {
+                inp.click();
+              }
+            });
+            setTimeout(syncThemeButtons, 40);
+          });
+        });
+
+        var observer = new MutationObserver(syncThemeButtons);
+        observer.observe(document.body, { attributes: true, attributeFilter: ["data-md-color-scheme"] });
+        syncThemeButtons();
+      }
+
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", initOhgMenu);
+      } else {
+        initOhgMenu();
+      }
+    })();
   </script>
 {% endblock %}

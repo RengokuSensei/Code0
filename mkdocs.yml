@@ -1,67 +1,57 @@
 site_name: ADVANCED ANALYSIS
-site_description: Deep technical insights, research, reading summaries, and data-driven analysis by Aditya.
-site_author: aditya
+site_description: Personal research terminal and living UPSC Civil Services explorable atlas by Aditya. From cosmic genesis to modern governance, rendered through real-time 3D, physics, and interactive data.
+site_author: Aditya
 site_url: https://rengokusensei.github.io/Code0/
 
-# GitHub Repository Links
-repo_name: RengokuSensei/Code0
-repo_url: https://github.com/RengokuSensei/Code0
-
 # Copyright & Licensing in Footer
-copyright: Copyright &copy; 2026 Aditya &mdash; ADVANCED ANALYSIS
+copyright: Copyright &copy; 2026 Aditya &mdash; ADVANCED ANALYSIS (Code0)
 
 theme:
   name: material
   custom_dir: overrides
   language: en
-  
+
   # Icons & Logo
   icon:
-    logo: material/chart-line
+    logo: material/layers-triple
     repo: fontawesome/brands/github
-  
-  # Modern color scheme with auto/manual dark mode toggle
+
+  # Calm Slate-Navy Dark Default + Editorial Paper Light Mode
   palette:
-    # Dark Mode (default)
     - scheme: slate
       primary: custom
-      accent: purple
+      accent: custom
       toggle:
-        icon: material/brightness-4
+        icon: material/weather-sunny
         name: Switch to light mode
 
-    # Light Mode
     - scheme: default
       primary: custom
-      accent: deep purple
+      accent: custom
       toggle:
-        icon: material/brightness-7
+        icon: material/weather-night
         name: Switch to dark mode
 
-  # Modern Material Typography
+  # Typography
   font:
     text: Inter
     code: JetBrains Mono
 
-  # Material Theme UX Features
+  # Organized Multi-Page Shell (Origin HeartGold Pattern)
   features:
-    - navigation.instant
-    - navigation.instant.progress
     - navigation.tracking
-    - navigation.tabs
-    - navigation.tabs.sticky
     - navigation.sections
     - navigation.expand
     - navigation.path
     - navigation.indexes
     - navigation.top
+    - navigation.footer
     - search.suggest
     - search.highlight
     - search.share
     - content.code.copy
     - content.code.annotate
     - content.tooltips
-    - header.autohide
 
 # Extra Assets (Custom CSS & JS)
 extra_css:
@@ -77,7 +67,6 @@ extra_javascript:
   - javascripts/interactive-fx.js
   - javascripts/hover-preview.js
   - javascripts/dotted-globe.js
-
 
 # Social Links in Footer
 extra:
@@ -135,11 +124,10 @@ markdown_extensions:
       custom_checkbox: true
   - pymdownx.tilde
 
-# Navigation Structure — Minimalist
+# Structured Encyclopedia Navigation (Accessible via ≡ Menu & Prev/Next Footer)
 nav:
-  - Home: index.md
-  - Cosmic Dawn (Page 01): cosmic-dawn.md
-  - Voice & Neural Studio: voice-studio.md
-  - About Aditya: about/author.md
-  - Project Codex & Notes: project-notes.md
-
+  - Encyclopedia:
+      - Knowledge Atlas: index.md
+      - About Aditya: about/author.md
+      - "01. The Cosmic Dawn": cosmic-dawn.md
+      - Architecture & Codex Notes: project-notes.md

@@ -17,12 +17,12 @@ description: "From the Big Bang and Recombination to the Stellar Lifecycle, the 
     When you look into the night sky, you are looking backward in time. From the primordial quantum singularity and cosmic inflation to the first liberation of light, the nucleosynthetic forge of dying supergiants, and the ignition of our living Sun—explore the empirical evidence that decodes how our universe was forged.
   </p>
 
-  <div class="author-telemetry-tags">
-    <span class="telemetry-chip highlight-mint">🔭 Observational Boundary: 380,000 Years (z ≈ 1100)</span>
-    <span class="telemetry-chip highlight-cyan">🛰️ JWST Deep Frontier: 290 Million Years (z = 14.32)</span>
-    <span class="telemetry-chip highlight-amber">⚛️ Hoyle Resonance: 7.65 MeV</span>
-    <span class="telemetry-chip highlight-violet">☀️ Solar Ignition: 4.6 Billion Years Ago</span>
-    <span class="telemetry-chip">🛡️ Earth Geodynamo Active</span>
+  <div class="cosmic-telemetry-row">
+    <span class="ohg-pill">z ≈ 1100 • CMB Horizon (380k yr)</span>
+    <span class="ohg-pill">z = 14.32 • JWST Frontier (290 Myr)</span>
+    <span class="ohg-pill">7.65 MeV • Hoyle ¹²C Resonance</span>
+    <span class="ohg-pill">4.6 Gya • Solar Ignition</span>
+    <span class="ohg-pill">8.0×10²² A·m² • Geodynamo Shield</span>
   </div>
 </div>
 
@@ -141,50 +141,40 @@ description: "From the Big Bang and Recombination to the Stellar Lifecycle, the 
   <button type="button" class="cinema-jump-btn" onclick="window.seekCosmicAct(1)">▶ Play Act I</button>
 </div>
 
-When you gaze into the night sky, you are never witnessing the cosmos as it currently exists. Because light propagates at a finite speed, every celestial observation is fundamentally an archaeology of the past.
+<div class="ohg-step" markdown="1">
 
-This introduces a foundational question in modern observational astrophysics:  
-**How far back in cosmic history can humanity peer based on hard observational evidence, and where does observational evidence terminate—forcing us to rely on theoretical physics confirmed by particle colliders?**
+When you gaze into the night sky, you are never witnessing the cosmos as it currently exists. Because light propagates at a finite speed ($c \approx 299,792\text{ km/s}$), every celestial observation is fundamentally an archaeology of the past.
 
-To establish this boundary, we must examine the physical vehicle carrying every cosmic message: **The Physics of Waves**.
+<div class="ohg-callout" markdown="1">
+  <div class="ohg-callout-title">Core Question &amp; Cosmological Redshift <span class="ohg-pill ohg-pill--accent">z ≈ 1100 Horizon</span></div>
+  How far back in cosmic history can humanity peer based on hard observational evidence, and where does light hit an opaque wall—forcing us to rely on collider physics? As spacetime stretches, traveling light elongates and cools by $(1+z)$: the **3,000 K** white-hot flash unleashed 380,000 years after the Big Bang stretched 1,100× into today's **2.725 K Cosmic Microwave Background Radiation (CMBR)**.
+</div>
 
-Every wave—whether sound, water, or light—is governed by three fundamental properties:
+<details class="ohg-details" markdown="1">
+<summary>Physics Primer &amp; Equations — Wave Speed, Photon Energy &amp; Redshift</summary>
 
-1. **Speed ($c$):** The speed of a wave is determined by the medium it travels through. Across the vacuum of space, light travels at the universe's absolute speed limit: $c \approx 299,792\text{ km/s}$.
-2. **Wavelength ($\lambda$) & Frequency ($f$):** Wavelength is the spatial distance between two successive wave peaks, while frequency is the number of wave cycles passing a fixed point per second:
+1. **Speed ($c$):** Across vacuum, light travels at the universe's absolute speed limit: $c \approx 299,792\text{ km/s}$.
+2. **Wavelength ($\lambda$) & Frequency ($f$):** Wavelength is the spatial distance between wave crests; frequency is the cycles per second:
 
 $$
 c = \lambda \cdot f
 $$
 
-3. **Energy ($E$):** As quantum mechanics proved, a photon's energy is directly locked to its frequency:
+3. **Photon Energy ($E$):** High-frequency waves (Gamma, X-ray, UV) pack lethal energy, whereas stretched Infrared and Microwave photons carry gentle low energy:
 
 $$
 E = h \cdot f = \frac{h \cdot c}{\lambda}
 $$
 
-High-frequency waves pack intense, lethal energy—like Gamma rays, X-rays, and Ultraviolet light. Low-frequency waves carry gentle, low energy—like Infrared, Microwaves, and Radio waves.
-
-### The Cosmic Twist: Cosmological Redshift
-
-As starlight traverses billions of light-years, it does not journey through static, Newtonian space. The fabric of spacetime itself is continually expanding. And as spacetime stretches, it physically stretches the traveling wave of light!
-
-Its wavelength elongates, its frequency steadily drops, and the wave **loses energy**:
+4. **Cosmological Redshift ($z$) & Scale Factor $a(t)$:** Expanding space lengthens wavelengths emitted at scale factor $a(t_{\text{emitted}})$ and cools blackbody radiation linearly:
 
 $$
-1 + z = \frac{\lambda_{\text{observed}}}{\lambda_{\text{emitted}}} = \frac{a(t_{\text{observed}})}{a(t_{\text{emitted}})}
+1 + z = \frac{\lambda_{\text{observed}}}{\lambda_{\text{emitted}}} = \frac{a(t_{\text{observed}})}{a(t_{\text{emitted}})}, \qquad T(z) = T_0 \cdot (1 + z) \;\Longrightarrow\; 3,000\text{ K} \to 2.725\text{ K}
 $$
 
-Where $z$ is the **Cosmological Redshift** and $a(t)$ is the cosmic scale factor of the universe.
+</details>
 
-This explains a foundational mystery of astronomy:  
-When the universe first became transparent, 380,000 years after the Big Bang, it unleashed a blinding, white-hot flash of optical light at **3,000 Kelvin**. Yet over 13.8 billion years of expanding space, that ancient light was stretched by a factor of **1,100 times** ($z \approx 1100$). Its frequency collapsed, cooling down to a frigid, uniform blackbody temperature:
-
-$$
-T(z) = T_0 \cdot (1 + z) \qquad \Longrightarrow \qquad 3,000\text{ K} \;\longrightarrow\; 2.725\text{ K}
-$$
-
-**That is why the oldest evidence of creation—the Cosmic Microwave Background Radiation (CMBR)—is detected today not as blazing visible light, but as cold, faint microwaves at 2.725 Kelvin!**
+</div>
 
 ---
 
@@ -248,61 +238,50 @@ $$
   <button type="button" class="cinema-jump-btn" onclick="window.seekCosmicAct(2)">▶ Play Act II</button>
 </div>
 
+<div class="ohg-step ohg-step--muted" markdown="1">
+
 Rewind the cosmic clock 13.8 billion years. There were no stars, no galaxies, no matter, and no empty space. There was neither a "before" nor an "outside." All of existence was locked inside a single geometric point of infinite density, infinite temperature, and zero volume: **The Point of Singularity**.
 
-### The Planck Epoch: Quantum Gravity Frontier (10⁻⁴³ s)
+- **Planck Epoch ($10^{-43}\text{ s}$):** General Relativity collides with Quantum Mechanics at $T \approx 10^{32}\text{ K}$ while all four fundamental forces are fused into one **Superforce**.
+- **Cosmic Inflation ($10^{-36}\text{ s}$):** Symmetry breaking ruptures the Superforce; spacetime expands exponentially by $> 10^{78}$, solving the Horizon and Flatness Problems.
+- **Higgs Field & Hadron Formation ($10^{-11}\text{--}10^{-5}\text{ s}$):** Quarks and leptons acquire mass via the Higgs mechanism and bind below $10^{12}\text{ K}$ into protons ($uud$) and neutrons ($udd$).
+- **Big Bang Nucleosynthesis ($3\text{--}20\text{ min}$):** The primordial fusion reactor locks in the cosmic budget: **75% Hydrogen, 25% Helium-4, and trace Lithium-7**.
 
-Here, General Relativity collides with Quantum Mechanics, and all known equations of physics cease to operate. The fundamental Planck timescale represents the boundary of known quantum gravity:
+<div class="ohg-callout ohg-callout--warn" markdown="1">
+  <div class="ohg-callout-title">Observational Wall: Why Optical Imaging Fails Before 380,000 Years <span class="ohg-pill ohg-pill--warn">τ ≫ 1 Plasma Fog</span></div>
+  Even after protons and Helium nuclei formed, reality remained pitch-black for 380,000 years because free electrons continuously scattered all photons through Thomson scattering ($\sigma_{\text{T}} \approx 6.65 \times 10^{-29}\text{ m}^2$). Direct electromagnetic observation begins only when electrons bound into atoms at Recombination.
+</div>
+
+<details class="ohg-details" markdown="1">
+<summary>Theoretical Equations — Planck Scale, Inflation, Hadron Synthesis &amp; BBN</summary>
+
+1. **Planck Time & Energy Boundary ($10^{-43}\text{ s}$, $10^{32}\text{ K}$):**
 
 $$
-t_{\text{Planck}} = \sqrt{\frac{\hbar G}{c^5}} \approx 5.39 \times 10^{-44}\text{ seconds}
+t_{\text{Planck}} = \sqrt{\frac{\hbar G}{c^5}} \approx 5.39 \times 10^{-44}\text{ seconds}, \qquad T \approx 10^{32}\text{ Kelvin}
 $$
 
-During the Planck Epoch, temperatures stood at an unimaginable:
-
-$$
-T \approx 10^{32}\text{ Kelvin}
-$$
-
-The four fundamental forces of nature—Gravity, the Strong Nuclear Force, the Weak Nuclear Force, and Electromagnetism—were fused into a single, unified **Superforce**.
-
-### Cosmic Inflation: Exponential Metric Expansion (10⁻³⁶ s)
-
-As the primordial cosmos cooled, spontaneous symmetry breaking ruptured the Superforce. First, Gravity tore away. Then, at $10^{-36}$ seconds, the Strong Nuclear Force decoupled, triggering the cataclysmic epoch of **Cosmic Inflation**.
-
-As theoretical physicist **Alan Guth** demonstrated, in less than a trillionth of a trillionth of a second, spacetime expanded exponentially driven by the scalar inflaton field:
+2. **Exponential Inflation Metric (Alan Guth, $10^{-36}\text{ s}$):**
 
 $$
 a(t) = a_i \cdot e^{H t} \qquad \Longrightarrow \qquad \text{Expansion Factor} > 10^{78}
 $$
 
-This hyper-luminal expansion flattened the spatial curvature of spacetime, permanently solving the **Horizon and Flatness Problems** and explaining why the cosmic sky is so astonishingly uniform in every direction.
-
-### The Higgs Field & Hadron Formation (10⁻¹¹ to 10⁻⁵ s)
-
-In the wake of Inflation, the universe was an ultra-dense, turbulent **Quark-Gluon Plasma**. Yet fundamental particles could not roam freely: they collided with the omnipresent **Higgs Field**. Through the Higgs mechanism, quarks and leptons acquired mass, dragging their velocities below the speed of light.
-
-As the temperature dropped past $10^{12}\text{ Kelvin}$, gluons bound the quarks into the first stable hadrons:
+3. **Quark-Gluon Confinement into Hadrons ($10^{-11}\text{--}10^{-5}\text{ s}$):**
 
 $$
 u + u + d \;\longrightarrow\; p^+ \quad (938.3\text{ MeV}), \qquad u + d + d \;\longrightarrow\; n^0 \quad (939.6\text{ MeV})
 $$
 
-### Big Bang Nucleosynthesis: Primordial Thermonuclear Reactor (3 to 20 Minutes)
-
-Between the third and twentieth minutes, the universe acted as a single, cosmic thermonuclear reactor. Protons and neutrons fused into Deuterium, and then into Helium-4 nuclei:
+4. **Big Bang Nucleosynthesis &amp; Thomson Scattering Cross-Section:**
 
 $$
-p + n \;\longrightarrow\; \text{D} + \gamma \qquad \Longrightarrow \qquad {}^4\text{He} \quad (75\%\ \text{H},\; 25\%\ \text{He})
+p + n \;\longrightarrow\; \text{D} + \gamma \;\Longrightarrow\; {}^4\text{He} \quad (75\%\ \text{H},\; 25\%\ \text{He}), \qquad \sigma_{\text{T}} = \frac{8\pi}{3} \left(\frac{e^2}{4\pi\varepsilon_0 m_e c^2}\right)^2 \approx 6.65 \times 10^{-29}\text{ m}^2
 $$
 
-The primordial elemental composition of the universe was carved in stone: **75% Hydrogen, 25% Helium-4, and trace Lithium-7**.
+</details>
 
-Yet, reality remained pitch-black for 380,000 years because free electrons continuously scattered all photons through Thomson scattering:
-
-$$
-\sigma_{\text{T}} = \frac{8\pi}{3} \left(\frac{e^2}{4\pi\varepsilon_0 m_e c^2}\right)^2 \approx 6.65 \times 10^{-29}\text{ m}^2
-$$
+</div>
 
 ---
 
@@ -313,37 +292,41 @@ $$
   <button type="button" class="cinema-jump-btn" onclick="window.seekCosmicAct(3)">▶ Play Act III</button>
 </div>
 
-As spacetime relentlessly expanded over 380,000 years, the cosmic temperature steadily decayed. And when the universe reached precisely **380,000 years of age**, a foundational law of physical chemistry formulated in 1920 by legendary Indian astrophysicist **Meghnad Saha** took command:
+<div class="ohg-step" markdown="1">
+
+When the universe reached precisely **380,000 years of age**, thermal energy dropped below Hydrogen's $\chi_i = 13.6\text{ eV}$ ionization potential at **3,000 Kelvin**. Formulated in 1920 by Indian astrophysicist **Meghnad Saha**, thermal ionization balance abruptly shifted: protons captured free electrons into **Neutral Hydrogen** (**The Epoch of Recombination**), optical depth plunged ($\tau \to 0$), and photons decoupled to cross the cosmos freely.
+
+### The Cosmic Evidence Ladder
+
+- **1964 &bull; Arno Penzias &amp; Robert Wilson (Bell Labs):** Aimed the Holmdel horn antenna at the sky and detected an isotropic 4 GHz microwave hiss—the liberated afterglow of creation (Nobel Prize).
+- **1992 &bull; NASA COBE Satellite:** Measured the FIRAS spectrum and proved it is nature's most perfect blackbody curve at $T_{\text{CMBR}} = 2.7255 \pm 0.0006\text{ K}$.
+- **2003 &bull; NASA WMAP:** Mapped CMB temperature ripples across the full sky, constraining cosmic age to $13.77\text{ Billion Years}$.
+- **2013 &bull; ESA Planck Observatory:** Resolved **Baryon Acoustic Oscillations**—primordial sound-wave variations of just $18\ \mu\text{K}$ ($1$ part in $100,000$) that seeded dark-matter filaments and cosmic structure.
+
+<details class="ohg-details" markdown="1">
+<summary>Mathematical Formulation — Saha Ionization, Optical Depth &amp; Planck Blackbody</summary>
+
+**Saha Thermal Ionization Equation (Meghnad Saha, 1920):**
 
 $$
 \frac{n_{i+1} n_e}{n_i} = \frac{2 g_{i+1}}{g_i} \left(\frac{2\pi m_e k_B T}{h^2}\right)^{3/2} \exp\left(-\frac{\chi_i}{k_B T}\right)
 $$
 
-Where $\chi_i = 13.6\text{ eV}$ is the ionization potential of Hydrogen. The cosmic temperature fell to exactly **3,000 Kelvin** ($2,700\ ^\circ\text{C}$). Thermal kinetic energy plummeted below the 13.6 electron-volt threshold. In an instant, protons captured free electrons into stable quantum shells, creating the universe's first neutral atoms: **Neutral Hydrogen**.
-
-This historic watershed is known as **The Epoch of Recombination**. And the moment free electrons were locked away, the fog cleared. Optical depth dropped to zero:
+**Optical Depth Collapse &amp; Photon Decoupling:**
 
 $$
 \tau = \int n_e \sigma_{\text{T}} c \, dt \;\longrightarrow\; 0 \qquad \Longrightarrow \qquad \text{Cosmic Transparency}
 $$
 
-Trapped photons were liberated to travel freely across the cosmos in straight lines: **Photon Decoupling**. In a single cosmological heartbeat, the universe became crystal-clear and transparent!
-
-### The Cosmic Evidence Ladder
-
-Trace the empirical steps along humanity's evidence ladder:
-
-- **1964 &bull; Arno Penzias &amp; Robert Wilson (Bell Labs):** Aimed the Holmdel horn antenna at the sky and detected an unyielding, isotropic 4 GHz microwave hiss. It was the liberated afterglow of creation—earning them the Nobel Prize.
-- **1992 &bull; NASA COBE Satellite:** Measured this radiation with the FIRAS instrument and proved it was the most perfect blackbody spectrum ever observed in nature, confirming the Big Bang beyond all scientific doubt:
+**COBE / FIRAS Planck Blackbody Spectrum:**
 
 $$
 I(\nu, T) = \frac{2h\nu^3}{c^2} \frac{1}{e^{\frac{h\nu}{k_B T}} - 1}, \qquad T_{\text{CMBR}} = 2.7255 \pm 0.0006\text{ Kelvin}
 $$
 
-- **2003 &bull; NASA WMAP:** Mapped subtle temperature ripples across the cosmic sphere with unprecedented clarity, constraining the age of the universe to $13.77\text{ Billion Years}$.
-- **2013 &bull; ESA Planck Observatory:** Delivered the ultimate, gold-standard portrait of our infant universe: **The Cosmic Microwave Background Radiation (CMBR)**.
+</details>
 
-The mottled red and blue patches on Planck's map represent temperature variations of **only one part in 100,000**—a mere $18\ \mu\text{K}$! These are the primordial **Baryon Acoustic Oscillations**—sound waves vibrating through the embryonic plasma that gathered dark matter and hydrogen gas, igniting the Cosmic Dawn!
+</div>
 
 ---
 
@@ -354,63 +337,56 @@ The mottled red and blue patches on Planck's map represent temperature variation
   <button type="button" class="cinema-jump-btn" onclick="window.seekCosmicAct(4)">▶ Play Act IV</button>
 </div>
 
-In 1929, American astronomer Edwin Hubble analyzed the spectral absorption lines of distant nebulae, making an astounding discovery: Every distant galaxy exhibited a systematic shift toward longer, redder wavelengths. He formulated **Hubble's Law**:
+<div class="ohg-step" markdown="1">
 
-$$
-v = H_0 \cdot d, \qquad H_0 \approx 70\text{ km/s/Mpc}
-$$
-
-The velocity of recession is directly proportional to distance: the farther a galaxy lies, the faster it recedes from Earth! Expanding spacetime stretches the traveling waves of light passing through it.
-
-In 1998, astronomers measuring **Type Ia Supernovae**—exploding white dwarf standard candles—uncovered a second revolutionary shock: Approximately 5 billion years ago, cosmic expansion began speeding up (**Accelerating Expansion**), driven by **Dark Energy ($\Lambda$)**, which constitutes over $68.3\%$ of the total cosmic energy density:
-
-$$
-\Omega_\Lambda \approx 68.3\%, \qquad \Omega_m \approx 26.8\%, \qquad \Omega_b \approx 4.9\%
-$$
+In 1929, Edwin Hubble proved distant galaxies recede proportionally to their distance ($v = H_0 d$, $H_0 \approx 70\text{ km/s/Mpc}$). Seven decades later, **Type Ia Supernovae** measurements revealed that ~5 billion years ago expansion shifted into **Accelerating Expansion** driven by **Dark Energy ($\Lambda$)**—accounting for $\approx 68.3\%$ of cosmic energy density.
 
 ### Telescopic Lookback: Hubble vs. JWST
 
-- **Hubble Space Telescope:** Captured the **Hubble Ultra Deep Field** in the constellation Fornax, reaching galaxy **GN-z11** ($z = 10.60$), viewing light from when the universe was only **400 million years old**. Yet Hubble hit an optical dust wall.
-- **James Webb Space Telescope (JWST):** Stationed $1.5\text{ million km}$ away at Sun-Earth Lagrange Point 2 (L2), equipped with gold-coated beryllium mirrors and NIRCam. In May 2024, JWST shattered all astronomical records by confirming galaxy **JADES-GS-z14-0**:
+- **Hubble Space Telescope:** Reached galaxy **GN-z11** ($z = 10.60$, ~400 Myr after the Big Bang) in the Fornax Ultra Deep Field before hitting an optical dust wall.
+- **James Webb Space Telescope (JWST):** Positioned at Sun-Earth L2 ($1.5\text{ million km}$ out) with NIRCam infrared optics, JWST confirmed galaxy **JADES-GS-z14-0** at **$z = 14.32$**—just **290 million years** after the Big Bang ($13.51\text{ Billion Years}$ lookback).
+
+<details class="ohg-details" markdown="1">
+<summary>Cosmological Density Budget &amp; Lookback Equations</summary>
+
+$$
+v = H_0 \cdot d \quad (H_0 \approx 70\text{ km/s/Mpc}), \qquad \Omega_\Lambda \approx 68.3\%, \quad \Omega_m \approx 26.8\%, \quad \Omega_b \approx 4.9\%
+$$
 
 $$
 z = 14.32 \qquad \Longrightarrow \qquad t_{\text{lookback}} = 13.51\text{ Billion Years} \quad (\mathbf{290\text{ Myr after Big Bang}})
 $$
 
-This discovery proved that massive stars formed far earlier than anticipated, initiating the reionization epoch.
+</details>
+
+</div>
 
 ---
 
 ## The Stellar Lifecycle: The Cosmic Family Tree & The Periodic Table
 
-Now that the first stars were blazing across the cosmos... how did they live, evolve, and die? To understand how the elements of the Periodic Table were created, we must trace the cosmic family tree of all stars: **The Stellar Lifecycle**.
+<div class="ohg-step" markdown="1">
 
-Every star begins inside a vast, cold **Nebula**—a nursery of interstellar gas and dust. Under gravity, dense pockets collapse into dark, compact **Bok Globules**, governed by the **Jeans Instability Criterion**:
+Inside cold molecular nebulae, gas clumps exceed the **Jeans Instability Criterion** ($M > M_J$) and collapse into Bok Globules and rotating Protostars. Mass alone decides stellar fate:
+
+- **Below $0.08\,M_\odot$:** Fails hydrogen ignition ($< 10^7\text{ K}$) $\to$ **Brown Dwarf**.
+- **Low-to-Intermediate Mass ($0.08\text{--}8\,M_\odot$, like our Sun):** Burns steadily on the Main Sequence, swells into a **Red Giant**, sheds a **Planetary Nebula**, and leaves a degenerate **White Dwarf**.
+- **Massive Stars ($> 8\,M_\odot$):** Ignite concentric fusion shells inside **Red Supergiants** all the way to an end-of-the-line iron-nickel core ($\text{H} \to \text{He} \to \text{C/O} \to \text{Si/S} \to {}^{62}\text{Ni}/{}^{56}\text{Fe}$).
+
+<details class="ohg-details" markdown="1">
+<summary>Jeans Mass Criterion &amp; Massive Star Fusion Cascade</summary>
 
 $$
 M > M_J \approx \left(\frac{5 k_B T}{G \mu m_H}\right)^{3/2} \left(\frac{3}{4\pi \rho}\right)^{1/2}
 $$
 
-Condensing further into a glowing, rotating **Protostar**.
-
-Here, mass dictates cosmic destiny!
-
-- If an embryo gathers less than eight percent of the Sun's mass ($M < 0.08\ M_\odot$), its core never reaches the 10 million Kelvin needed for hydrogen fusion. It becomes a **Brown Dwarf**—a failed star drifting in the dark.
-- But if it crosses that critical $0.08\ M_\odot$ mass threshold, thermonuclear fusion ignites! The star enters the **Main Sequence**, spending millions or billions of years in stable hydrostatic equilibrium.
-
-### The Divergence of Stellar Destiny
-
-When hydrogen in the core is finally exhausted, stellar destiny splits into two radically divergent paths:
-
-1. **For Low-to-Intermediate Mass Stars (like our Sun, $M < 8\ M_\odot$):**  
-   The star expands into a swollen **Red Giant**. Its core begins fusing helium, and eventually it gently puffs off its outer layers into a glowing, iridescent **Planetary Nebula**. At its center remains a dense, Earth-sized degenerate stellar ember: a **White Dwarf**, which over trillions of years will cool into a silent **Black Dwarf**.
-
-2. **For Massive Stars (exceeding eight solar masses, $M > 8\ M_\odot$):**  
-   They swell into colossal **Red Supergiants**! Inside these cosmic giants, gravity crushes the core to extreme temperatures, fusing fuels in concentric onion-like shells:
-
 $$
 \text{Hydrogen} \;\longrightarrow\; \text{Helium} \;\longrightarrow\; \text{Carbon \& Oxygen} \;\longrightarrow\; \text{Silicon \& Sulfur} \;\longrightarrow\; \mathbf{Nickel\text{-}62\ \&\ Iron\text{-}56}
 $$
+
+</details>
+
+</div>
 
 ---
 
@@ -421,72 +397,44 @@ $$
   <button type="button" class="cinema-jump-btn" onclick="window.seekCosmicAct(5)">▶ Play Act V</button>
 </div>
 
-For decades, early cosmologists believed all elements were forged during the Big Bang. Yet nuclear physicists hit an insurmountable barrier: **Nature has no stable atomic nuclei with mass numbers 5 or 8!**
+<div class="ohg-step" markdown="1">
 
-- Adding a proton to Helium-4 forms Lithium-5, which decays in $10^{-22}\text{ s}$.
-- Fusing two Helium-4 nuclei forms Beryllium-8, which decays in $10^{-16}\text{ s}$.
+Early Big Bang models hit a wall: **Nature has no stable nuclei with mass numbers 5 or 8** (${}^5\text{Li}$ decays in $10^{-22}\text{ s}$; ${}^8\text{Be}$ decays in $10^{-16}\text{ s}$).
 
-### Fred Hoyle & The 7.65 MeV Carbon Resonance
+<div class="ohg-callout" markdown="1">
+  <div class="ohg-callout-title">Breakthrough Resonances &amp; Stellar Limits <span class="ohg-pill ohg-pill--accent">7.654 MeV &amp; 1.44 M☉</span></div>
+  <strong>1. Fred Hoyle's Triple-Alpha State:</strong> Predicting from human carbon chemistry that ${}^{12}\text{C}$ must have an excited resonance around 7.65 MeV, Hoyle &amp; Fowler confirmed the 7.654 MeV state bridging ${}^8\text{Be} + {}^4\text{He} \to {}^{12}\text{C}^*$.<br>
+  <strong>2. Chandrasekhar's $1.44\ M_\odot$ Limit (1930):</strong> When an iron core exceeds $1.44\ M_\odot$, electron degeneracy pressure collapses ($p + e^- \to n + \nu_e$) in a <strong>Type II Core-Collapse Supernova</strong>, forging heavy elements (${}^{197}\text{Au}, {}^{195}\text{Pt}, {}^{238}\text{U}$) via rapid neutron capture ($r$-process) and seeding third-generation <strong>Population I</strong> stars like our Sun.
+</div>
 
-In the early 1950s, English astrophysicist **Fred Hoyle** reasoned backward from the existence of life: If Carbon exists in human hands, stars must have found a way to forge Carbon-12 via the **Triple-Alpha Process** ($3 \times {}^4\text{He} \to {}^{12}\text{C}$).
+<details class="ohg-details" markdown="1">
+<summary>Nuclear Reactions &amp; Thermodynamic Entropy Equations</summary>
 
-Hoyle predicted that Carbon-12 **must possess an undiscovered, excited quantum resonance level at precisely 7.65 MeV**! William Fowler tested this at Caltech and confirmed the **Hoyle State** at exactly $7.654\text{ MeV}$, amplifying fusion by millions of times:
+1. **Hoyle Triple-Alpha Process ($7.654\text{ MeV}$ Resonance):**
 
 $$
 3 {}^4\text{He} \;\longrightarrow\; {}^8\text{Be} + {}^4\text{He} \;\longrightarrow\; {}^{12}\text{C}^* (7.654\text{ MeV}) \;\longrightarrow\; {}^{12}\text{C} + \gamma
 $$
 
-In the landmark 1957 **B²FH paper** (Burbidge, Burbidge, Fowler, Hoyle), the truth was cemented: Every heavy element in your body was synthesized inside stars. **We are all stardust.**
-
-### The Chandrasekhar Limit & Supernova Nucleosynthesis (1.44 Solar Masses)
-
-Iron represents the most tightly bound nucleus in the cosmos. Fusing beyond iron consumes energy rather than releasing it. When an iron core forms, radiation pressure vanishes, resisted only by **Electron Degeneracy Pressure**.
-
-In 1930, 19-year-old Indian student **Subrahmanyan Chandrasekhar** proved that electron degeneracy has an unyielding physical ceiling:
+2. **Chandrasekhar Electron Degeneracy Ceiling &amp; $r$-Process Nucleosynthesis:**
 
 $$
-M_{\text{Chandrasekhar}} \approx \frac{\omega_3^0}{4\pi}\left(\frac{h c}{G}\right)^{3/2}\left(\frac{Z}{A m_H}\right)^2 \approx 1.44\ M_\odot
+M_{\text{Chandrasekhar}} \approx \frac{\omega_3^0}{4\pi}\left(\frac{h c}{G}\right)^{3/2}\left(\frac{Z}{A m_H}\right)^2 \approx 1.44\ M_\odot, \qquad p + e^- \;\longrightarrow\; n + \nu_e
 $$
-
-The moment the collapsing iron core exceeds $1.44\ M_\odot$, relativistic gravity crushes electrons into protons:
-
-$$
-p + e^- \;\longrightarrow\; n + \nu_e
-$$
-
-In a fraction of a second, an iron core the size of Earth collapses into a ball of pure neutrons just twenty kilometers wide! The infalling outer star slams into this incompressible neutron ball and detonates: **A Type II Core-Collapse Supernova!**
-
-In this blast, free neutron densities exceed $n_n > 10^{20}\text{ neutrons/cm}^3$. Through the **r-process (Rapid Neutron Capture)**, atomic nuclei gorge on neutrons faster than they decay, forging the heaviest elements in the universe:
 
 $$
 \tau_n \ll \tau_\beta \qquad \Longrightarrow \qquad {}^{56}\text{Fe} + n \;\longrightarrow\; \dots \;\longrightarrow\; {}^{197}\text{Au},\; {}^{195}\text{Pt},\; {}^{238}\text{U}
 $$
 
-What remains behind is an ultra-dense **Neutron Star**, or if the core exceeds three solar masses, it collapses into a **Black Hole**!
-
-### The Grand Cosmic Loop & Star Generations
-
-The supernova shockwave hurls all these forged heavy elements back into interstellar space, seeding a brand new, enriched nebula!
-
-- **Population III Stars:** The pristine first generation, born of pure Hydrogen and Helium with zero metals.
-- **Population II Stars:** Old, metal-poor stars formed from early enriched gas.
-- **Population I Stars (Our Sun):** Third-generation stars born billions of years later from rich, recycled nebular gas containing iron, silicon, carbon, and oxygen—making rocky planets and life possible!
-
-### The Thermodynamic Paradox
-
-The Second Law dictates that total entropy must increase ($\Delta S > 0$). How could cosmic gas assemble into ordered solar systems? Through **Gibbs Free Energy**:
-
-$$
-\Delta G = \Delta H - T\Delta S < 0
-$$
-
-As atoms bind together, they release binding heat ($\Delta H$). Radiating this heat into the freezing **2.725 Kelvin vacuum heat sink** of space causes an astronomical entropy surge in the universe:
+3. **Thermodynamic Paradox &amp; Vacuum Entropy Sink:** Local planetary order forms ($\Delta G = \Delta H - T\Delta S < 0$) by dumping binding heat into the freezing $2.725\text{ K}$ space vacuum:
 
 $$
 \Delta S_{\text{universe}} = \frac{Q}{T_{\text{sink}}} \qquad (T_{\text{sink}} = 2.725\text{ K})
 $$
 
-Purchasing local planetary order at the cost of global cosmic entropy!
+</details>
+
+</div>
 
 ---
 
@@ -497,15 +445,15 @@ Purchasing local planetary order at the cost of global cosmic entropy!
   <button type="button" class="cinema-jump-btn" onclick="window.seekCosmicAct(6)">▶ Play Act VI</button>
 </div>
 
-Approximately 4.6 billion years ago, inside the Orion Arm of the Milky Way, a passing supernova shockwave compressed a giant molecular cloud. Conserving angular momentum ($L = I\omega$), the collapsing cloud flattened into the **Protoplanetary Disk**.
+<div class="ohg-step" markdown="1">
 
-Over 99.8% of the mass collapsed into the center. Core temperatures reached 15 million Kelvin, igniting: **Proton-Proton Chain Thermonuclear Fusion**:
+Approximately 4.6 billion years ago in the Milky Way's Orion Arm, a supernova shockwave compressed a giant molecular cloud. Conserving angular momentum ($L = I\omega$), the cloud flattened into a **Protoplanetary Disk** with 99.8% of mass collapsing into the center. At **15 million Kelvin**, our Sun ignited **Proton-Proton Chain Thermonuclear Fusion**:
 
 $$
 4p \;\longrightarrow\; {}^4\text{He} + 2e^+ + 2\nu_e + 26.73\text{ MeV} \qquad (\Delta m \approx 0.71\%)
 $$
 
-Our star—**The Sun**—awakened!
+</div>
 
 ---
 
@@ -546,33 +494,30 @@ Our star—**The Sun**—awakened!
   </div>
 </div>
 
+<div class="ohg-step" markdown="1">
+
 ### Helioseismology: Listening to the Sound of the Sun
 
-Because solar photons undergo random-walk scattering taking **100,000 to 170,000 years** to escape from the core to the photosphere:
-
-$$
-t_{\text{diff}} \approx \frac{R^2}{c \cdot l_{\text{mfp}}} \approx 100,000\text{--}170,000\text{ Years}
-$$
-
-Astrophysicists cannot see the interior directly. Instead, **we listen to the acoustic resonances of the Sun**!
-
-Turbulent convective plumes continuously excite acoustic sound waves (**$p$-modes**) with a characteristic 5-minute resonance period ($3\text{ mHz}$):
-
-$$
-\nabla^2 \psi - \frac{1}{c_s^2} \frac{\partial^2 \psi}{\partial t^2} = 0, \qquad c_s = \sqrt{\frac{\gamma k_B T}{\mu m_H}}
-$$
-
-Spacecraft like NASA's SOHO, SDO, and India's **ADITYA-L1** (stationed at Sun-Earth L1, $r_{\text{L1}} \approx 1.5 \times 10^6\text{ km}$) decode these Doppler velocity shifts, revealing:
+Because solar photons undergo random-walk scattering taking **100,000 to 170,000 years** to diffuse from the core to the photosphere, astrophysicists listen to interior **5-minute $p$-mode acoustic resonances** ($3\text{ mHz}$). Missions like SOHO, SDO, and India's **ADITYA-L1** (at Sun-Earth L1, $1.5 \times 10^6\text{ km}$) decode these Doppler shifts.
 
 ### The Tachocline: Radial Shear & Magnetic Dynamo
 
-A razor-thin shear boundary ($r \approx 0.69\text{--}0.71\,R_\odot$) separating the rigidly rotating radiative interior from the differentially rotating convective envelope:
+At $r \approx 0.69\text{--}0.71\,R_\odot$, the razor-thin shear boundary separating the rigidly rotating radiative zone from the convective envelope drives the **$\alpha\Omega$-Dynamo (Babcock-Leighton Cycle)**—twisting magnetic flux ropes to power the 11-year Schwabe sunspot cycle and solar storms.
+
+<details class="ohg-details" markdown="1">
+<summary>Radiative Diffusion, Acoustic Wave &amp; Tachocline Equations</summary>
+
+$$
+t_{\text{diff}} \approx \frac{R^2}{c \cdot l_{\text{mfp}}} \approx 100,000\text{--}170,000\text{ Years}, \qquad \nabla^2 \psi - \frac{1}{c_s^2} \frac{\partial^2 \psi}{\partial t^2} = 0, \quad c_s = \sqrt{\frac{\gamma k_B T}{\mu m_H}}
+$$
 
 $$
 \frac{\partial \Omega}{\partial r} \ne 0 \qquad \Longrightarrow \qquad \alpha\Omega\text{-Dynamo (Babcock-Leighton Cycle)}
 $$
 
-Through this shear, the tachocline converts poloidal magnetic fields into intense toroidal magnetic ropes ($\Omega$-effect), driving the 11-year Schwabe sunspot cycle and solar storms!
+</details>
+
+</div>
 
 ---
 
@@ -626,19 +571,25 @@ Before our solar system formed, a cold, dark fragment of the primordial molecula
 <!-- SIMULATION 4: SUN-EARTH MAGNETOSPHERE SHIELD -->
 ### Earth's Planetary Shield: The Geodynamo
 
-Our Sun periodically unleashes violent Coronal Mass Ejections (CMEs, $1,000\text{ km/s}$) and solar wind storms. The **Carrington Event of 1859** demonstrated the catastrophic currents space weather can induce on terrestrial power grids.
+<div class="ohg-step" markdown="1">
 
-Earth survived because its liquid iron outer core operates as a colossal **Geodynamo**, generating an impenetrable magnetic shield governed by the **Lorentz Force**:
+Our Sun periodically unleashes Coronal Mass Ejections (CMEs, $> 1,000\text{ km/s}$), as seen in the historic **Carrington Event of 1859**. Earth retains its oceans and breathable atmosphere because molten iron convection inside the outer core drives a planetary **Geodynamo** that deflects charged plasma via the **Lorentz Force**.
+
+<div class="ohg-callout ohg-callout--warn" markdown="1">
+  <div class="ohg-callout-title">Planetary Contrast: Earth vs. Mars <span class="ohg-pill ohg-pill--warn">Toggle Geodynamo Below</span></div>
+  Toggle the <strong>Geodynamo Shield</strong> OFF in Simulation Lab 03 below to see why Mars—after losing its core dynamo—had its early atmosphere stripped away by the unshielded solar wind.
+</div>
+
+<details class="ohg-details" markdown="1">
+<summary>Lorentz Force &amp; Magnetopause Standoff Distance Equations</summary>
 
 $$
-\mathbf{F} = q(\mathbf{E} + \mathbf{v} \times \mathbf{B})
+\mathbf{F} = q(\mathbf{E} + \mathbf{v} \times \mathbf{B}), \qquad r_{\text{mp}} \approx \left(\frac{B_0^2}{2\mu_0 \rho v_{\text{sw}}^2}\right)^{1/6} \approx 10\ R_{\text{Earth}}
 $$
 
-The day-side standoff distance of Earth's magnetopause is determined by the balance between dynamic solar wind pressure and Earth's geomagnetic field pressure:
+</details>
 
-$$
-r_{\text{mp}} \approx \left(\frac{B_0^2}{2\mu_0 \rho v_{\text{sw}}^2}\right)^{1/6} \approx 10\ R_{\text{Earth}}
-$$
+</div>
 
 <div class="interactive-lab-container" id="sim-magnetosphere">
   <div class="sim-hud-header">

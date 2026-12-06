@@ -17,12 +17,12 @@ description: "Interactive AI Voice Studio with Multi-Agent Personas and Cartesia
     An interactive, 100% free speech synthesis studio engineered directly into your knowledge codex. Select from five distinct AI voice personas, paste your Hindi, English, or Hinglish narration, and synthesize natural speech directly in your browser with Cartesia-inspired schwa syncope and dynamic breathing cadence.
   </p>
 
-  <div class="author-telemetry-tags">
-    <span class="telemetry-chip highlight-cyan">🎙️ 5 AI Voice Personas</span>
-    <span class="telemetry-chip highlight-mint">⚡ 100% Free &amp; Client-Side</span>
-    <span class="telemetry-chip highlight-amber">🧬 Cartesia-Grade Schwa Syncope</span>
-    <span class="telemetry-chip highlight-violet">🔒 Zero API Keys or Sign-ups</span>
-    <span class="telemetry-chip">📱 Mobile &amp; Desktop Universal</span>
+  <div class="cosmic-telemetry-row">
+    <span class="ohg-pill">5 AI Voice Personas</span>
+    <span class="ohg-pill">100% Free &amp; Client-Side</span>
+    <span class="ohg-pill">Hindi Schwa Syncope</span>
+    <span class="ohg-pill">Zero API Keys</span>
+    <span class="ohg-pill">Mobile &amp; Desktop Ready</span>
   </div>
 </div>
 
@@ -36,7 +36,7 @@ description: "Interactive AI Voice Studio with Multi-Agent Personas and Cartesia
 Select an AI Voice Persona below, paste your script, and generate instant speech with natural cadence and tone.
 
 <meta name="referrer" content="no-referrer">
-<div class="interactive-testing-sandbox" style="background: rgba(14, 18, 32, 0.95); border: 1px solid rgba(2, 210, 227, 0.35); border-radius: 18px; padding: 2rem; margin-top: 1.5rem; box-shadow: 0 16px 48px rgba(0,0,0,0.6);">
+<div class="interactive-testing-sandbox" style="background: #111923; border: 1px solid #354252; border-radius: 16px; padding: 1.5rem; margin-top: 1.25rem; box-shadow: 0 12px 32px rgba(0,0,0,0.35);">
 
   <!-- Hidden HTML5 Audio Element for Universal Sound Output -->
   <audio id="voice-tts-audio" referrerpolicy="no-referrer" preload="none" style="display:none;"></audio>
@@ -48,13 +48,13 @@ Select an AI Voice Persona below, paste your script, and generate instant speech
         1. Voice Persona:
       </span>
       <!-- Dedicated Pick Different Agent Option Button -->
-      <button type="button" id="btn-pick-agent-studio" style="background: linear-gradient(135deg, rgba(2, 210, 227, 0.18), rgba(140, 104, 255, 0.18)); border: 1px solid #02d2e3; color: #02d2e3; font-weight: 700; padding: 7px 16px; border-radius: 999px; cursor: pointer; font-size: 0.82rem; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 2px 10px rgba(2, 210, 227, 0.25); transition: all 0.2s ease;">
+      <button type="button" id="btn-pick-agent-studio" style="background: linear-gradient(135deg, rgba(2, 210, 227, 0.16), rgba(140, 104, 255, 0.16)); border: 1px solid #02d2e3; color: #02d2e3; font-weight: 700; padding: 7px 14px; border-radius: 999px; cursor: pointer; font-size: 0.8rem; display: inline-flex; align-items: center; gap: 6px; transition: all 0.2s ease;">
         <span>🎭 Pick Different Agent (Active: Cosmic Narrator) ▾</span>
       </button>
     </div>
 
     <!-- Engine Mode Switcher -->
-    <div style="display: flex; align-items: center; gap: 0.35rem; background: rgba(8, 10, 18, 0.85); border: 1px solid rgba(255,255,255,0.1); border-radius: 999px; padding: 3px 5px;">
+    <div style="display: flex; align-items: center; gap: 0.35rem; background: #18222e; border: 1px solid #354252; border-radius: 999px; padding: 3px 5px;">
       <button type="button" id="studio-engine-neural" style="background: #02d2e3; color: #070913; font-weight: 700; border: none; padding: 5px 12px; border-radius: 999px; cursor: pointer; font-size: 0.75rem; transition: all 0.2s ease;">
         🌐 Neural Stream (Universal Sound)
       </button>
@@ -65,47 +65,47 @@ Select an AI Voice Persona below, paste your script, and generate instant speech
   </div>
 
   <!-- Agent Persona Selection Grid -->
-  <div style="margin-bottom: 1.5rem;">
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.85rem;" id="agent-persona-grid">
+  <div style="margin-bottom: 1.25rem;">
+    <div class="voice-persona-grid" id="agent-persona-grid">
       
       <!-- Agent 1: Cosmic Narrator -->
-      <div class="persona-card active-persona" data-agent="narrator" style="background: rgba(2, 210, 227, 0.12); border: 2px solid #02d2e3; border-radius: 12px; padding: 1rem; cursor: pointer; transition: all 0.2s ease;">
-        <div style="font-size: 1.25rem; margin-bottom: 0.35rem;">🎙️</div>
-        <div style="font-weight: 700; font-size: 0.95rem; color: #fff;">Cosmic Narrator</div>
-        <div style="font-size: 0.75rem; color: #02d2e3; font-weight: 600; margin-bottom: 0.4rem;">गंभीर वृत्तचित्र (Deep Bass)</div>
-        <div style="font-size: 0.75rem; color: #94a3b8; line-height: 1.4;">Authoritative documentary resonance with dramatic 600ms pauses.</div>
+      <div class="persona-card active-persona" data-agent="narrator" style="background: rgba(2, 210, 227, 0.12); border: 2px solid #02d2e3; border-radius: 12px; padding: 0.85rem 0.75rem; cursor: pointer; transition: all 0.2s ease;">
+        <div style="font-size: 1.15rem; margin-bottom: 0.3rem;">🎙️</div>
+        <div style="font-weight: 700; font-size: 0.88rem; color: #fff; line-height: 1.25;">Cosmic Narrator</div>
+        <div style="font-size: 0.7rem; color: #02d2e3; font-weight: 600; margin: 0.2rem 0 0.35rem 0;">गंभीर वृत्तचित्र</div>
+        <div style="font-size: 0.72rem; color: #94a3b8; line-height: 1.38;">Authoritative documentary resonance with 600ms pauses.</div>
       </div>
 
       <!-- Agent 2: Philosopher Sage -->
-      <div class="persona-card" data-agent="sage" style="background: rgba(139, 92, 246, 0.08); border: 1px solid rgba(139, 92, 246, 0.3); border-radius: 12px; padding: 1rem; cursor: pointer; transition: all 0.2s ease;">
-        <div style="font-size: 1.25rem; margin-bottom: 0.35rem;">🧘</div>
-        <div style="font-weight: 700; font-size: 0.95rem; color: #fff;">Philosopher Sage</div>
-        <div style="font-size: 0.75rem; color: #c084fc; font-weight: 600; margin-bottom: 0.4rem;">चिंतनशील ऋषि (Poetic)</div>
-        <div style="font-size: 0.75rem; color: #94a3b8; line-height: 1.4;">Calm, measured, contemplative cadence for deep philosophical themes.</div>
+      <div class="persona-card" data-agent="sage" style="background: rgba(139, 92, 246, 0.08); border: 1px solid rgba(139, 92, 246, 0.3); border-radius: 12px; padding: 0.85rem 0.75rem; cursor: pointer; transition: all 0.2s ease;">
+        <div style="font-size: 1.15rem; margin-bottom: 0.3rem;">🧘</div>
+        <div style="font-weight: 700; font-size: 0.88rem; color: #fff; line-height: 1.25;">Philosopher Sage</div>
+        <div style="font-size: 0.7rem; color: #c084fc; font-weight: 600; margin: 0.2rem 0 0.35rem 0;">चिंतनशील ऋषि</div>
+        <div style="font-size: 0.72rem; color: #94a3b8; line-height: 1.38;">Calm, contemplative cadence for philosophical reflection.</div>
       </div>
 
       <!-- Agent 3: Quantum Explainer -->
-      <div class="persona-card" data-agent="explainer" style="background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.3); border-radius: 12px; padding: 1rem; cursor: pointer; transition: all 0.2s ease;">
-        <div style="font-size: 1.25rem; margin-bottom: 0.35rem;">⚡</div>
-        <div style="font-weight: 700; font-size: 0.95rem; color: #fff;">Quantum Explainer</div>
-        <div style="font-size: 0.75rem; color: #34d399; font-weight: 600; margin-bottom: 0.4rem;">उत्साही शिक्षक (Crisp)</div>
-        <div style="font-size: 0.75rem; color: #94a3b8; line-height: 1.4;">Energetic, crisp, brisk articulation designed for clear explanations.</div>
+      <div class="persona-card" data-agent="explainer" style="background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.3); border-radius: 12px; padding: 0.85rem 0.75rem; cursor: pointer; transition: all 0.2s ease;">
+        <div style="font-size: 1.15rem; margin-bottom: 0.3rem;">⚡</div>
+        <div style="font-weight: 700; font-size: 0.88rem; color: #fff; line-height: 1.25;">Quantum Explainer</div>
+        <div style="font-size: 0.7rem; color: #34d399; font-weight: 600; margin: 0.2rem 0 0.35rem 0;">उत्साही शिक्षक</div>
+        <div style="font-size: 0.72rem; color: #94a3b8; line-height: 1.38;">Energetic, crisp articulation built for science lessons.</div>
       </div>
 
       <!-- Agent 4: Cinematic Storyteller -->
-      <div class="persona-card" data-agent="storyteller" style="background: rgba(245, 158, 11, 0.08); border: 1px solid rgba(245, 158, 11, 0.3); border-radius: 12px; padding: 1rem; cursor: pointer; transition: all 0.2s ease;">
-        <div style="font-size: 1.25rem; margin-bottom: 0.35rem;">🌟</div>
-        <div style="font-weight: 700; font-size: 0.95rem; color: #fff;">Cinematic Storyteller</div>
-        <div style="font-size: 0.75rem; color: #fbbf24; font-weight: 600; margin-bottom: 0.4rem;">रोमांचक कथावाचक (Vivid)</div>
-        <div style="font-size: 0.75rem; color: #94a3b8; line-height: 1.4;">Dynamic pitch modulation with theatrical tension and suspense.</div>
+      <div class="persona-card" data-agent="storyteller" style="background: rgba(245, 158, 11, 0.08); border: 1px solid rgba(245, 158, 11, 0.3); border-radius: 12px; padding: 0.85rem 0.75rem; cursor: pointer; transition: all 0.2s ease;">
+        <div style="font-size: 1.15rem; margin-bottom: 0.3rem;">🌟</div>
+        <div style="font-weight: 700; font-size: 0.88rem; color: #fff; line-height: 1.25;">Cinematic Storyteller</div>
+        <div style="font-size: 0.7rem; color: #fbbf24; font-weight: 600; margin: 0.2rem 0 0.35rem 0;">रोमांचक कथावाचक</div>
+        <div style="font-size: 0.72rem; color: #94a3b8; line-height: 1.38;">Dynamic pitch modulation with theatrical tension.</div>
       </div>
 
       <!-- Agent 5: Siya / Swara -->
-      <div class="persona-card" data-agent="swara" style="background: rgba(236, 72, 153, 0.08); border: 1px solid rgba(236, 72, 153, 0.3); border-radius: 12px; padding: 1rem; cursor: pointer; transition: all 0.2s ease;">
-        <div style="font-size: 1.25rem; margin-bottom: 0.35rem;">✨</div>
-        <div style="font-weight: 700; font-size: 0.95rem; color: #fff;">Siya / Swara</div>
-        <div style="font-size: 0.75rem; color: #f472b6; font-weight: 600; margin-bottom: 0.4rem;">Cartesia Siya (Bright Conversationalist)</div>
-        <div style="font-size: 0.75rem; color: #94a3b8; line-height: 1.4;">Expressive, warm, conversational Hindi flow modeled after Cartesia's Siya voice.</div>
+      <div class="persona-card" data-agent="swara" style="background: rgba(236, 72, 153, 0.08); border: 1px solid rgba(236, 72, 153, 0.3); border-radius: 12px; padding: 0.85rem 0.75rem; cursor: pointer; transition: all 0.2s ease;">
+        <div style="font-size: 1.15rem; margin-bottom: 0.3rem;">✨</div>
+        <div style="font-weight: 700; font-size: 0.88rem; color: #fff; line-height: 1.25;">Siya / Swara</div>
+        <div style="font-size: 0.7rem; color: #f472b6; font-weight: 600; margin: 0.2rem 0 0.35rem 0;">Cartesia Siya Flow</div>
+        <div style="font-size: 0.72rem; color: #94a3b8; line-height: 1.38;">Expressive, warm conversational Hindi delivery.</div>
       </div>
 
     </div>
@@ -137,45 +137,45 @@ Select an AI Voice Persona below, paste your script, and generate instant speech
         <span id="char-count">0</span> chars &bull; <span id="word-count">0</span> words &bull; <span id="est-duration" style="color: #02d2e3;">~0s</span>
       </div>
     </div>
-    <textarea id="tts-input-text" rows="4" style="width: 100%; background: #080a12; border: 1px solid rgba(255,255,255,0.18); border-radius: 10px; color: #f8fafc; padding: 1rem; font-family: 'Inter', system-ui, sans-serif; font-size: 1.05rem; line-height: 1.6; resize: vertical; outline: none; box-sizing: border-box;" placeholder="Type or paste your narration script here...">क्या आपने कभी रात के सन्नाटे में... आकाश की ओर देखा है? जब आप तारों को देखते हैं... तो असल में आप समय में पीछे देख रहे होते हैं। तो सवाल यह उठता है... कि ठोस वैज्ञानिक प्रमाणों के आधार पर... हम समय में कितना पीछे देख सकते हैं?</textarea>
+    <textarea id="tts-input-text" rows="4" style="width: 100%; background: #0d141d; border: 1px solid #354252; border-radius: 10px; color: #f8fafc; padding: 1rem; font-family: 'Inter', system-ui, sans-serif; font-size: 1.05rem; line-height: 1.6; resize: vertical; outline: none; box-sizing: border-box;" placeholder="Type or paste your narration script here...">क्या आपने कभी रात के सन्नाटे में... आकाश की ओर देखा है? जब आप तारों को देखते हैं... तो असल में आप समय में पीछे देख रहे होते हैं। तो सवाल यह उठता है... कि ठोस वैज्ञानिक प्रमाणों के आधार पर... हम समय में कितना पीछे देख सकते हैं?</textarea>
   </div>
 
   <!-- 3. Emotional Affect & Vibe (भाव व रस: OpenAI Smoothness + Native Hindi Bhaav) -->
-  <div style="margin-bottom: 1.25rem; background: rgba(8, 10, 18, 0.6); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; padding: 1rem 1.25rem;">
-    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem; flex-wrap: wrap; gap: 0.5rem;">
+  <div style="margin-bottom: 1.25rem; background: #18222e; border: 1px solid #354252; border-radius: 12px; padding: 1rem 1.25rem;">
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.6rem; flex-wrap: wrap; gap: 0.5rem;">
       <label style="font-size: 0.85rem; font-weight: 600; color: #cbd5e1; display: flex; align-items: center; gap: 8px;">
         <span>3. Emotional Affect &amp; Vibe (भाव व रस):</span>
         <span id="studio-active-emotion-badge" style="font-size: 0.72rem; background: rgba(2, 210, 227, 0.15); color: #02d2e3; padding: 2px 8px; border-radius: 999px; font-weight: 600;">🌌 विस्मय (Cosmic Wonder)</span>
       </label>
-      <span style="font-size: 0.72rem; color: #64748b; font-family: 'JetBrains Mono', monospace;">OpenAI.fm Smoothness + Indic Soul</span>
+      <span style="font-size: 0.72rem; color: #94a3b8; font-family: 'JetBrains Mono', monospace;">OpenAI.fm Smoothness + Indic Soul</span>
     </div>
-    <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;" id="studio-emotion-preset-wrap">
-      <button type="button" class="studio-emotion-btn active-emotion" data-emotion="wonder" style="background: rgba(2, 210, 227, 0.16); border: 1px solid #02d2e3; color: #02d2e3; padding: 6px 13px; border-radius: 8px; cursor: pointer; font-size: 0.82rem; font-weight: 600; transition: all 0.2s ease;">
+    <div class="voice-emotion-row" id="studio-emotion-preset-wrap">
+      <button type="button" class="studio-emotion-btn active-emotion" data-emotion="wonder" style="background: rgba(2, 210, 227, 0.16); border: 1px solid #02d2e3; color: #02d2e3; padding: 7px 10px; border-radius: 8px; cursor: pointer; font-size: 0.8rem; font-weight: 600; transition: all 0.2s ease;">
         🌌 विस्मय (Wonder)
       </button>
-      <button type="button" class="studio-emotion-btn" data-emotion="mystery" style="background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.12); color: #94a3b8; padding: 6px 13px; border-radius: 8px; cursor: pointer; font-size: 0.82rem; font-weight: 600; transition: all 0.2s ease;">
+      <button type="button" class="studio-emotion-btn" data-emotion="mystery" style="background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.12); color: #94a3b8; padding: 7px 10px; border-radius: 8px; cursor: pointer; font-size: 0.8rem; font-weight: 600; transition: all 0.2s ease;">
         🔮 रहस्य (Mystery)
       </button>
-      <button type="button" class="studio-emotion-btn" data-emotion="conversational" style="background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.12); color: #94a3b8; padding: 6px 13px; border-radius: 8px; cursor: pointer; font-size: 0.82rem; font-weight: 600; transition: all 0.2s ease;">
+      <button type="button" class="studio-emotion-btn" data-emotion="conversational" style="background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.12); color: #94a3b8; padding: 7px 10px; border-radius: 8px; cursor: pointer; font-size: 0.8rem; font-weight: 600; transition: all 0.2s ease;">
         ⚡ जीवंत (Conversational)
       </button>
-      <button type="button" class="studio-emotion-btn" data-emotion="philosophical" style="background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.12); color: #94a3b8; padding: 6px 13px; border-radius: 8px; cursor: pointer; font-size: 0.82rem; font-weight: 600; transition: all 0.2s ease;">
+      <button type="button" class="studio-emotion-btn" data-emotion="philosophical" style="background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.12); color: #94a3b8; padding: 7px 10px; border-radius: 8px; cursor: pointer; font-size: 0.8rem; font-weight: 600; transition: all 0.2s ease;">
         📜 चिंतन (Philosophical)
       </button>
-      <button type="button" class="studio-emotion-btn" data-emotion="dramatic" style="background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.12); color: #94a3b8; padding: 6px 13px; border-radius: 8px; cursor: pointer; font-size: 0.82rem; font-weight: 600; transition: all 0.2s ease;">
+      <button type="button" class="studio-emotion-btn" data-emotion="dramatic" style="background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.12); color: #94a3b8; padding: 7px 10px; border-radius: 8px; cursor: pointer; font-size: 0.8rem; font-weight: 600; transition: all 0.2s ease;">
         🔥 उत्साह (Dramatic)
       </button>
     </div>
-    <div id="studio-emotion-desc" style="font-size: 0.75rem; color: #64748b; margin-top: 0.4rem; font-style: italic;">
+    <div id="studio-emotion-desc" style="font-size: 0.75rem; color: #94a3b8; margin-top: 0.5rem; font-style: italic;">
       विस्मयकारी ब्रह्मांडीय स्वर: विचारमग्न ठहराव, कोमल साँस व विस्मय भरा चढ़ाव (Solves OpenAI's emotional flatness).
     </div>
   </div>
 
   <!-- Persona Tone Sliders -->
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.25rem; margin-bottom: 1.5rem; background: rgba(8, 10, 18, 0.7); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; padding: 1.25rem;">
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.15rem; margin-bottom: 1.25rem; background: #18222e; border: 1px solid #354252; border-radius: 12px; padding: 1.15rem;">
     
     <div>
-      <label for="tts-speed-slider" style="display: flex; justify-content: space-between; font-size: 0.8rem; font-weight: 600; color: #94a3b8; margin-bottom: 0.4rem;">
+      <label for="tts-speed-slider" style="display: flex; justify-content: space-between; font-size: 0.8rem; font-weight: 600; color: #cbd5e1; margin-bottom: 0.4rem;">
         <span>Speaking Pace (गति):</span>
         <span id="tts-speed-val" style="color: #02d2e3;">0.92×</span>
       </label>
@@ -183,7 +183,7 @@ Select an AI Voice Persona below, paste your script, and generate instant speech
     </div>
 
     <div>
-      <label for="tts-pitch-slider" style="display: flex; justify-content: space-between; font-size: 0.8rem; font-weight: 600; color: #94a3b8; margin-bottom: 0.4rem;">
+      <label for="tts-pitch-slider" style="display: flex; justify-content: space-between; font-size: 0.8rem; font-weight: 600; color: #cbd5e1; margin-bottom: 0.4rem;">
         <span>Voice Pitch (स्वर पिच):</span>
         <span id="tts-pitch-val" style="color: #8c68ff;">-8%</span>
       </label>
@@ -191,7 +191,7 @@ Select an AI Voice Persona below, paste your script, and generate instant speech
     </div>
 
     <div>
-      <label for="tts-pause-slider" style="display: flex; justify-content: space-between; font-size: 0.8rem; font-weight: 600; color: #94a3b8; margin-bottom: 0.4rem;">
+      <label for="tts-pause-slider" style="display: flex; justify-content: space-between; font-size: 0.8rem; font-weight: 600; color: #cbd5e1; margin-bottom: 0.4rem;">
         <span>Breath &amp; Pause (साँस व ठहराव):</span>
         <span id="tts-pause-val" style="color: #10b981;">1.20×</span>
       </label>
@@ -201,35 +201,35 @@ Select an AI Voice Persona below, paste your script, and generate instant speech
   </div>
 
   <!-- Action Row -->
-  <div style="display: flex; gap: 0.85rem; flex-wrap: wrap; margin-bottom: 1.5rem; align-items: center;">
-    <button type="button" id="btn-generate-speech" style="background: linear-gradient(135deg, #02d2e3, #0284c7); color: #090a0f; font-weight: 700; border: none; padding: 12px 28px; border-radius: 10px; cursor: pointer; font-size: 0.95rem; display: flex; align-items: center; gap: 8px; box-shadow: 0 4px 15px rgba(2, 210, 227, 0.35); transition: transform 0.15s ease;">
+  <div style="display: flex; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 1.25rem; align-items: center;">
+    <button type="button" id="btn-generate-speech" style="background: linear-gradient(135deg, #02d2e3, #0284c7); color: #090a0f; font-weight: 700; border: none; padding: 11px 24px; border-radius: 10px; cursor: pointer; font-size: 0.92rem; display: flex; align-items: center; gap: 8px; box-shadow: 0 4px 12px rgba(2, 210, 227, 0.28); transition: transform 0.15s ease;">
       <span>▶ Speak Voice Now (100% Free)</span>
     </button>
-    <button type="button" id="btn-stop-speech" style="background: rgba(239, 68, 68, 0.15); border: 1px solid rgba(239, 68, 68, 0.4); color: #f87171; font-weight: 600; padding: 12px 20px; border-radius: 10px; cursor: pointer; font-size: 0.9rem;">
+    <button type="button" id="btn-stop-speech" style="background: rgba(239, 68, 68, 0.15); border: 1px solid rgba(239, 68, 68, 0.4); color: #f87171; font-weight: 600; padding: 11px 18px; border-radius: 10px; cursor: pointer; font-size: 0.88rem;">
       ■ Stop
     </button>
-    <button type="button" id="btn-cycle-agent-studio" style="background: rgba(140, 104, 255, 0.12); border: 1px solid rgba(140, 104, 255, 0.4); color: #c084fc; font-weight: 700; padding: 11px 18px; border-radius: 10px; cursor: pointer; font-size: 0.88rem; display: flex; align-items: center; gap: 6px; transition: all 0.2s ease;">
+    <button type="button" id="btn-cycle-agent-studio" style="background: rgba(140, 104, 255, 0.12); border: 1px solid rgba(140, 104, 255, 0.4); color: #c084fc; font-weight: 700; padding: 11px 16px; border-radius: 10px; cursor: pointer; font-size: 0.85rem; display: flex; align-items: center; gap: 6px; transition: all 0.2s ease;">
       <span>🎭 Pick Different Agent ▾</span>
     </button>
-    <button type="button" id="btn-reset-persona" style="background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.15); color: #94a3b8; font-size: 0.85rem; padding: 11px 16px; border-radius: 10px; cursor: pointer;">
-      🔄 Reset to Persona Defaults
+    <button type="button" id="btn-reset-persona" style="background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.15); color: #94a3b8; font-size: 0.84rem; padding: 11px 15px; border-radius: 10px; cursor: pointer;">
+      🔄 Reset Defaults
     </button>
   </div>
 
   <!-- Real-Time Telemetry & Oscilloscope Bar -->
-  <div style="background: rgba(8, 10, 16, 0.9); border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; padding: 1.25rem;">
+  <div style="background: #18222e; border: 1px solid #354252; border-radius: 12px; padding: 1.15rem;">
     <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.6rem; flex-wrap: wrap; gap: 0.5rem;">
       <div style="display: flex; align-items: center; gap: 8px;">
-        <span style="font-size: 0.75rem; font-weight: 700; color: #94a3b8; text-transform: uppercase;">Acoustic Waveform</span>
+        <span style="font-size: 0.75rem; font-weight: 700; color: #cbd5e1; text-transform: uppercase;">Acoustic Waveform</span>
         <span id="clause-tracker" style="font-size: 0.75rem; background: rgba(2, 210, 227, 0.15); color: #02d2e3; padding: 2px 8px; border-radius: 999px; font-weight: 600; display: none;">Clause 1/1</span>
       </div>
       <span id="bridge-live-indicator" style="font-size: 0.75rem; color: #10b981; font-weight: 600;">● Engine Ready</span>
     </div>
     
     <!-- Canvas Visualizer -->
-    <canvas id="tts-audio-visualizer" width="800" height="60" style="width: 100%; height: 60px; background: #040508; border-radius: 6px;"></canvas>
+    <canvas id="tts-audio-visualizer" width="800" height="60" style="width: 100%; height: 60px; background: #0b111b; border-radius: 6px; display: block;"></canvas>
 
-    <div id="bridge-log" style="font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; color: #64748b; margin-top: 0.6rem; line-height: 1.5;">
+    <div id="bridge-log" style="font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; color: #94a3b8; margin-top: 0.6rem; line-height: 1.5;">
       Ready. Select any persona above and click "Speak Voice Now" to test live speech synthesis.
     </div>
   </div>
@@ -244,6 +244,20 @@ Select an AI Voice Persona below, paste your script, and generate instant speech
 ## 🔬 Deep Study: OpenAI.fm vs. Cartesia &amp; Our Native Emotional Engine
 
 Why does [OpenAI.fm](https://www.openai.fm/) sound silky-smooth yet flat/unemotional in Hindi, and how does our studio bridge the gap between acoustic smoothness and genuine Indian storytelling soul (*Bhaav &amp; Ras*)?
+
+### 1. Acoustic Comparison: OpenAI.fm vs. Our Mastered Pipeline
+
+| Acoustic Feature | OpenAI.fm (`gpt-4o-mini-tts`) | Traditional Open TTS | Our Refined Studio &amp; Local Generator |
+| :--- | :--- | :--- | :--- |
+| **Spectral Smoothness** | ⭐️⭐️⭐️⭐️⭐️ Ultra-smooth, zero clicks | ⭐️⭐️ Buzzes, robotic jitter | ⭐️⭐️⭐️⭐️⭐️ Silky-smooth vocoder with anti-clipping headroom |
+| **Emotional Expressiveness (भाव)** | ⭐️⭐️ Flat, corporate neutral | ⭐️ Monotone robotic cadence | ⭐️⭐️⭐️⭐️⭐️ 5-Affect Matrix (*विस्मय*, *रहस्य*, *जीवंतता*, *चिंतन*, *उत्साह*) |
+| **Micro-Respiration (साँस)** | Absent (digital silence) | Absent (digital silence) | Organic $180\text{ ms}$ glottal air inhalation before thought onsets |
+| **Interrogative Cadence (काकु)** | Flat falling pitch on questions | Flat robotic frequency | Dynamic $+19\text{ Hz}$ terminal lift on *देखा है?* and *सकते हैं?* |
+| **Dynamic Syllable Rubato** | Fixed metronomic timing | Fixed syllable duration | Decelerates $-10\%$ on cosmic imagery, accelerates $+7\%$ on connectives |
+| **Chest Warmth &amp; Resonance** | Hollow studio mid-range | Tinny / synthetic highs | $+4.2\text{ dB}$ chest warmth ($110\text{--}210\text{ Hz}$), boxiness notch, broadcast EBU R128 |
+
+<details class="ohg-details" markdown="1">
+<summary>Pipeline Architecture Diagram, 25s Audio Benchmarks &amp; Local Synthesis Script</summary>
 
 ```mermaid
 flowchart TD
@@ -260,44 +274,26 @@ flowchart TD
     end
 ```
 
-### 1. Acoustic Comparison: OpenAI.fm vs. Our Mastered Pipeline
+#### 2. Pre-Rendered High-Emotion Master Benchmarks (25-Second Target)
 
-| Acoustic Feature | OpenAI.fm (`gpt-4o-mini-tts`) | Traditional Open TTS | Our Refined Studio &amp; Local Generator |
-| :--- | :--- | :--- | :--- |
-| **Spectral Smoothness** | ⭐️⭐️⭐️⭐️⭐️ Ultra-smooth, zero clicks | ⭐️⭐️ Buzzes, robotic jitter | ⭐️⭐️⭐️⭐️⭐️ Silky-smooth vocoder with anti-clipping headroom |
-| **Emotional Expressiveness (भाव)** | ⭐️⭐️ Flat, corporate neutral | ⭐️ Monotone robotic cadence | ⭐️⭐️⭐️⭐️⭐️ 5-Affect Matrix (*विस्मय*, *रहस्य*, *जीवंतता*, *चिंतन*, *उत्साह*) |
-| **Micro-Respiration (साँस)** | Absent (digital silence) | Absent (digital silence) | Organic $180\text{ ms}$ glottal air inhalation before thought onsets |
-| **Interrogative Cadence (काकु)** | Flat falling pitch on questions | Flat robotic frequency | Dynamic $+19\text{ Hz}$ terminal lift on *देखा है?* and *सकते हैं?* |
-| **Dynamic Syllable Rubato** | Fixed metronomic timing | Fixed syllable duration | Decelerates $-10\%$ on cosmic imagery, accelerates $+7\%$ on connectives |
-| **Chest Warmth &amp; Resonance** | Hollow studio mid-range | Tinny / synthetic highs | $+4.2\text{ dB}$ chest warmth ($110\text{--}210\text{ Hz}$), boxiness notch, broadcast EBU R128 |
+1. **Google Gemini 3.8 Flash TTS — Hindi Documentary Master**: Cloud primary Hindi narrator (`Charon`) with broadcast EBU R128 mastering (`-14 LUFS`) — `docs/assets/audio/voice_samples/hindi_25s_gemini_charon.mp3`
+2. **Kokoro-82M ONNX — British George English Master**: Local offline English narrator (`bm_george`) via `kokoro-onnx 0.6.1` — `docs/assets/audio/voice_samples/english_25s_kokoro_george.mp3`
+3. **Kokoro-82M ONNX — Offline Hindi Backup**: Local offline emergency Hindi backup (`hm_omega`) on CPU — `docs/assets/audio/voice_samples/hindi_25s_kokoro_omega.mp3`
 
----
-
-### 2. Pre-Rendered High-Emotion Master Benchmarks (25-Second Target)
-
-Listen to our newly generated reference benchmarks created on the local laptop:
-
-1. **Siya Smooth &amp; Emotional Master (27.8s)**:
-   * Combines OpenAI silky vocoder transitions with Siya's vibrant conversational lilt, glottal micro-breathing, and rising question contours.
-   * File: `docs/assets/audio/voice_samples/hindi_25s_openai_smooth_emotional_siya.mp3`
-2. **Cosmic Narrator Deep Soul Master (31.1s)**:
-   * Deep masculine BBC/Discovery baritone with $110\text{ Hz}$ chest resonance, intimate hushed whisper drop on *"रात के सन्नाटे में..."*, and broadcast leveling.
-   * File: `docs/assets/audio/voice_samples/hindi_25s_openai_smooth_emotional_narrator.mp3`
-3. **Local GPU Cloned XTTS-v2 Emotional Benchmark**:
-   * Synthesized offline on the local GTX 1650 GPU conditioned on the smooth emotional reference.
-   * File: `docs/assets/audio/voice_samples/hindi_25s_xtts_openai_smooth_emotional.mp3`
-
----
-
-### 3. Local Production Script for Video Production (Offline)
-
-To generate these master audio clips offline on your laptop for video production:
+#### 3. Local Production Script for Video Production
 
 ```bash
-# Run our OpenAI-Smooth + High-Emotion Master Generator:
-/home/aditya/.local/bin/uv run --with edge-tts --with soundfile --with scipy --with numpy python3 \
-  "/mnt/adi/mega project/02_assets/audio/generate_openai_smooth_emotional_hindi.py"
+# Hindi (Google gemini-3.8-flash-tts primary, automatic offline backup):
+"/mnt/adi/mega project/tts_engines/voice_env/bin/python" \
+  "/mnt/adi/mega project/tts_engines/narrate_hindi.py" \
+  --file script.txt --out narration_master.mp3 --master
+
+# Refresh all 25s benchmark samples:
+"/mnt/adi/mega project/tts_engines/voice_env/bin/python" \
+  "/mnt/adi/mega project/tts_engines/synthesize_all_laptop_models_25s.py"
 ```
+
+</details>
 
 ---
 
