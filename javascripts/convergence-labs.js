@@ -426,21 +426,26 @@
         });
       }
 
-      // Legend & Live Hydrodynamic Telemetry Box
+      // Legend & Live Hydrodynamic Telemetry Box (auto-sized so text never overflows)
       ctx.save();
+      const hdrTxt = `IKEDA-PARKER / HOWARD-KNUTSON SOLVER`;
+      const statTxt = `Year ${river.years.toFixed(0)} | Sinuosity σ=${metrics.sinuosity.toFixed(2)} | U=${metrics.U.toFixed(2)} m/s | H=${metrics.H.toFixed(2)} m`;
+      const legendTxt = `Yellow: Point Bar Accretion • Teal Loop: Oxbow Cutoff`;
+      ctx.font = '500 10.5px "JetBrains Mono", monospace';
+      const boxW = Math.ceil(Math.max(360, ctx.measureText(statTxt).width + 24, ctx.measureText(legendTxt).width + 24));
       ctx.fillStyle = pal.isLight ? 'rgba(255,255,255,0.9)' : 'rgba(13,20,30,0.88)';
       ctx.strokeStyle = pal.border;
       ctx.lineWidth = 1;
-      ctx.fillRect(16, 14, 340, 62);
-      ctx.strokeRect(16, 14, 340, 62);
+      ctx.fillRect(16, 14, boxW, 62);
+      ctx.strokeRect(16, 14, boxW, 62);
       ctx.font = '600 11px "JetBrains Mono", monospace';
       ctx.fillStyle = pal.ink;
-      ctx.fillText(`IKEDA-PARKER / HOWARD-KNUTSON SOLVER`, 26, 33);
+      ctx.fillText(hdrTxt, 26, 33);
       ctx.font = '500 10.5px "JetBrains Mono", monospace';
       ctx.fillStyle = pal.muted;
-      ctx.fillText(`Year ${river.years.toFixed(0)} | Sinuosity σ=${metrics.sinuosity.toFixed(2)} | U=${metrics.U.toFixed(2)} m/s | H=${metrics.H.toFixed(2)} m`, 26, 52);
+      ctx.fillText(statTxt, 26, 52);
       ctx.fillStyle = pal.accent;
-      ctx.fillText(`Yellow: Point Bar Accretion  •  Teal Loop: Oxbow Cutoff`, 26, 67);
+      ctx.fillText(legendTxt, 26, 67);
       ctx.restore();
 
       const mEl = document.getElementById('river-metrics');
