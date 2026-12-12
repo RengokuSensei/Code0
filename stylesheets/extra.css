@@ -4710,6 +4710,95 @@ html {
   display: block;
 }
 
+/* YouTube Broadcast Banner & Verified Archive Grid */
+.ep01-yt-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  background: linear-gradient(135deg, rgba(255, 42, 109, 0.12), rgba(13, 18, 36, 0.94));
+  border: 1px solid rgba(255, 42, 109, 0.35);
+  border-radius: 16px;
+  padding: 16px 20px;
+  margin: 22px 0 18px 0;
+}
+.ep01-yt-info h4 {
+  margin: 0 0 4px 0 !important;
+  font-size: 1rem;
+  color: #f8fafc;
+}
+.ep01-yt-info p {
+  margin: 0 !important;
+  font-size: 0.80rem;
+  color: #9fb0cc;
+}
+.ep01-yt-btn {
+  background: #ff2a6d;
+  color: #ffffff !important;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 10px 18px;
+  border-radius: 999px;
+  text-decoration: none !important;
+  box-shadow: 0 0 20px rgba(255, 42, 109, 0.35);
+  transition: transform 0.2s ease;
+}
+.ep01-yt-btn:hover {
+  transform: translateY(-2px);
+}
+.ep01-plate-link {
+  display: inline-block;
+  margin-top: 6px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: #5CE1A6 !important;
+  text-decoration: none;
+}
+.ep01-plate-link:hover {
+  text-decoration: underline;
+}
+.ep01-archives-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 14px;
+  margin: 18px 0 30px 0;
+}
+.ep01-archive-card {
+  background: rgba(11, 15, 30, 0.90);
+  border: 1px solid rgba(90, 210, 255, 0.22);
+  border-radius: 14px;
+  padding: 14px 16px;
+  text-decoration: none !important;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+.ep01-archive-card:hover {
+  border-color: #FFD166;
+  transform: translateY(-2px);
+}
+.ep01-archive-org {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: #FFD166;
+}
+.ep01-archive-name {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #f8fafc;
+}
+.ep01-archive-desc {
+  font-size: 0.76rem;
+  color: #9fb0cc;
+  line-height: 1.4;
+}
+
 
 
 

@@ -61,7 +61,8 @@ export const FORMULA_CUES_EP01 = [
   { time: 47.2, endTime: 79.0, title: 'Cosmological Redshift Stretching', katex: 'z = \\frac{\\lambda_{\\text{obs}} - \\lambda_{\\text{emit}}}{\\lambda_{\\text{emit}}}, \\quad E = \\frac{h c}{\\lambda}', desc: 'Expanding spacetime stretches photon wavelengths; frequency and energy decrease continuously.' },
   { time: 227.0, endTime: 286.0, title: 'Einstein Field Equations & Singularity Limit', katex: 'G_{\\mu\\nu} = \\frac{8\\pi G}{c^4} T_{\\mu\\nu}, \\quad V \\to 0 \\Rightarrow \\rho \\to \\infty', desc: 'At T = 0, known general relativity predicts infinite density before space and time expand.' },
   { time: 286.5, endTime: 358.5, title: 'Inflation & Pair-Production Reheating', katex: 'a(t) \\propto e^{H t} \\;(10^{-36}\\text{–}10^{-32}\\text{ s}), \\quad E = mc^2', desc: 'Exponential inflation stretches quantum fluctuations into cosmic galaxy seeds and reheats the universe.' },
-  { time: 414.5, endTime: 495.0, title: 'Baryon Asymmetry & Big Bang Nucleosynthesis', katex: '\\eta = \\frac{n_B - n_{\\bar{B}}}{n_\\gamma} \\approx 6\\times 10^{-10}, \\quad 75\\%\\;{}^1\\text{H} + 25\\%\\;{}^4\\text{He}', desc: '1 extra matter particle per billion pairs survives; 3–20 min fusion builds H, He-4, D, and Li-7.' },
+  { time: 360.0, endTime: 414.0, title: 'Electroweak Symmetry & Higgs Field Mass', katex: 'v \\approx 246\\text{ GeV} \\implies m_f = \\frac{y_f\\, v}{\\sqrt{2}} \\;(t \\sim 10^{-12}\\text{ s})', desc: 'Quarks, electrons & W/Z bosons interact with the nonzero Higgs Field to gain rest mass; photons remain massless.' },
+  { time: 414.5, endTime: 495.0, title: 'Baryon Asymmetry & Big Bang Nucleosynthesis', katex: '\\eta = \\frac{n_B - n_{\\bar{B}}}{n_\\gamma} \\approx 6\\times 10^{-10}, \\quad 75\\%\\;{}^1\\text{H} + 25\\%\\;{}^4\\text{He}', desc: 'Higgs + gluon binding forge protons/neutrons; 1 extra matter particle per billion pairs survives into BBN.' },
   { time: 515.0, endTime: 591.0, title: 'Saha Thermal Ionization & CMBR Stretch', katex: 'T(z) = T_0(1+z) \\implies 3,000\\text{ K} \\xrightarrow{1,100\\times} 2.725\\text{ K}', desc: 'Meghnad Saha (1920) predicts neutral atom lock-in at 3,000 K (T + 380,000 yr), freeing first light.' },
   { time: 738.0, endTime: 783.0, title: 'B²FH Heavy-Element Synthesis', katex: '\\text{p-p / Triple-}\\alpha \\;({}^{12}\\text{C} \\to {}^{56}\\text{Fe}) \\;+\\; r\\text{-Process (Au, U)}', desc: 'Elements up to iron form inside stars; gold, platinum & uranium form in supernovae & NS mergers.' },
   { time: 882.0, endTime: 960.0, title: 'Cosmic Energy Budget (Planck)', katex: '\\Omega_{\\Lambda}=68\\%\\text{ DE},\\; \\Omega_{\\text{DM}}=27\\%,\\; \\Omega_{b}=5\\%\\text{ Matter}', desc: 'SN 1994D (1998) proved dark energy accelerates expansion while local gravity collapses solar clouds.' },
@@ -98,9 +99,9 @@ export const NARRATION_CUES_EP01 = [
     hi: '<span class="hl-cyan">10⁻³⁶ से 10⁻³² सेकंड</span> में Alan Guth की Cosmic Inflation! Quantum fluctuations पूरे ब्रह्मांड में फैलीं व <span class="hl-gold">E = mc² Reheating</span> से कण बने।',
     en: 'Between <span class="hl-cyan">10⁻³⁶ & 10⁻³² s</span>, Alan Guth’s Inflation stretched quantum fluctuations into galaxy seeds & <span class="hl-gold">E = mc² Reheating</span> particles.' },
 
-  { act: 3, start: 358.56, end: 414.56, badge: 'ACT III • FOUR FORCES & CERN QGP',
-    hi: 'Gravity (10⁻⁴³s), Strong (10⁻³⁶s), Electroweak (10⁻¹²s)! CERN ALICE जैसा <span class="hl-cyan">Quark-Gluon Plasma</span> ठंडा होकर <span class="hl-gold">uud Proton व ddu Neutron</span> बना।',
-    en: 'Gravity, Strong & Electroweak forces split; at <span class="hl-cyan">10⁻⁶ s (&lt;10¹² K QGP)</span>, gluons confined quarks into <span class="hl-gold">uud protons & ddu neutrons</span>.' },
+  { act: 3, start: 358.56, end: 414.56, badge: 'ACT III • FOUR FORCES, HIGGS FIELD & CERN QGP',
+    hi: '10⁻¹²s पर <span class="hl-gold">Higgs Field ("God Particle")</span> से कणों को mass मिला! फिर CERN ALICE जैसा <span class="hl-cyan">QGP</span> ठंडा होकर <span class="hl-gold">uud Proton व ddu Neutron</span> बना।',
+    en: 'At 10⁻¹² s, fundamental particles interacted with the <span class="hl-gold">Higgs Field</span> to gain rest mass; at 10⁻⁶ s QGP confined quarks into <span class="hl-gold">protons & neutrons</span>.' },
   { act: 3, start: 414.56, end: 501.19, badge: 'ACT III • ANTIMATTER WAR & BBN',
     hi: 'हर 1 अरब जोड़ियों में 1 अतिरिक्त matter बचा! <span class="hl-emerald">T+3–20 मिनट (BBN)</span>: 75% Hydrogen + 25% Helium—पर free electrons के कारण चमकता कोहरा!',
     en: '1 extra matter particle per billion pairs survived! <span class="hl-emerald">BBN (3–20 min)</span> built 75% H & 25% He inside opaque Thomson fog.' },
@@ -756,7 +757,7 @@ export class Ep01BroadcastStudio {
   }
 
   drawAct3(ctx, lt, p) {
-    if (lt < 38.0) {
+    if (lt < 24.0) {
       drawTitleBanner(ctx, 'DECOUPLING OF THE FOUR FUNDAMENTAL FORCES', 'GRAVITY (10⁻⁴³ s) → STRONG (10⁻³⁶ s) → ELECTROWEAK (10⁻¹² s)', PAL.amber);
       const forces = [
         ['GRAVITY', 'T + 10⁻⁴³ sec', PAL.violet],
@@ -774,6 +775,32 @@ export class Ep01BroadcastStudio {
         ctx.fillStyle = PAL.cream; ctx.font = '700 24px "JetBrains Mono", monospace';
         ctx.fillText(tm, fx + 180, fy + 185);
       });
+    } else if (lt < 44.0) {
+      drawTitleBanner(ctx, 'HIGGS FIELD ("GOD PARTICLE") IMPARTS REST MASS (10⁻¹² s)', 'QUARKS & ELECTRONS INTERACT WITH HIGGS FIELD TO GAIN MASS • PHOTONS GLIDE MASSLESS', PAL.gold);
+      ctx.save();
+      // Higgs Boson Quantum Lattice across central frame
+      for (let gx = 280; gx <= 1640; gx += 136) {
+        for (let gy = 250; gy <= 690; gy += 110) {
+          const pulse = 5 + 2.5 * Math.sin(lt * 3.5 + gx * 0.01 + gy * 0.02);
+          ctx.fillStyle = 'rgba(255, 209, 102, 0.25)';
+          ctx.beginPath(); ctx.arc(gx, gy, pulse * 2.2, 0, Math.PI * 2); ctx.fill();
+          ctx.fillStyle = PAL.gold;
+          ctx.beginPath(); ctx.arc(gx, gy, 3.2, 0, Math.PI * 2); ctx.fill();
+        }
+      }
+      // Massive Quark/Electron dragging with Higgs wake
+      const mx = 280 + ((lt * 115) % 1320);
+      ctx.fillStyle = PAL.rose; ctx.shadowColor = PAL.rose; ctx.shadowBlur = 24;
+      ctx.beginPath(); ctx.arc(mx, 390, 22, 0, Math.PI * 2); ctx.fill();
+      ctx.shadowBlur = 0; ctx.fillStyle = PAL.cream; ctx.font = '800 20px "JetBrains Mono", monospace'; ctx.textAlign = 'left';
+      ctx.fillText('Quark / e⁻ + Higgs Drag → REST MASS', Math.min(mx + 34, 1280), 396);
+      // Massless Photon gliding fast below
+      const px = 280 + ((lt * 380) % 1360);
+      ctx.fillStyle = PAL.cyan; ctx.shadowColor = PAL.cyan; ctx.shadowBlur = 22;
+      ctx.beginPath(); ctx.arc(px, 585, 11, 0, Math.PI * 2); ctx.fill();
+      ctx.shadowBlur = 0; ctx.fillStyle = PAL.cyan;
+      ctx.fillText('Photon (γ) — Zero Higgs Coupling → MASSLESS (c)', Math.min(px + 26, 1200), 591);
+      ctx.restore();
     } else if (lt < 96.0) {
       drawTitleBanner(ctx, 'CERN ALICE QUARK-GLUON PLASMA & HADRON LOCK-IN', 'T + 10⁻⁶ s (<10¹² K): QUARKS FORM u-u-d PROTONS & d-d-u NEUTRONS', PAL.cyan);
       drawPhotoCard(ctx, this.imgs.cern_alice_qgp, { x: 140, y: 205, w: 780, h: 480 }, SC.seg(lt, 38, 96), { badge: '[CERN] ALICE HEAVY-ION COLLISIONS', col: PAL.cyan });
@@ -933,12 +960,13 @@ export function initEp01RecombinationLab() {
 
   const phases = [
     { id: 0, label: '01 · Cosmic Inflation', tStamp: '10⁻³⁶ → 10⁻³² s', temp: '10²⁷ K (Reheating)', ratio: 'Exponential Metric', desc: 'Alan Guth’s Inflation stretches sub-atomic quantum fluctuations into density ripples, seeding future galaxies.' },
-    { id: 1, label: '02 · Quark-Gluon Plasma', tStamp: 'T + 10⁻⁶ s', temp: '< 10¹² K', ratio: 'Quarks → p⁺ & n⁰', desc: 'As temperatures dip below 10¹² K (recreated at CERN ALICE), gluons lock quarks into uud Protons & ddu Neutrons.' },
-    { id: 2, label: '03 · BBN First Nuclei', tStamp: 'T + 3 to 20 min', temp: '~10⁹ K', ratio: '75% ¹H / 25% ⁴He', desc: 'Big Bang Nucleosynthesis fuses protons & neutrons into ¹H, ²H, ³He, ⁴He, and ⁷Li inside opaque Thomson fog.' },
-    { id: 3, label: '04 · Saha Recombination', tStamp: 'T + 380,000 yr', temp: '3,000 K → 2.725 K', ratio: 'Free γ (CMBR)', desc: 'Saha Ionization balance captures free electrons into neutral atoms; first light travels cleanly across 1,100× redshift.' },
+    { id: 1, label: '02 · Higgs Field (God Particle)', tStamp: 'T + 10⁻¹² s', temp: '~10¹⁵ K (Electroweak)', ratio: 'Massless → Massive', desc: 'The Higgs Field freezes into vacuum; quarks, electrons & W/Z bosons interact with Higgs excitations to acquire rest mass, while photons stay massless.' },
+    { id: 2, label: '03 · Quark-Gluon Plasma', tStamp: 'T + 10⁻⁶ s', temp: '< 10¹² K', ratio: 'Quarks → p⁺ & n⁰', desc: 'As temperatures dip below 10¹² K (recreated at CERN ALICE), gluons lock quarks into uud Protons & ddu Neutrons (~99% gluon mass + ~1% Higgs quark mass).' },
+    { id: 3, label: '04 · BBN First Nuclei', tStamp: 'T + 3 to 20 min', temp: '~10⁹ K', ratio: '75% ¹H / 25% ⁴He', desc: 'Big Bang Nucleosynthesis fuses protons & neutrons into ¹H, ²H, ³He, ⁴He, and ⁷Li inside opaque Thomson fog.' },
+    { id: 4, label: '05 · Saha Recombination', tStamp: 'T + 380,000 yr', temp: '3,000 K → 2.725 K', ratio: 'Free γ (CMBR)', desc: 'Saha Ionization balance captures free electrons into neutral atoms; first light travels cleanly across 1,100× redshift.' },
   ];
 
-  let curPhase = 3;
+  let curPhase = 4;
   const setPhase = (idx) => {
     curPhase = idx;
     const p = phases[idx];
@@ -953,7 +981,7 @@ export function initEp01RecombinationLab() {
   document.querySelectorAll('.recomb-phase-btn').forEach((b) => {
     b.addEventListener('click', () => setPhase(parseInt(b.dataset.phase, 10)));
   });
-  setPhase(3);
+  setPhase(4);
 
   let t = 0;
   let visible = true;
@@ -982,6 +1010,22 @@ export function initEp01RecombinationLab() {
       ctx.fillStyle = PAL.gold; ctx.font = '700 13px "JetBrains Mono", monospace'; ctx.textAlign = 'center';
       ctx.fillText('INFLATIONARY HORIZON EXPANSION: a(t) ∝ exp(H·t)', cx, 28);
     } else if (curPhase === 1) {
+      for (let gx = 60; gx <= Wc - 40; gx += 70) {
+        for (let gy = 55; gy <= Hc - 35; gy += 62) {
+          ctx.fillStyle = `rgba(255,209,102,${0.25 + 0.2 * Math.sin(t * 3 + gx * 0.02 + gy * 0.02)})`;
+          ctx.beginPath(); ctx.arc(gx, gy, 5, 0, Math.PI * 2); ctx.fill();
+        }
+      }
+      const mx = 40 + ((t * 58) % (Wc - 80));
+      ctx.fillStyle = PAL.rose; ctx.beginPath(); ctx.arc(mx, cy - 36, 12, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = PAL.cream; ctx.font = '700 12px "JetBrains Mono", monospace'; ctx.textAlign = 'left';
+      ctx.fillText('Quark/e⁻ interacts w/ Higgs → MASS', Math.min(mx + 18, Wc - 250), cy - 32);
+      const px = 40 + ((t * 170) % (Wc - 80));
+      ctx.fillStyle = PAL.cyan; ctx.beginPath(); ctx.arc(px, cy + 44, 6, 0, Math.PI * 2); ctx.fill();
+      ctx.fillText('Photon (γ) ignores Higgs → c (Massless)', Math.min(px + 14, Wc - 280), cy + 48);
+      ctx.fillStyle = PAL.gold; ctx.textAlign = 'center';
+      ctx.fillText('HIGGS FIELD VACUUM (246 GeV) & CERN ATLAS/CMS DISCOVERY', cx, 28);
+    } else if (curPhase === 2) {
       for (let i = 0; i < 42; i++) {
         const px = cx + Math.sin(t * 1.4 + i * 1.9) * (Wc * 0.36);
         const py = cy + Math.cos(t * 1.1 + i * 2.3) * (Hc * 0.34);
@@ -990,7 +1034,7 @@ export function initEp01RecombinationLab() {
       }
       ctx.fillStyle = PAL.amber; ctx.font = '700 13px "JetBrains Mono", monospace'; ctx.textAlign = 'center';
       ctx.fillText('CERN-STYLE QUARK-GLUON PLASMA COOLING (< 10¹² K)', cx, 28);
-    } else if (curPhase === 2) {
+    } else if (curPhase === 3) {
       const ratios = [['¹H (~75%)', 0.75, PAL.cyan], ['⁴He (~25%)', 0.25, PAL.gold], ['²H / ⁷Li (Trace)', 0.08, PAL.mint]];
       ratios.forEach(([nm, v, c], idx) => {
         const y = 90 + idx * 90;
