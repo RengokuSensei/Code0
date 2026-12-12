@@ -26,11 +26,15 @@ description: "Complete 8-Act interactive visual codex for Episode 01: from Looki
 
 <!-- YOUTUBE FULL DOCUMENTARY LINK (Zero MP4 stored in GitHub repository) -->
 <div class="ep01-yt-banner">
+  <a href="https://youtu.be/cO_qEoxTnEs" target="_blank" rel="noopener noreferrer" class="ep01-yt-thumb" title="Watch Episode 01 on YouTube (@ADVANCED_ANALYSIS)">
+    <img src="../assets/ep01/ep01_video_banner.jpg" alt="Episode 01: The Cosmic Dawn — Origins to Our Solar System Video Banner" loading="lazy" />
+    <span class="ep01-yt-play-badge">&#9654; 21:47</span>
+  </a>
   <div class="ep01-yt-info">
     <h4>&#127909; Watch Episode 01 Full Documentary (21m 47s &bull; 1080p)</h4>
-    <p>Stream the full Episode 01 video directly on YouTube (<code>@ADVANCED_ANALYSIS</code>) without storing large MP4 video files on GitHub, or scrub the live interactive 8-Act simulation below.</p>
+    <p>Stream the full Episode 01 video directly on YouTube (<code>@ADVANCED_ANALYSIS</code> &bull; live today 6:00 PM IST) without storing large MP4 video files on GitHub, or scrub the live interactive 8-Act simulation below.</p>
   </div>
-  <a href="https://www.youtube.com/@ADVANCED_ANALYSIS" target="_blank" rel="noopener noreferrer" class="ep01-yt-btn">&#9654; Watch on YouTube (@ADVANCED_ANALYSIS)</a>
+  <a href="https://youtu.be/cO_qEoxTnEs" target="_blank" rel="noopener noreferrer" class="ep01-yt-btn">&#9654; Watch Episode 01 on YouTube</a>
 </div>
 
 <!-- ==========================================================================
