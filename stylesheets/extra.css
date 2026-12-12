@@ -3409,12 +3409,12 @@ html {
 /* Act Navigation Pills */
 .act-pill-bar {
   display: flex;
-  gap: 8px;
-  background: rgba(8, 12, 22, 0.7);
+  gap: 6px;
+  background: rgba(8, 12, 22, 0.78);
   border: 1px solid rgba(255, 255, 255, 0.08);
-  padding: 5px 8px;
-  border-radius: 999px;
-  align-self: flex-start;
+  padding: 6px 8px;
+  border-radius: 14px;
+  align-self: stretch;
   flex-wrap: wrap;
 }
 
@@ -4522,6 +4522,192 @@ html {
 .ohg-home-wrap [id],
 .md-typeset [id] {
   scroll-margin-top: 84px;
+}
+
+.sim-telemetry-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 10px;
+  width: 100%;
+  margin-top: 10px;
+}
+.sim-tel-box {
+  background: rgba(8, 12, 24, 0.85);
+  border: 1px solid rgba(90, 210, 255, 0.16);
+  border-radius: 10px;
+  padding: 9px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.sim-tel-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.62rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #8a9bb8;
+}
+.sim-tel-val {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #5AD2FF;
+}
+
+/* EP01 Verified Plate Gallery & Interactive 21-Card PYQ Explorer */
+.ep01-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  margin: 18px 0 26px 0;
+}
+.ep01-plate-card {
+  background: rgba(10, 14, 28, 0.92);
+  border: 1px solid rgba(90, 210, 255, 0.25);
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+.ep01-plate-card:hover {
+  transform: translateY(-3px);
+  border-color: #FFD166;
+}
+.ep01-plate-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  display: block;
+}
+.ep01-plate-meta {
+  padding: 10px 12px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.76rem;
+  color: #e2e8f0;
+  line-height: 1.4;
+}
+.ep01-plate-badge {
+  display: inline-block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.62rem;
+  font-weight: 700;
+  color: #5AD2FF;
+  margin-bottom: 4px;
+  letter-spacing: 0.04em;
+}
+.ep01-pyq-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0 18px 0;
+}
+.pyq-filter-btn {
+  background: rgba(13, 18, 36, 0.88);
+  color: #9fb0cc;
+  border: 1px solid rgba(140, 170, 240, 0.25);
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.pyq-filter-btn:hover,
+.pyq-filter-btn.active {
+  background: #5AD2FF;
+  color: #050814;
+  border-color: #5AD2FF;
+}
+.ep01-pyq-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+  gap: 16px;
+  margin-bottom: 32px;
+}
+.ep01-pyq-card {
+  background: rgba(11, 15, 30, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  border-radius: 16px;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.pyq-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+.pyq-tag {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #FFD166;
+}
+.pyq-badge {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.64rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 999px;
+}
+.pyq-badge.ca {
+  background: rgba(255, 159, 67, 0.16);
+  color: #FF9F43;
+  border: 1px solid rgba(255, 159, 67, 0.5);
+}
+.pyq-badge.static {
+  background: rgba(90, 210, 255, 0.14);
+  color: #5AD2FF;
+  border: 1px solid rgba(90, 210, 255, 0.45);
+}
+.pyq-act {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  color: #9FB0CC;
+}
+.pyq-q {
+  margin: 0 !important;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #f8fafc;
+  line-height: 1.45;
+}
+.pyq-opts {
+  margin: 0 !important;
+  font-size: 0.76rem;
+  color: #9fb0cc;
+  line-height: 1.45;
+}
+.pyq-reveal-btn {
+  align-self: flex-start;
+  margin-top: 4px;
+  background: rgba(92, 225, 166, 0.12);
+  color: #5CE1A6;
+  border: 1px solid rgba(92, 225, 166, 0.4);
+  padding: 5px 12px;
+  border-radius: 8px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.70rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.pyq-ans {
+  display: none;
+  margin-top: 6px;
+  padding: 10px 12px;
+  background: rgba(92, 225, 166, 0.10);
+  border-left: 3px solid #5CE1A6;
+  border-radius: 8px;
+  font-size: 0.78rem;
+  color: #e2e8f0;
+  line-height: 1.45;
+}
+.ep01-pyq-card[data-open="true"] .pyq-ans {
+  display: block;
 }
 
 
