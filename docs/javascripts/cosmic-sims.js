@@ -7,6 +7,15 @@
  */
 
 import * as THREE from 'three';
+import {
+  Ep01BroadcastStudio,
+  ACT_DEFINITIONS_EP01,
+  initEp01RecombinationLab,
+  initEp01SolarNebulaStage,
+  initEp01PyqExplorer,
+} from './ep01_broadcast_engine.js';
+
+export { initEp01RecombinationLab, initEp01SolarNebulaStage, initEp01PyqExplorer };
 
 // =============================================================================
 // ENGINE 1: 3D SUN ANATOMY & HELIOSEISMIC ACOUSTIC p-MODE SIMULATOR
@@ -440,8 +449,9 @@ export function initRedshiftSimulator() {
 
     let epochText = "Cosmic Microwave Background (Recombination Epoch, 380k yr)";
     if (z <= 0.1) epochText = "Present Day Earth (13.8 Billion Years After Big Bang)";
-    else if (z <= 12) epochText = "Hubble Frontier (GN-z11 Epoch, ~400 Myr)";
-    else if (z <= 16) epochText = "JWST Record-Breaking Era (JADES-GS-z14-0, 290 Myr)";
+    else if (z <= 12) epochText = "Hubble Frontier (GN-z11 Epoch, T + 400 Myr)";
+    else if (z >= 14.38 && z <= 16) epochText = "JWST Furthest Record (MoM-z14, T + 280 Myr)";
+    else if (z <= 16) epochText = "JWST Frontier (JADES-GS-z14-0, T + 290 Myr)";
     else if (z < 1100) epochText = "Cosmic Dark Ages & Population III Star Ignition";
 
     const zEl = document.getElementById('z-val-readout');
@@ -3416,7 +3426,7 @@ export function initCosmicCinemaStudio() {
   if (canvas.dataset.initialized === 'true') return;
   canvas.dataset.initialized = 'true';
 
-  activeStudio = new CosmicBroadcastStudio();
+  activeStudio = new Ep01BroadcastStudio();
   window.__activeCosmicStudio = activeStudio;
 }
 
@@ -3434,7 +3444,7 @@ window.seekCosmicAct = function(actId) {
     if (studio.container) {
       const rect = studio.container.getBoundingClientRect();
       const inView = rect.top >= -80 && rect.bottom <= (window.innerHeight + 80);
-      if (!inView && !studio.container.classList.contains('is-pip')) {
+      if (!inView && !studio.container.classList.contains('is-pip') && typeof studio.dockPiP === 'function') {
         studio.dockPiP();
       }
     }
@@ -3448,6 +3458,10 @@ window.toggleCosmicCinema = function() {
 };
 
 export function initStellarGenesisStage() {
+  initEp01SolarNebulaStage();
+}
+
+function _legacyInitStellarGenesisStageUnused() {
   const root = document.getElementById('stellar-genesis-stage');
   const canvas = document.getElementById('stellar-stage-canvas');
   if (!root || !canvas) return;
